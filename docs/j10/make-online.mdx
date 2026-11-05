@@ -1,0 +1,146 @@
+---
+id: make-online
+title: J10 — Make It Online on Traqcare
+sidebar_label: "Make It Online on Traqcare"
+description: Step-by-step guide to wire the J10 wired GPS tracker, point it at Traqcare by SMS, add it to your account with ignition, power and immobilize sensors, and see it on the map.
+keywords: [J10, wired GPS tracker, vehicle tracker, relay, immobilizer, Traqcare, SMS command, 6128, d4.traqcare.com, IMEI]
+---
+
+import {Shots, Shot} from '@site/src/components/Shots';
+
+# J10 — Make It Online on Traqcare
+
+The **J10** is a small **wired GPS tracker** for vehicles. It runs on the vehicle's power, reports ignition on/off, and can stop the engine remotely through a relay.
+
+By the end of this page your J10 is **online on Traqcare**.
+
+**You will need:**
+
+- The J10 and a **SIM card** with an active **mobile data plan** (SIM PIN turned off).
+- **Any mobile phone** that can send SMS (text messages).
+- The J10's **IMEI** (15 digits, printed on the device label).
+- A login at [track.traqcare.com](https://track.traqcare.com). **Coins** to activate the device are helpful but not required now: you can activate later (see Step 3).
+
+## The steps at a glance
+
+| Step | What you do | Where |
+|:----:|-------------|-------|
+| 1 | Insert the SIM card and connect the wires | J10 + vehicle |
+| 2 | Check the server by SMS, and change it if needed | Your phone |
+| 3 | Add the J10 to your account with its sensors | Traqcare |
+| 4 | Check that it's online | Traqcare |
+
+## Step 1 — Insert the SIM card and connect the wires
+
+1. Insert the **SIM card** into the J10.
+2. Connect the wires:
+
+| Wire colour | Connect to | What it does |
+|-------------|------------|--------------|
+| 🔴 **Red** | Vehicle battery **positive (+)** (constant power) | Powers the tracker |
+| ⚫ **Black** | Vehicle battery **negative (−)** / ground | Ground |
+| 🟠 **Orange** | **ACC** (ignition) wire: has power only when the key is on | Reports ignition on/off |
+| 🟡 **Yellow** | The **relay** | Lets you stop the engine remotely (optional) |
+
+3. Switch on the power: the J10's **lights start to flash**.
+
+<Shots>
+  <Shot src="/img/j10/j10-device.png" alt="J10 tracker with the SIM card slot open and its blue light on" width={520} caption="SIM card slot; the blue light flashes when the J10 has power" />
+</Shots>
+
+:::tip The tracker's phone number
+In the next step you send text messages **to the SIM card inside the J10**. Keep that SIM's phone number at hand.
+:::
+
+## Step 2 — Check the server, and change it if needed
+
+1. From your phone, send these two SMS to the J10's phone number:
+
+```text
+param#
+```
+
+```text
+server#
+```
+
+2. Read the reply to **`server#`**. It shows the server the J10 sends to:
+
+| The reply shows | What to do |
+|-----------------|------------|
+| `d4.traqcare.com,6128` | Nothing. Go to Step 3. |
+| Anything else (another address or port) | Send the command below. |
+
+```text
+server,1,d4.traqcare.com,6128,0#
+```
+
+3. The J10 replies **`SERVER_OK`** with `d4.traqcare.com,6128`. That means it's done.
+
+<Shots>
+  <Shot src="/img/j10/sms-param-server.png" alt="SMS replies to param# and server#; the server reply shows port 5025" width={260} caption="Example: the port is 5025, not 6128, so it must be changed" />
+  <Shot src="/img/j10/sms-set-server-6128.png" alt="SMS server,1,d4.traqcare.com,6128,0# and the reply SERVER_OK" width={460} caption="After the change: SERVER_OK … 6128" />
+</Shots>
+
+## Step 3 — Add the J10 to your Traqcare account
+
+1. Log in at [track.traqcare.com](https://track.traqcare.com).
+2. Go to **Settings** (gear icon) → **Devices** → **Add Device**.
+3. Fill in the **Device Details** tab:
+
+| Field | What to enter |
+|-------|---------------|
+| **Client** | The account that will own the J10 |
+| **IMEI / Unique ID** | The J10's **IMEI** (also shown as `IMEI:` in the `param#` reply) |
+| **Protocol / Port** | The protocol that ends in **(6128)** |
+| **Model Name** | `J10` |
+| **Device Type** | **Wired** |
+| **Device Timezone** | The vehicle's time zone |
+| **Object Name** | A name for the vehicle, anything you like |
+| **Object Type** | **Car** (or the right vehicle type) |
+| **Subscription Term** | Choose a plan if you see one. Coins are used to activate the device. **If the list is empty, leave it blank**: see the note below. |
+
+4. Open the **Device Sensors** tab and switch these **on**:
+
+| Sensor | Parameter | Reading Type |
+|--------|-----------|--------------|
+| **IGNITION** | `acc` | Direct |
+| **POWER** | `power` | Direct |
+| **IMMOBILIZE** | `cutoff` | Direct |
+
+Leave the other sensors off. Switch on **IMMOBILIZE** only if the yellow wire is connected to a relay.
+
+<Shots>
+  <Shot src="/img/j10/traqcare-sensors.png" alt="Device Sensors tab with IGNITION (acc), POWER (power) and IMMOBILIZE (cutoff) switched on" width={620} caption="IGNITION = acc, POWER = power, IMMOBILIZE = cutoff" />
+</Shots>
+
+5. Click **Submit**.
+
+:::info No plans in "Subscription Term"? You can activate later
+Each plan shows how many coins you have, for example *1 Year (Available Coins: 8)*. If the list is empty, your account has no coins yet. That's fine:
+
+1. Leave **Subscription Term** blank and click **Submit**. The J10 is saved but **not activated yet**.
+2. **Get coins:** ask your supplier (Skywonder or the reseller you bought the J10 from) to add coins to your account.
+3. **Activate:** go to **Settings → Devices**, find the J10 and click **Activate** in its row. Choose a plan and confirm.
+
+The J10 must be **activated** before it shows up as online.
+:::
+
+## Step 4 — Check that it's online
+
+1. Open the **Map View** in Traqcare.
+2. Find the vehicle in the list. Within a few minutes it turns **online** (coloured instead of grey).
+3. Turn the ignition **on** and **off**: the vehicle status should follow.
+
+## Not online after 10 minutes?
+
+Check these in order:
+
+1. **Activated?** In **Settings → Devices**, the J10 must not show an **Activate** link. If it does, activate it (see Step 3).
+2. **Right IMEI?** The **IMEI / Unique ID** in Traqcare must match the `IMEI:` in the `param#` reply, digit for digit.
+3. **Right server?** Send `server#` again. The reply must show **`d4.traqcare.com,6128`**. If not, repeat Step 2.
+4. **Right protocol?** In Traqcare, **Protocol / Port** must be the one ending in **(6128)**.
+5. **Power:** red to battery **+**, black to **−**. The J10's lights must be on.
+6. **SIM card:** it needs an active **data plan**, enough balance and the SIM PIN turned off. If the SIM is new, ask your SIM provider whether it needs a special **APN** (internet settings).
+
+Still not working? Contact your supplier with the J10's **IMEI** and screenshots of the `param#` and `server#` replies.

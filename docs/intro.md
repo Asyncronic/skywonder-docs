@@ -37,6 +37,10 @@ Each device guide covers the same things in the same order, so the flow is alway
 
 | Device | Category | Protocol | Status |
 |--------|----------|----------|--------|
+| [**GT11**](./gt11/make-online.mdx) | GPS watch with SOS (people) | GT11 | ✅ Available |
+| [**H9**](./h9/make-online.mdx) | Wired vehicle tracker with relay | GT06 | ✅ Available |
+| [**J10**](./j10/make-online.mdx) | Wired vehicle tracker with relay | GT06 | ✅ Available |
+| [**W07**](./w07/make-online.mdx) | Wireless battery tracker with SOS | GT06 | ✅ Available |
 | [**H8**](./h8/bluetooth-fuel-sensor.mdx) | GPS tracker with Bluetooth fuel sensor support | JT808 | ✅ Bluetooth fuel sensor guide |
 | GT06 / GT06N | Wired GPS tracker | GT06 | 🕗 Coming soon |
 | JT/T808 Devices | Generic JT808 trackers | JT808 2013 / 2019 | 🕗 Coming soon |

@@ -1,0 +1,140 @@
+---
+id: make-online
+title: GT11 — Make It Online on Traqcare
+sidebar_label: "Make It Online on Traqcare"
+description: Step-by-step guide to point the GT11 GPS watch at Traqcare by SMS, find its Device ID, add it to your account and see it on the map.
+keywords: [GT11, GPS watch, SOS watch, personal tracker, Traqcare, SMS command, 5106, d4.traqcare.com, Device ID]
+---
+
+import {Shots, Shot} from '@site/src/components/Shots';
+
+# GT11 — Make It Online on Traqcare
+
+The **GT11** is a GPS watch for people (children, elderly family members, lone workers). It has an **SOS** button and sends its location to **Traqcare** over the mobile network.
+
+By the end of this page your GT11 is **online on Traqcare**.
+
+**You will need:**
+
+- The GT11 and a **SIM card** with an active **mobile data plan** (SIM PIN turned off).
+- **Any mobile phone** that can send SMS (text messages).
+- A login at [track.traqcare.com](https://track.traqcare.com). **Coins** to activate the watch are helpful but not required now: you can activate later (see Step 4).
+
+## The steps at a glance
+
+| Step | What you do | Where |
+|:----:|-------------|-------|
+| 1 | Insert the SIM card and switch the watch on | GT11 |
+| 2 | Send an SMS to read the watch's settings and Device ID | Your phone |
+| 3 | Send an SMS to point the watch at Traqcare | Your phone |
+| 4 | Add the watch to your account | Traqcare |
+| 5 | Check that it's online | Traqcare |
+
+## Step 1 — Insert the SIM card and switch the watch on
+
+1. Insert the **SIM card** into the slot on the **side** of the watch.
+2. **Press and hold the SOS button for 3 seconds** to switch the watch on.
+
+<Shots>
+  <Shot src="/img/gt11/gt11-sim-slot.jpg" alt="GT11 watch seen from the side, showing the SIM card slot" width={320} caption="SIM card slot on the side" />
+  <Shot src="/img/gt11/gt11-buttons.jpg" alt="GT11 watch face with buttons 1, 2, SOS and the microphone button" width={320} caption="Hold SOS for 3 seconds to switch on" />
+</Shots>
+
+:::tip The watch's phone number
+In the next steps you send text messages **to the SIM card inside the watch**. Keep that SIM's phone number at hand (it's usually on the SIM card holder).
+:::
+
+## Step 2 — Read the watch's settings and Device ID
+
+From your phone, send this SMS to the watch's phone number:
+
+```text
+pw,123456,ts#
+```
+
+The watch replies with its settings. Look for these lines:
+
+| Line in the reply | What it means |
+|-------------------|---------------|
+| **ID** | The watch's **Device ID**. You enter this in Traqcare in Step 4. **Write it down.** |
+| **imei** | The watch's IMEI. Not needed for Traqcare. |
+| **ip_url** / **port** | The server the watch sends to. In Step 3 you change these to Traqcare. |
+
+<Shots>
+  <Shot src="/img/gt11/sms-ts-reply.png" alt="SMS reply to pw,123456,ts# showing ID 9705364990, imei, ip_url and port" width={260} caption="Example reply: the Device ID is 9705364990" />
+</Shots>
+
+:::note Use the ID, not the IMEI
+For the GT11, Traqcare uses the short **ID** (10 digits in the example: `9705364990`), **not** the 15-digit IMEI.
+:::
+
+## Step 3 — Point the watch at Traqcare
+
+Send this SMS to the watch's phone number:
+
+```text
+pw,123456,ip,d4.traqcare.com,5106#
+```
+
+The watch replies with **`surl,d4.traqcare.com,port,5106# ok!`**. That means it's done.
+
+<Shots>
+  <Shot src="/img/gt11/sms-set-server.jpg" alt="SMS pw,123456,ip,d4.traqcare.com,5106# and the reply surl,d4.traqcare.com,port,5106# ok!" width={560} caption="The watch confirms with “ok!”" />
+</Shots>
+
+:::info "123456" is the watch's password
+`123456` is the default password. If someone has changed it, use the new password in place of `123456` in every command.
+:::
+
+## Step 4 — Add the watch to your Traqcare account
+
+1. Log in at [track.traqcare.com](https://track.traqcare.com).
+2. Go to **Settings** (gear icon) → **Devices** → **Add Device**.
+3. Fill in the **Device Details** tab:
+
+| Field | What to enter |
+|-------|---------------|
+| **Client** | The account that will own the watch |
+| **IMEI / Unique ID** | The **ID** from Step 2 (for example `9705364990`) |
+| **Protocol / Port** | **GT11 (5106)** |
+| **Model Name** | `GT11` |
+| **Device Type** | **Wireless** |
+| **Device Timezone** | The time zone where the watch is used |
+| **Object Name** | The wearer's name, anything you like |
+| **Object Type** | **Person** |
+| **Subscription Term** | Choose a plan if you see one. Coins are used to activate the watch. **If the list is empty, leave it blank**: see the note below. |
+
+4. Click **Submit**.
+
+<Shots>
+  <Shot src="/img/gt11/traqcare-add-device.png" alt="Traqcare Add Device form with Protocol GT11 (5106), Model GT11, Device Type Wireless and Object Type Person" width={680} caption="Protocol GT11 (5106), Device Type Wireless, Object Type Person" />
+</Shots>
+
+:::info No plans in "Subscription Term"? You can activate later
+Each plan shows how many coins you have, for example *1 Year (Available Coins: 4)*. If the list is empty, your account has no coins yet. That's fine:
+
+1. Leave **Subscription Term** blank and click **Submit**. The watch is saved but **not activated yet**.
+2. **Get coins:** ask your supplier (Skywonder or the reseller you bought the watch from) to add coins to your account.
+3. **Activate:** go to **Settings → Devices**, find the watch and click **Activate** in its row. Choose a plan and confirm.
+
+The watch must be **activated** before it shows up as online.
+:::
+
+## Step 5 — Check that it's online
+
+1. Open the **Map View** in Traqcare.
+2. Find the watch in the list. Within a few minutes it turns **online** (coloured instead of grey).
+
+Take the watch **outdoors** or near a window the first time, so it can get a GPS position.
+
+## Not online after 10 minutes?
+
+Check these in order:
+
+1. **Activated?** In **Settings → Devices**, the watch must not show an **Activate** link. If it does, activate it (see Step 4).
+2. **Right ID?** The **IMEI / Unique ID** in Traqcare must be the **ID** from the `pw,123456,ts#` reply, not the IMEI.
+3. **Right server?** Send `pw,123456,ts#` again. The reply must show **`d4.traqcare.com`** and port **`5106`**. If not, repeat Step 3.
+4. **Right protocol?** In Traqcare, **Protocol / Port** must be **GT11 (5106)**.
+5. **SIM card:** it needs an active **data plan**, enough balance and the SIM PIN turned off. If the SIM is new, ask your SIM provider whether it needs a special **APN** (internet settings).
+
+Still not working? Contact your supplier with the watch's **ID** and a screenshot of the `ts#` reply.

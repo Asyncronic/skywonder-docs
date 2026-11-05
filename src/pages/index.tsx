@@ -64,7 +64,45 @@ const dashcams: Device[] = [
   },
 ];
 
+const makeOnline = (id: string) => [{label: 'Make it online', to: `/docs/${id}/make-online/`}];
+
 const trackers: Device[] = [
+  {
+    id: 'gt11',
+    name: 'GT11',
+    kind: 'GPS watch with SOS',
+    description:
+      'A watch for children, elderly family members and lone workers. Set up by SMS in two messages, then add it to Traqcare as a person.',
+    image: '/img/devices/gt11.jpg',
+    links: makeOnline('gt11'),
+  },
+  {
+    id: 'h9',
+    name: 'H9',
+    kind: 'Wired vehicle tracker',
+    description:
+      'Small tracker wired to the vehicle: power, ignition (ACC) and a relay to stop the engine remotely. Set up by SMS.',
+    image: '/img/devices/h9.jpg',
+    links: makeOnline('h9'),
+  },
+  {
+    id: 'j10',
+    name: 'J10',
+    kind: 'Wired vehicle tracker',
+    description:
+      'Compact tracker wired to the vehicle: power, ignition (ACC) and a relay to stop the engine remotely. Set up by SMS.',
+    image: '/img/devices/j10.png',
+    links: makeOnline('j10'),
+  },
+  {
+    id: 'w07',
+    name: 'W07',
+    kind: 'Wireless battery tracker',
+    description:
+      'Built-in battery and SOS button, no wiring needed: hide it in a vehicle or on any asset. Set up by SMS.',
+    image: '/img/devices/w07.jpg',
+    links: makeOnline('w07'),
+  },
   {
     id: 'h8',
     name: 'H8 with Bluetooth fuel sensor',
