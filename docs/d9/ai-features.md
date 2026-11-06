@@ -77,7 +77,7 @@ Tells the driver to move off when the vehicle in front has pulled away.
 - **Sensitivity:**
   - High: you have been stopped for 4 s or more, 6.5 m or less behind the vehicle ahead, and it has moved away for at least 0.6 s and 0.6 m.
   - Medium: stopped for 5 s or more, 6 m or less behind, and it has moved away for at least 1 s and 1 m.
-  - Low: `speed ≤ 5` **and** `timeStopped ≥ 5` **and** `distanceToVehicleAhead ≤ 6` **and** `timeVehicleAheadAway ≥ 2.5` **and** `distanceVehicleAheadAway ≥ 2`.
+  - Low: speed 5 km/h or less, stopped for 5 s or more, 6 m or less behind, and it has moved away for at least 2.5 s and 2 m.
 - **Voice:** *"Please start."*
 
 ## DMS: driver alarms
