@@ -1,54 +1,51 @@
 ---
 id: make-online
-title: W07 — Make It Online on Traqcare
-sidebar_label: "W07 — Wireless Tracker"
-description: Step-by-step guide to switch on the W07 wireless battery GPS tracker, point it at Traqcare by SMS, add it to your account and see it on the map.
-keywords: [W07, wireless GPS tracker, battery tracker, asset tracker, Traqcare, SMS command, 5025, d4.traqcare.com, IMEI]
+title: How to set up the W07 wireless GPS tracker on Traqcare
+sidebar_label: "W07 wireless tracker"
+description: Switch on the W07 battery GPS tracker, connect it to Traqcare with one SMS command, and add it to your account. No wiring needed. Includes fixes for a tracker that won't come online.
+keywords: [W07, W07 GPS tracker, W07 SMS commands, wireless GPS tracker, battery GPS tracker, asset tracker, hidden car tracker, Traqcare, 5025, d4.traqcare.com]
 ---
 
 import {Shots, Shot} from '@site/src/components/Shots';
 
-# W07 — Make It Online on Traqcare
+# How to set up the W07 wireless GPS tracker on Traqcare
 
-The **W07** is a **wireless GPS tracker** with a built-in battery. It needs no wiring, so you can hide it in a vehicle or put it on any asset you want to track. It has an **SOS** button.
+The W07 is a GPS tracker with its own battery and an SOS button. There are no wires to connect, so you can hide it in a vehicle or attach it to anything you want to keep track of.
 
-By the end of this page your W07 is **online on Traqcare**.
+To set it up, you switch it on, send it a text message, and add it to your Traqcare account.
 
 **You will need:**
 
-- The W07 and a **SIM card** with an active **mobile data plan** (SIM PIN turned off).
-- **Any mobile phone** that can send SMS (text messages).
-- The W07's **IMEI** (15 digits, printed on the device label).
-- A login at [track.traqcare.com](https://track.traqcare.com). **Coins** to activate the device are helpful but not required now: you can activate later (see Step 3).
+- The W07 and a SIM card with mobile data. Turn off the SIM's PIN code first (put the SIM in any phone to do this).
+- Any phone that can send text messages.
+- The W07's IMEI, the 15-digit number on its label.
+- A login at [track.traqcare.com](https://track.traqcare.com). Coins to activate the tracker help, but you can also activate it later (see Step 3).
 
 ## The steps at a glance
 
 | Step | What you do | Where |
 |:----:|-------------|-------|
-| 1 | Insert the SIM card and switch on the battery | W07 |
-| 2 | Check the server by SMS, and change it if needed | Your phone |
-| 3 | Add the W07 to your account | Traqcare |
-| 4 | Check that it's online | Traqcare |
+| 1 | Put in the SIM card and switch on the battery | W07 |
+| 2 | Text the tracker to check its server, and change it if needed | Your phone |
+| 3 | Add the tracker to your account | Traqcare |
+| 4 | Check that it shows online | Traqcare |
 
-## Step 1 — Insert the SIM card and switch on the battery
+## Step 1: Put in the SIM card and switch on the battery
 
-1. Open the rubber cover on the **side** of the W07.
-2. Insert the **SIM card**.
-3. Turn **on** the **battery switch** under the same cover.
-4. The **lights** on the front turn on.
+1. Open the rubber cover on the side of the W07.
+2. Put in the SIM card.
+3. Turn on the battery switch under the same cover. The lights on the front come on.
 
 <Shots>
-  <Shot src="/img/w07/w07-side.jpg" alt="Side of the W07 with the rubber cover open, showing the ports, battery switch and SIM card slot" width={260} caption="Under the side cover: SIM slot and battery switch" />
-  <Shot src="/img/w07/w07-front.jpg" alt="Front of the W07 with three lights on and the red SOS button" width={260} caption="Lights on = the W07 is switched on" />
+  <Shot src="/img/w07/w07-side.jpg" alt="Side of the W07 GPS tracker with the rubber cover open, showing the ports, battery switch and SIM card slot" width={260} caption="Under the side cover: the SIM slot and the battery switch" />
+  <Shot src="/img/w07/w07-front.jpg" alt="Front of the W07 GPS tracker with three lights on and the red SOS button" width={260} caption="The lights are on, so the W07 is running" />
 </Shots>
 
-:::tip The tracker's phone number
-In the next step you send text messages **to the SIM card inside the W07**. Keep that SIM's phone number at hand.
-:::
+From now on you send text messages to the phone number of the SIM card inside the tracker.
 
-## Step 2 — Check the server, and change it if needed
+## Step 2: Text the tracker to check its server
 
-1. From your phone, send these two SMS to the W07's phone number:
+1. Send these two text messages to the tracker, one after the other:
 
 ```text
 param#
@@ -58,75 +55,88 @@ param#
 server#
 ```
 
-2. Read the reply to **`server#`**. It shows the server the W07 sends to:
+2. The reply to `server#` shows where the tracker sends its data:
 
-| The reply shows | What to do |
-|-----------------|------------|
+| If the reply shows | Do this |
+|--------------------|---------|
 | `d4.traqcare.com,5025` | Nothing. Go to Step 3. |
-| Anything else (another address or port) | Send the command below. |
+| A different address or port | Send the command below. |
 
 ```text
 server,1,d4.traqcare.com,5025,0#
 ```
 
-3. The W07 replies **`SERVER_OK`** with `d4.traqcare.com,5025`. That means it's done.
+3. When the tracker replies `SERVER_OK` with `d4.traqcare.com,5025`, it is connected to Traqcare.
 
 <Shots>
-  <Shot src="/img/w07/sms-param-server.png" alt="SMS replies to param# and server#; the server reply shows d4.traqcare.com,5025" width={260} caption="Example: already set to d4.traqcare.com, 5025" />
-  <Shot src="/img/w07/sms-set-server-5025.png" alt="SMS server,1,d4.traqcare.com,5025,0# and the reply SERVER_OK:1,d4.traqcare.com,5025,0" width={460} caption="If you had to change it: SERVER_OK … 5025" />
+  <Shot src="/img/w07/sms-param-server.png" alt="Replies to param# and server#, where the server reply shows d4.traqcare.com,5025" width={260} caption="This tracker is already set to d4.traqcare.com and 5025" />
+  <Shot src="/img/w07/sms-set-server-5025.png" alt="Text message server,1,d4.traqcare.com,5025,0# and the reply SERVER_OK:1,d4.traqcare.com,5025,0" width={460} caption="If you had to change it, the reply says SERVER_OK and 5025" />
 </Shots>
 
-## Step 3 — Add the W07 to your Traqcare account
+## Step 3: Add the tracker to your Traqcare account
 
 1. Log in at [track.traqcare.com](https://track.traqcare.com).
-2. Go to **Settings** (gear icon) → **Devices** → **Add Device**.
+2. Open **Settings** (the gear icon), then **Devices**, then **Add Device**.
 3. Fill in the **Device Details** tab:
 
 | Field | What to enter |
 |-------|---------------|
-| **Client** | The account that will own the W07 |
-| **IMEI / Unique ID** | The W07's **IMEI** (also shown as `IMEI:` in the `param#` reply) |
-| **Protocol / Port** | **GT06 (5025)** |
-| **Model Name** | `W07` |
-| **Device Type** | **Wireless** |
-| **Device Timezone** | The time zone where the W07 is used |
-| **Object Name** | A name for the vehicle or asset, anything you like |
-| **Object Type** | **Car** (or what you are tracking) |
-| **Subscription Term** | Choose a plan if you see one. Coins are used to activate the device. **If the list is empty, leave it blank**: see the note below. |
+| Client | The account that will own the tracker |
+| IMEI / Unique ID | The W07's IMEI. It's also in the reply to `param#`, after `IMEI:`. |
+| Protocol / Port | GT06 (5025) |
+| Model Name | `W07` |
+| Device Type | Wireless |
+| Device Timezone | The time zone where the tracker is used |
+| Object Name | A name for the vehicle or item, anything you like |
+| Object Type | Car, or whatever you are tracking |
+| Subscription Term | Pick a plan if the list has one. If it's empty, leave it blank (see below). |
 
 <Shots>
-  <Shot src="/img/w07/traqcare-add-device.png" alt="Traqcare Add Device form with Protocol GT06 (5025), Model W07 and Device Type Wireless" width={680} caption="Protocol GT06 (5025), Device Type Wireless" />
+  <Shot src="/img/w07/traqcare-add-device.png" alt="Traqcare Add Device form filled in for a W07: protocol GT06 (5025), model W07, Device Type Wireless" width={680} caption="A W07 ready to add: GT06 (5025), Wireless" />
 </Shots>
 
-4. Open the **Device Sensors** tab and switch **POWER** on (Parameter `power`, Reading Type **Direct**). Leave the other sensors off.
+4. Open the **Device Sensors** tab and switch on POWER, with parameter `power` and reading type Direct. Leave the other sensors off.
 5. Click **Submit**.
 
-:::info No plans in "Subscription Term"? You can activate later
-Each plan shows how many coins you have, for example *1 Year (Available Coins: 8)*. If the list is empty, your account has no coins yet. That's fine:
+:::info The Subscription Term list is empty
+Each plan in the list shows how many coins you have left, for example *1 Year (Available Coins: 8)*. An empty list means your account has no coins yet. You can still add the tracker:
 
-1. Leave **Subscription Term** blank and click **Submit**. The W07 is saved but **not activated yet**.
-2. **Get coins:** ask your supplier (Skywonder or the reseller you bought the W07 from) to add coins to your account.
-3. **Activate:** go to **Settings → Devices**, find the W07 and click **Activate** in its row. Choose a plan and confirm.
+1. Leave **Subscription Term** blank and click **Submit**. Traqcare saves the tracker but doesn't activate it.
+2. Ask your supplier (Skywonder or the reseller who sold you the W07) to add coins to your account.
+3. Open **Settings**, then **Devices**, find the W07 and click **Activate** in its row. Choose a plan and confirm.
 
-The W07 must be **activated** before it shows up as online.
+The tracker only shows online once it is activated.
 :::
 
-## Step 4 — Check that it's online
+## Step 4: Check that it shows online
 
-1. Open the **Map View** in Traqcare.
-2. Find the W07 in the list. Within a few minutes it turns **online** (coloured instead of grey).
+Open the **Map View** and find the W07 in the list. Within a few minutes it changes from grey to a colour, which means it is online.
 
-Put the W07 **outdoors** or near a window the first time, so it can get a GPS position.
+The first time, put the W07 outside or near a window so it can find its GPS position.
 
-## Not online after 10 minutes?
+## Common questions
 
-Check these in order:
+### Why is my W07 not showing online on Traqcare?
 
-1. **Activated?** In **Settings → Devices**, the W07 must not show an **Activate** link. If it does, activate it (see Step 3).
-2. **Right IMEI?** The **IMEI / Unique ID** in Traqcare must match the `IMEI:` in the `param#` reply, digit for digit.
-3. **Right server?** Send `server#` again. The reply must show **`d4.traqcare.com,5025`**. If not, repeat Step 2.
-4. **Right protocol?** In Traqcare, **Protocol / Port** must be **GT06 (5025)**.
-5. **Battery:** the battery switch must be **on** and the battery charged.
-6. **SIM card:** it needs an active **data plan**, enough balance and the SIM PIN turned off. If the SIM is new, ask your SIM provider whether it needs a special **APN** (internet settings).
+Work through these checks in order:
 
-Still not working? Contact your supplier with the W07's **IMEI** and screenshots of the `param#` and `server#` replies.
+1. Open **Settings**, then **Devices**. If the W07 has an **Activate** link, it isn't activated yet (see Step 3).
+2. The IMEI / Unique ID in Traqcare must match the `IMEI:` in the `param#` reply exactly.
+3. Send `server#` again. The reply should show `d4.traqcare.com,5025`. If it doesn't, repeat Step 2.
+4. The protocol in Traqcare must be GT06 (5025).
+5. The battery switch must be on and the battery charged.
+6. The SIM needs mobile data, enough credit and no PIN code. For a new SIM, ask the mobile operator whether it needs special internet (APN) settings.
+
+If it still won't come online, send your supplier the W07's IMEI and screenshots of the replies to `param#` and `server#`.
+
+### How do I switch on the W07?
+
+Open the rubber cover on the side and turn on the battery switch. The lights on the front come on.
+
+### Which server and port does the W07 use for Traqcare?
+
+Server `d4.traqcare.com`, port `5025`. The command that sets both is `server,1,d4.traqcare.com,5025,0#`.
+
+### Does the W07 need any wiring?
+
+No. It runs on its built-in battery, so you only need to put in a SIM card and switch it on.
