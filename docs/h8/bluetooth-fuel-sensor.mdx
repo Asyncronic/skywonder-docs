@@ -1,8 +1,8 @@
 ---
 id: bluetooth-fuel-sensor
-title: H8 — Bluetooth Fuel Sensor Setup
+title: How to set up a Bluetooth fuel sensor with the H8 GPS tracker
 sidebar_label: Bluetooth Fuel Sensor
-description: Step-by-step guide to calibrate a Bluetooth fuel level sensor, link it to the H8 GPS tracker, and see live fuel levels on Traqcare.
+description: Calibrate a YSBLE-B Bluetooth fuel level sensor, link it to the H8 GPS tracker with the BLELIST command, and see live fuel levels and fuel reports on Traqcare.
 sidebar_position: 1
 keywords: [H8, Bluetooth fuel sensor, BLE fuel sensor, fuel level sensor, YSBLE-B, calibration, BLELIST, Traqcare fuel, io270, ADC1]
 ---
@@ -20,7 +20,7 @@ export const Shot = ({src, alt, width = 240, caption}) => (
   </figure>
 );
 
-# H8 — Bluetooth Fuel Sensor Setup
+# How to set up a Bluetooth fuel sensor with the H8 GPS tracker
 
 This guide takes you from a new Bluetooth fuel sensor to **live fuel levels on Traqcare**. Follow the steps in order.
 
@@ -46,7 +46,7 @@ This guide takes you from a new Bluetooth fuel sensor to **live fuel levels on T
 | 8 | Fill in the fuel calibration form | Traqcare |
 | 9 | Check the live fuel level | Traqcare |
 
-## Step 1 — Was the sensor probe cut?
+## Step 1: Was the sensor probe cut?
 
 The sensor probe (the long metal rod) is often cut so that it fits the depth of the tank. This decides which steps you need:
 
@@ -61,7 +61,7 @@ The MAC address is printed on the top of the sensor, for example `F7:DA:B8:E9:2B
   <Shot src="/img/h8/sensor-mac-label.jpg" alt="Sensor label with the MAC address highlighted" width={260} caption="The MAC address is on the sensor label." />
 </Shots>
 
-## Step 2 — Install the sensor app
+## Step 2: Install the sensor app
 
 **Android:** scan this QR code with your phone's camera or browser, or open the link below on the phone, then install the app.
 
@@ -83,7 +83,7 @@ Because the Android app is downloaded from a link and not from Google Play, your
 
 **Before you open the app**, turn on **Bluetooth** and **Location** on your phone. The app uses Location to find nearby Bluetooth sensors and will not find the sensor without it. When the app asks for Bluetooth or Location permission, tap **Allow**.
 
-## Step 3 — Connect the phone to the sensor
+## Step 3: Connect the phone to the sensor
 
 1. Open the app and tap **Device list**.
 2. Tap **YSBLE-B — sensor device**.
@@ -129,7 +129,7 @@ The **set up** menu shows two values. Both are set at the factory and **should n
 
 </details>
 
-## Step 4 — Calibrate the sensor
+## Step 4: Calibrate the sensor
 
 Only needed if the probe was **cut** (see Step 1). Open the **calibration** menu. There are two ways to calibrate. **Manual calibration is more accurate** and is the one we recommend.
 
@@ -137,7 +137,7 @@ Only needed if the probe was **cut** (see Step 1). Open the **calibration** menu
   <Shot src="/img/h8/app-calibration.png" alt="Calibration page with the Remove fuel for calibration switch, Mark empty, Marked full and Confirm calibration buttons" width={260} caption="The calibration page." />
 </Shots>
 
-### Method A — Manual calibration (recommended)
+### Method A: Manual calibration (recommended)
 
 1. Turn **OFF** the **Remove fuel for calibration** switch.
 2. **Set the empty point:** hold the sensor **upright in the air** (dry, not in fuel). Wait until the status on the right shows **stable**, then tap **Mark empty**. Wait for the success message.
@@ -145,13 +145,13 @@ Only needed if the probe was **cut** (see Step 1). Open the **calibration** menu
 
 When both points are saved, calibration is complete.
 
-### Method B — Automatic calibration
+### Method B: Automatic calibration
 
 1. Turn **ON** the **Remove fuel for calibration** switch.
 2. Hold the sensor **upright in the air**. Wait until the status shows **stable**.
 3. Tap **Confirm calibration**. Calibration is done when the app shows **Calibration complete**.
 
-## Step 5 — Install the sensor and check the reading
+## Step 5: Install the sensor and check the reading
 
 1. Install the sensor in the fuel tank.
 2. In the app, open the **reading** menu.
@@ -163,7 +163,7 @@ When both points are saved, calibration is complete.
   <Shot src="/img/h8/app-reading.png" alt="Reading page showing analog quantity, temperature, raw data and the fuel level graphic" width={220} />
 </Shots>
 
-## Step 6 — Link the sensor to the H8
+## Step 6: Link the sensor to the H8 {#step-6--link-the-sensor-to-the-h8}
 
 Send this command to the H8 so it knows which sensor to read:
 
@@ -180,18 +180,18 @@ Replace `<MAC>` with your sensor's MAC address, written **without the colons** a
 
 You can send the command in either of these ways:
 
-**Option A — From Traqcare** (the H8 must be online)
+**Option A: From Traqcare** (the H8 must be online)
 
 1. Log in at [track.traqcare.com](https://track.traqcare.com) and select the vehicle.
 2. Open **Send GPRS Command** from the vehicle's action menu.
 3. Choose a **custom command**, paste your `BLELIST` command and send it.
 4. The device's reply appears in the command history.
 
-**Option B — By SMS**
+**Option B: By SMS**
 
 Send the `BLELIST` command as a text message to the **phone number of the SIM card inside the H8**. The SIM must be able to receive SMS.
 
-## Step 7 — Turn on the fuel sensor in Traqcare
+## Step 7: Turn on the fuel sensor in Traqcare
 
 **First, find which channel carries the fuel reading.** It is usually `io270`, `ADC1` or `ADC2`.
 
@@ -218,7 +218,7 @@ Send the `BLELIST` command as a text message to the **phone number of the SIM ca
 If the H8 is not on Traqcare yet, add it first under **Settings → Devices → Add Device** and select the **JT808** protocol. See [Adding a Device](https://docs.traqcare.com/docs/device-management/adding-device).
 :::
 
-## Step 8 — Fill in the fuel calibration form
+## Step 8: Fill in the fuel calibration form
 
 The **Fuel Calibration** tab appears once the fuel sensor is switched on. Open it and enter:
 
@@ -242,18 +242,30 @@ Click **Submit**.
 Make sure the **Tank Capacity** is correct. Traqcare uses it to turn the sensor reading into litres, so a wrong value gives wrong fuel figures.
 :::
 
-## Step 9 — Check the live fuel level
+## Step 9: Check the live fuel level
 
-That's it. Open the vehicle on the Traqcare map: the fuel level now updates in real time. Fuel history is available in the fuel chart and fuel reports — see [Fuel Management](https://docs.traqcare.com/docs/fuel-management) in the Traqcare platform docs.
+Open the vehicle on the Traqcare map. The fuel level now updates live. For fuel history, use the fuel chart and the fuel reports (see [Fuel Management](https://docs.traqcare.com/docs/fuel-management) in the Traqcare platform docs).
 
-## Troubleshooting
+## Common questions
 
-| Problem | What to check |
-|---------|---------------|
-| The app does not find the sensor | Bluetooth **and** Location are on, the app has Location permission, and the phone is close to the sensor. Make sure no other phone is connected to the sensor. |
-| No fuel value in Traqcare | The H8 is online; the `BLELIST` command used the correct MAC (no colons, capital letters); in **Parameters**, the fuel channel shows a value; the same channel is selected in **Device Sensors**. |
-| Fuel level is wrong | If the probe was cut, calibrate it again (Step 4). Check that Empty is `0`, Full is `65535` and the tank capacity is correct (Step 8). |
-| Reading jumps up and down | Normal while driving, as fuel moves in the tank. Leave the damping coefficient at the factory value `6`. |
-| Forgot the sensor password | Contact Skywonder support. |
+### Why can't the sensor app find the fuel sensor?
+
+Turn on both Bluetooth and Location, give the app Location permission, and hold the phone close to the sensor. Only one phone can connect to the sensor at a time, so disconnect any other phone.
+
+### Why is there no fuel value in Traqcare?
+
+Check that the H8 is online and that the `BLELIST` command used the right MAC address (capital letters, no colons). In **Parameters**, the fuel channel should show a value, and the same channel must be selected in **Device Sensors**.
+
+### Why is the fuel level wrong?
+
+If the probe was cut, calibrate it again (Step 4). Then check that Empty is `0`, Full is `65535` and the tank capacity is correct (Step 8).
+
+### Why does the fuel reading jump up and down?
+
+That's normal while driving, because the fuel moves around in the tank. Leave the damping coefficient at the factory value of `6`.
+
+### What if I forgot the sensor password?
+
+Contact Skywonder support.
 
 Still stuck? Raise a ticket at [track.traqcare.com/ticket](https://track.traqcare.com/ticket) with your H8 IMEI and the sensor's MAC address.

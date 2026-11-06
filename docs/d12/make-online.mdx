@@ -1,15 +1,15 @@
 ---
 id: make-online
-title: D12 — Make It Online on Traqcare
+title: How to connect the D12 MDVR to Traqcare
 sidebar_label: "Make It Online on Traqcare"
-description: Step-by-step guide to set the Traqcare server on the D12 screen, add the D12 to your account, and watch live video from all cameras.
+description: Connect the D12 MDVR to Traqcare on its own screen (Center 1 d4.traqcare.com, port 5101), add it to your account and watch live video from all its cameras.
 sidebar_position: 4
 keywords: [D12, Traqcare, onboarding, activation, JT808, 5101, d4.traqcare.com, Device ID, IMEI, platform settings]
 ---
 
 import {Shots, Shot} from '@site/src/components/Shots';
 
-# D12 — Make It Online on Traqcare
+# How to connect the D12 MDVR to Traqcare
 
 By the end of this page your D12 is **online on Traqcare** and you can watch live video from its cameras.
 
@@ -30,7 +30,7 @@ By the end of this page your D12 is **online on Traqcare** and you can watch liv
 | 5 | Set up the cameras | Traqcare |
 | 6 | Check that it's online and watch live video | Traqcare |
 
-## Step 1 — Find your Device ID
+## Step 1: Find your Device ID
 
 The D12's Device ID is the **last 12 digits of its IMEI**. The IMEI is printed on the label on the back of the D12.
 
@@ -42,7 +42,7 @@ The D12's Device ID is the **last 12 digits of its IMEI**. The IMEI is printed o
 If the Device ID starts with **0**, leave out that first 0 everywhere in Traqcare. Traqcare never uses the leading 0.
 :::
 
-## Step 2 — Set the Traqcare server on the D12
+## Step 2: Set the Traqcare server on the D12
 
 1. On the D12 screen, tap the **Settings** button (the yellow **gear** icon at the bottom).
 2. If the D12 asks for a password, enter **`00000000`** (eight 0s).
@@ -67,7 +67,7 @@ If the Device ID starts with **0**, leave out that first 0 everywhere in Traqcar
   <Shot src="/img/d12/d12-platform.jpg" alt="Platform, Server page: Center 1 set to d4.traqcare.com, port 5101, protocol 2013" width={640} caption="3. Server: set Center 1, then tap Confirm" />
 </Shots>
 
-## Step 3 — Add the D12 to your Traqcare account
+## Step 3: Add the D12 to your Traqcare account
 
 1. Log in at [track.traqcare.com](https://track.traqcare.com).
 2. Go to **Settings** (gear icon) → **Devices** → **Add Device**.
@@ -106,7 +106,7 @@ If you don't see an **Activate** link, your supplier can activate the device for
 The D12 needs to be **activated** before it shows up as online and before you can use it on Traqcare.
 :::
 
-## Step 4 — Turn on the camera sensors
+## Step 4: Turn on the camera sensors
 
 Open the **Device Sensors** tab and switch these **on**:
 
@@ -124,7 +124,7 @@ Leave the other sensors off.
   <Shot src="/img/d12/traqcare-sensors-2.png" alt="Device Sensors tab with CAMERA and VIDEO CAMERA switched on" width={420} />
 </Shots>
 
-## Step 5 — Set up the cameras
+## Step 5: Set up the cameras
 
 When **VIDEO CAMERA** is on, a **Camera Settings** tab appears. Open it and fill in:
 
@@ -140,18 +140,34 @@ Click **Submit**. If you chose a plan in Step 3, the coins are used and the D12 
   <Shot src="/img/d12/traqcare-camera-settings.png" alt="Camera Settings tab with 6 channels, device ID and video platform Traqcare" width={620} />
 </Shots>
 
-## Step 6 — Check that it's online and watch live video
+## Step 6: Check that it's online and watch live video
 
 1. On the D12 screen, the **platform icon** at the top right turns **bright** when it connects to Traqcare (see [status icons](./specifications.md#screen-status-icons)).
 2. In Traqcare, open the **Map View** and find your D12 in the vehicle list. It shows as **online** (coloured instead of grey).
 3. Click the vehicle, then click the **camera icon** to open live video.
 
-You should see a live picture from **every camera** you connected (CH1 to CH5). If you do, **your D12 is set up correctly**. 🎉
+You should see a live picture from **every camera** you connected (CH1 to CH5). If you do, your D12 is set up correctly.
 
 <Shots>
   <Shot src="/img/d12/traqcare-live-video.png" alt="Traqcare live video with CH1 to CH5 showing pictures" width={560} caption="Live video in Traqcare: CH1 to CH5" />
 </Shots>
 
-Not online after 5 minutes? See [Troubleshooting](./troubleshooting.md#d12-is-not-online-on-traqcare).
+**Next:** [Test your D12](./test-device.mdx). It takes about 10 minutes and checks that everything works.
 
-**Next:** [Test Your D12](./test-device.mdx). It takes about 10 minutes and checks everything works.
+## Common questions
+
+### Why is my D12 not online on Traqcare?
+
+Go through the checklist in [Troubleshooting](./troubleshooting.md#d12-is-not-online-on-traqcare). The usual causes are a SIM without data, the wrong Device ID, or a D12 that isn't activated yet.
+
+### What is the D12's Device ID?
+
+The last 12 digits of the IMEI on the label on the back of the D12. If that number starts with 0, leave the 0 out.
+
+### Which server and port does the D12 use for Traqcare?
+
+On the D12's screen, set Center 1 to server `d4.traqcare.com`, port `5101`, protocol type `2013`. Leave Center 2 as it is. In Traqcare, choose JT808 (5101).
+
+### How many channels should I enter for the D12?
+
+Match the number of cameras, rounding up to the next option: 1 camera is `1`, 2 cameras `2`, 3 or 4 cameras `4`, and 5 cameras `6`.

@@ -1,13 +1,13 @@
 ---
 id: installation
-title: D22 — Installation
+title: How to install the D22 dashcam
 sidebar_label: "Installation"
-description: Insert the SIM and memory card, wire the power, and mount the D22 dash camera.
+description: How to insert the SIM and memory card in the D22 dashcam, connect the red, black and yellow power wires, and mount it on the windshield.
 sidebar_position: 3
 keywords: [D22, WD02, installation, SIM card, TF card, wiring, ACC, mounting]
 ---
 
-# D22 — Installation
+# How to install the D22 dashcam
 
 :::tip Testing before installing?
 You can set up and test the D22 on a desk first. Do steps 1 and 2 below with a 12 V power supply, then go to [Make It Online on Traqcare](./make-online.mdx). Mount it in the vehicle once everything works.

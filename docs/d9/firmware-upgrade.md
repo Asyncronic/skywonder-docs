@@ -1,68 +1,68 @@
 ---
 id: firmware-upgrade
-title: D9 — Firmware Upgrade
+title: How to update the D9 dashcam firmware
 sidebar_label: "Firmware Upgrade"
-description: Upgrade the D9 firmware via the Traqcam Connect app, and recover a bricked unit using forced SD-card flashing.
+description: Update the D9 dashcam firmware from a memory card with the Traqcam Connect app, or recover a D9 that won't start by force-flashing it from the memory card.
 sidebar_position: 8
-keywords: [D9, firmware, upgrade, OTA, SigmastarUpgradeSD, forced flash, recovery]
+keywords: [D9 firmware update, D9 firmware upgrade, dashcam firmware, SigmastarUpgradeSD.bin, dashcam won't start, recover bricked dashcam, force flash SD card]
 ---
 
-# D9 — Firmware Upgrade
+# How to update the D9 dashcam firmware
 
-There are **two** ways to flash the D9 — the normal in-app upgrade, and a forced SD-card reflash used to recover a bricked device.
+There are two ways to put new firmware on the D9. Use the normal update in the app when the D9 works. Use the forced memory card flash to recover a D9 that no longer starts.
 
 :::warning
-**Do not cut power, remove the SD card, or operate the device during any firmware upgrade.** Interrupting the flash can brick the unit.
+During any update, don't cut the power, remove the memory card or use the D9. Interrupting an update can leave the D9 unable to start.
 :::
 
-## Method 1 — In-App Upgrade (Traqcam Connect)
+## Method 1: Update with Traqcam Connect
 
-Use this whenever the device is working normally.
+Use this when the D9 is working normally.
 
-1. Prepare a **16 GB – 128 GB** storage card.
-2. Insert it into the D9 and **format** it through the Traqcam Connect app (System → Format SD Card).
-3. On a computer, copy `SigmastarUpgradeSD.bin` into the **root directory** of the storage card.
-4. Insert the prepared card back into the device.
-5. Power on the device.
-6. Connect the device in Traqcam Connect → **System → Firmware Version**.
-7. Wait **1–3 minutes** — the device will restart and emit a **beep** when done.
+1. Get a memory card between 16 GB and 128 GB.
+2. Put it in the D9 and format it in Traqcam Connect (**System → Format SD Card**).
+3. On a computer, copy `SigmastarUpgradeSD.bin` to the top level (root) of the memory card.
+4. Put the card back in the D9.
+5. Switch the D9 on.
+6. In Traqcam Connect, open **System → Firmware Version**.
+7. Wait 1 to 3 minutes. The D9 restarts and beeps when it's done.
 
-### LED sequence (normal upgrade)
+### What the lights show
 
-| Step | LED state |
-|------|-----------|
-| 1. Prepare for upgrade | Blue · Yellow · Green |
-| 2. Tap **Firmware Version** | Close · Close · Close |
-| 3. Upgrade in progress | Purple · Yellow · Green |
-| 4. Device startup & configuration | Blue · Yellow (or off) · Green (or off) — then power-on sound |
-| 5. Upgrade complete, recording starts | Red · Yellow (or off) · Green (or off) |
+| Stage | Lights (Recording · 4G · GPS) |
+|-------|-------------------------------|
+| 1. Ready to update | Blue · Yellow · Green |
+| 2. You tap **Firmware Version** | Off · Off · Off |
+| 3. Updating | Purple · Yellow · Green |
+| 4. Starting up | Blue · Yellow (or off) · Green (or off), then the start-up sound |
+| 5. Done, recording starts | Red · Yellow (or off) · Green (or off) |
 
-## Method 2 — Forced SD-Card Flash (Recovery)
+## Method 2: Forced flash from the memory card (recovery)
 
-Use this when the firmware is damaged and the device will not boot normally.
+Use this when the firmware is damaged and the D9 won't start normally.
 
-1. Prepare a storage card **smaller than 32 GB**.
-2. On a computer, **format it as FAT32**.
-3. Copy **all** upgrade files into the root directory:
+1. Get a memory card smaller than 32 GB.
+2. On a computer, format it as FAT32.
+3. Copy all of these files to the top level (root) of the card:
    - `IPL`
    - `IPL_CUST`
    - `UBOOT`
    - `SigmastarUpgradeSD.bin`
-4. Insert the prepared card into the device.
-5. Power on the device — it may appear unresponsive at first.
-6. Wait **1–3 minutes** — the device will power on and emit a **beep** when the flash completes.
+4. Put the card in the D9.
+5. Switch the D9 on. It may look dead at first.
+6. Wait 1 to 3 minutes. The D9 starts and beeps when the flash is done.
 
-### LED sequence (forced flash)
+### What the lights show
 
-| Step | LED state |
-|------|-----------|
-| 1. Insert prepared SD card | Close · Close · Close |
-| 2. Power on, upgrade in progress | Close · Close · Green |
-| 3. Device startup & configuration | Blue · Yellow (or off) · Green (or off) — then power-on sound |
-| 4. Upgrade complete, recording starts | Red · Yellow (or off) · Green (or off) |
+| Stage | Lights (Recording · 4G · GPS) |
+|-------|-------------------------------|
+| 1. Card inserted | Off · Off · Off |
+| 2. Switched on, updating | Off · Off · Green |
+| 3. Starting up | Blue · Yellow (or off) · Green (or off), then the start-up sound |
+| 4. Done, recording starts | Red · Yellow (or off) · Green (or off) |
 
-## After the Upgrade
+## After the update
 
-- Re-open **Traqcam Connect** and verify **Platform** settings are still `d4.traqcare.com : 5101 / 2013`.
-- In **Traqcam Connect → AI**, verify ADAS Render and DMS Render are still on. Re-run calibration if the camera has been re-aimed.
-- Confirm the device is back online on Traqcare.
+- Open **Traqcam Connect** and check that **Platform** still shows `d4.traqcare.com`, port `5101`, protocol `2013`.
+- In **Traqcam Connect → AI**, check that ADAS Render and DMS Render are still on. If the camera was moved, calibrate again.
+- Check that the D9 is back online on Traqcare.

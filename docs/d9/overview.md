@@ -1,73 +1,75 @@
 ---
 id: overview
-title: D9 — Overview
+title: D9 AI dashcam with ADAS and DMS
 sidebar_label: "Overview"
-description: D9 is a dual-camera AI dashcam with ADAS and DMS for fleet monitoring, built on the JT/T808 and JT/T1078 protocols.
+description: The D9 is a two-camera 4G AI dashcam for taxis, ride-hailing and delivery fleets. It warns drivers about collisions, lane drift, fatigue and phone use, and streams to Traqcare.
 sidebar_position: 1
-keywords: [D9, driving assistance, ADAS, DMS, dashcam, JT808, JT1078, fleet safety]
+keywords: [D9, D9 dashcam, AI dashcam, ADAS dashcam, DMS dashcam, driver monitoring camera, fleet dashcam, taxi dashcam, JT808, JT1078, Traqcare]
 ---
 
-# D9 — Driving Assistance Equipment
+# D9 AI dashcam with ADAS and DMS
 
-The **D9** is a comprehensive automotive active-safety device that combines satellite positioning, dual-channel video recording, and AI-powered driver assistance into one integrated unit. It is purpose-built for fleet monitoring on online car-hailing, taxi, and logistics vehicles.
+The D9 is a dashcam with two cameras, one on the road and one on the driver, plus GPS and 4G in the same unit. It is made for fleets: taxis, ride-hailing cars and logistics vehicles.
 
-Under the hood it runs deep-learning ADAS (Advanced Driver Assistance System), DMS (Driver Monitoring System), and LCA (Lane Change Assist) algorithms, and speaks the Chinese national-standard transport protocols — **JT/T808**, **JT/T905**, and **JT/T1078** — so it plugs directly into the Traqcare platform.
+Its AI watches the road for collision risks and lane drift (ADAS, Advanced Driver Assistance System) and watches the driver for fatigue, distraction and phone use (DMS, Driver Monitoring System). It also has lane change assist (LCA). The D9 uses the JT/T808, JT/T905 and JT/T1078 protocols, which Traqcare supports directly.
 
-## What It Does
+## What it does
 
-| Capability | Summary |
-|------------|---------|
-| **ADAS** | Forward collision warning, pedestrian collision warning, lane departure, virtual bumper, start-up reminder. |
-| **DMS** | Fatigue / drowsiness, distraction, phone use, smoking, seatbelt detection. |
-| **Video** | Dual 1080p cameras (forward + cabin), H.265/H.264 local recording to TF card. |
-| **Connectivity** | 4G LTE, Wi-Fi, GPS/GNSS. |
-| **Voice** | Two-way voice intercom and monitoring via the platform. |
-| **Alarms** | SOS button, speeding, fatigue driving, parking timeout, emergency alarm. |
-| **Remote** | Real-time streaming, playback, remote photo capture, OTA firmware upgrade. |
+| Feature | What you get |
+|---------|--------------|
+| ADAS | Forward collision warning, pedestrian collision warning, lane departure, virtual bumper and a reminder when the vehicle ahead moves off. |
+| DMS | Alerts for fatigue and drowsiness, distraction, phone use, smoking and no seatbelt. |
+| Video | Two 1080p cameras (road and cabin), recorded in H.265 or H.264 to a memory card. |
+| Connection | 4G, Wi-Fi and GPS. |
+| Voice | Two-way talk and listening through the platform. |
+| Alarms | SOS button, speeding, fatigue driving, parking timeout and emergency alarm. |
+| Remote | Live video, playback, remote photos and over-the-air firmware updates. |
 
-## When to Use D9
+## Who it's for
 
-Choose D9 when you need:
+The D9 suits you if you need to:
 
-- **Driver-behaviour compliance** for commercial fleets (taxi, ride-hailing, logistics, delivery).
-- **Video evidence** of incidents — both outside the vehicle and inside the cabin.
-- **AI-based active safety** alerts that warn the driver *before* an incident, not just after.
-- **National-standard protocol support** (JT/T808 / JT/T1078) that works with the Traqcare video pipeline.
+- check how drivers behave in a commercial fleet (taxi, ride-hailing, logistics, delivery);
+- keep video of incidents both on the road and inside the cabin;
+- warn drivers about a risk before it turns into an accident;
+- use JT/T808 and JT/T1078 devices with Traqcare video.
 
-## What's in the Box
+## What's in the box
 
 | Item | Notes |
 |------|-------|
-| D9 device (dual-recording integrated) | Main unit |
-| SOS / alarm button | 2.5 m lead |
-| External GPS antenna | Roof / dashboard mount |
-| Power cord (harness) | B+, GND, ACC, SOS, LEFT-IN, RIGHT-IN |
-| T-card baffle + 2 small screws | Secures the SD card cover |
+| D9 dashcam (both cameras in one unit) | Main unit |
+| SOS button | 2.5 m cable |
+| External GPS antenna | Mounts on the roof or dashboard |
+| Power harness | B+, GND, ACC, SOS, LEFT-IN and RIGHT-IN wires |
+| Memory card cover and 2 small screws | Hold the card cover closed |
 | 2 large screws | Lock the camera |
-| SIM card tray + eject pin | For the internal nano-SIM |
-| Third camera *(optional)* | AHD rear / side camera |
+| SIM card tray and eject pin | For the nano-SIM inside |
+| Third camera (optional) | AHD rear or side camera |
 
 :::info
-Configurations may vary slightly between countries and regions.
+The box contents can vary a little by country.
 :::
 
-## Hardware at a Glance
+## Hardware
 
-- **CPU:** ARM Cortex-A53 dual-core @ 1.2 GHz
-- **RAM:** 2 GB DDR3(L)
-- **OS:** Linux
-- **Power input:** 9–36 V DC
-- **Weight:** 198 g
-- **Dimensions:** 116 × 66 × 38 mm
-- **Operating temperature:** −20 °C to +70 °C
+- Processor: ARM Cortex-A53 dual-core, 1.2 GHz
+- Memory: 2 GB DDR3(L)
+- Operating system: Linux
+- Power: 9 to 36 V DC
+- Weight: 198 g
+- Size: 116 × 66 × 38 mm
+- Works from −20 °C to +70 °C
 
-For the full table, see [Specifications](./specifications.md).
+See [Specifications](./specifications.md) for the full list.
 
-## Next Steps
+## Setting up your D9
 
-1. Check the full [Specifications](./specifications.md).
-2. Mount and wire the device — [Installation](./installation.md).
-3. Pair the device with the **Traqcam Connect** app and calibrate ADAS/DMS — [Traqcam Connect Configuration](./configure-app.md).
-4. Point it at Traqcare and activate — [Make It Online on Traqcare](./make-online.md).
-5. Tune AI thresholds — [AI Features (ADAS & DMS)](./ai-features.md).
-6. Send remote commands — [Commands](./commands.md).
+Follow these pages in order:
+
+1. [Specifications](./specifications.md): check the wiring and LED meanings.
+2. [Installation](./installation.md): mount and wire the D9.
+3. [Traqcam Connect setup](./configure-app.md): pair the D9 with the Traqcam Connect app and calibrate ADAS and DMS.
+4. [Make it online on Traqcare](./make-online.md): connect it to Traqcare and activate it.
+5. [AI features](./ai-features.md): adjust the AI alert settings.
+6. [Commands](./commands.md): send commands to the D9 from Traqcare.

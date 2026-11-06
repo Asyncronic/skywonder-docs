@@ -1,13 +1,13 @@
 ---
 id: test-device
-title: A6 — Test Your A6
+title: How to test the A6 dashcam after setup
 sidebar_label: "Test Your A6"
-description: A 10-minute checklist to confirm your A6 dashcam works — Wi-Fi, app video, online, location, live video, recordings and parking recording.
+description: "A 10-minute checklist to confirm your A6 dashcam works: Wi-Fi, app video, online, location, live video, recordings and parking recording."
 sidebar_position: 3
 keywords: [A6, dashcam, test, checklist, live video, playback, Sentry Mode, Cloud Spirit]
 ---
 
-# A6 — Test Your A6
+# How to test the A6 dashcam after setup
 
 Use this checklist after [Make It Online on Traqcare](./make-online.mdx). It takes about **10 minutes**.
 

@@ -1,55 +1,81 @@
 ---
 id: troubleshooting
-title: D9 — Troubleshooting & Maintenance
+title: D9 dashcam troubleshooting and care
 sidebar_label: "Troubleshooting & Maintenance"
-description: Common D9 problems and fixes — recording errors, video issues, heat, and device-offline checks. Includes maintenance precautions.
+description: Fixes for common D9 dashcam problems, such as not online on Traqcare, recording errors, blurry video, no sound, no GPS, Wi-Fi won't connect and calibration stuck, plus care and safety tips.
 sidebar_position: 9
-keywords: [D9, troubleshooting, recording invalid, no audio, blurry, heat, offline, maintenance]
+keywords: [D9 troubleshooting, dashcam not online, dashcam recording invalid, dashcam no audio, dashcam blurry video, dashcam GPS not working, dashcam too hot, D9 Wi-Fi not connecting]
 ---
 
-# D9 — Troubleshooting & Maintenance
+# D9 dashcam troubleshooting and care
 
-## Quick Health Check
+## Quick check
 
-Run through these in order before deeper debugging:
+Go through these in order before you look further:
 
-1. **LEDs** — see the LED table in [Specifications](./specifications.md#led-indicators).
-2. **Power** — multimeter on B+/GND at the device plug. Expect **9–36 V**.
-3. **SIM** — insert in a phone, verify data works, check PIN is disabled.
-4. **SD card** — genuine Class 10+, FAT32, < 256 GB.
-5. **Traqcam Connect → Platform** — confirm main server is `d4.traqcare.com : 5101` with protocol `2013`.
-6. **Traqcare → Settings → Devices** — confirm the IMEI / Device ID **exactly** matches what Traqcam Connect shows.
+1. **Lights:** compare them with the light table in [Specifications](./specifications.md#led-indicators).
+2. **Power:** measure B+ to GND at the D9's plug with a multimeter. You should see 9 to 36 V.
+3. **SIM card:** put it in a phone, check that mobile data works, and make sure the PIN code is off.
+4. **Memory card:** a genuine Class 10 or faster card, FAT32, no bigger than 256 GB.
+5. **Traqcam Connect → Platform:** the main server must be `d4.traqcare.com`, port `5101`, protocol `2013`.
+6. **Traqcare → Settings → Devices:** the IMEI / Device ID must match the one in Traqcam Connect exactly.
 
-## Common Problems
+## Common questions
 
-| Problem | Solution |
-|---------|----------|
-| **Recording invalid** | Use **FAT32** and a storage card with **read/write speed Class 10 or higher**. |
-| **Loop recording invalid** | Check free space on the SD card. If full, format the card. |
-| **Video is blurry** | Remove the lens protective film. Clean the lens and the windshield. |
-| **No audio in recording** | Make sure the **recording function is enabled** in the app. |
-| **Device temperature is too high** | Expected — AI runs heavy computation. Do not touch the heat sink while in operation to avoid burns. Ensure airflow is not blocked. |
-| **Files cannot be opened on a computer** | Try a different video player. If still unreadable, the card may be damaged — reformat or replace it. |
-| **Device never comes online on Traqcare** | Check **4G LED** (should be solid yellow), SIM data plan, platform settings in Traqcam Connect, and that the Device ID in Traqcare matches. |
-| **GPS LED never goes solid** | Move the vehicle outside with a clear sky view. Verify the external GPS antenna is seated on the 4-pin BMW head. |
-| **Wi-Fi cannot connect from phone** | Press the device Wi-Fi button again. Default password `12345678`. Forget and rejoin the network on the phone. |
-| **Calibration stuck at a percentage** | Drive above **20 km/h** — calibration pauses at lower speeds. |
-| **Other** | Restore to factory settings, or contact local technical support. |
+### Why is my D9 not showing online on Traqcare?
 
-## Maintenance Precautions
+Check that the 4G light is steady yellow, the SIM has an active data plan, the Platform settings in Traqcam Connect are saved, and the Device ID in Traqcare matches the D9's.
 
-1. **Keep the device dry.** Do not let the device or cables stay in a damp environment. Do not operate with wet hands — short circuits, corrosion, or shock may result.
-2. **Avoid strong impacts or vibrations** to prevent equipment malfunction.
-3. **Do not store in extreme temperatures** — outside the operating range can cause malfunctions.
-4. **Do not hit, throw, or puncture** the unit; avoid drops and squeezing.
-5. **Use only officially approved power and data cables.**
-6. **Do not disassemble the unit or accessories** without authorisation — doing so voids the warranty.
+### Why does the D9 say "recording invalid"?
 
-## Safety Warnings
+The memory card is the usual cause. Use a FAT32 card rated Class 10 or faster. If loop recording stops, the card may be full: format it.
 
-- Alerts from active-safety AI **cannot replace the driver's decisions and operations**.
-- Recognition accuracy varies with road and weather conditions and is **not 100 %**.
-- Do **not** attempt to view stored data or change device settings **while driving**. Operate the device only when the vehicle is stationary and parked safely.
-- Do **not** install the device where it blocks the driver's view or interferes with the steering wheel, pedals, or gear lever.
-- Do **not** place the device in front of or on top of any safety airbag.
-- Some countries or regions prohibit or restrict drivers from playing videos on devices — comply with local law.
+### Why is the D9's video blurry?
+
+Peel off the protective film on the lens if it's still there, then clean the lens and the windshield.
+
+### Why is there no sound in the D9's recordings?
+
+Check in the app that the recording function is turned on.
+
+### Why does the D9 get hot?
+
+The AI does a lot of processing, so the D9 runs warm. Don't block the air around it, and don't touch the heat sink while it's running, as it can burn.
+
+### Why won't the GPS light go steady?
+
+Move the vehicle outside, where the antenna can see the sky. Check that the external GPS antenna is pushed fully into its 4-pin BMW connector.
+
+### Why can't my phone connect to the D9's Wi-Fi?
+
+Press the Wi-Fi button on the D9 again. The default password is `12345678`. On your phone, forget the network and join it again. Only one phone can connect at a time.
+
+### Why is calibration stuck at a percentage?
+
+Calibration pauses below 20 km/h. Keep driving above that speed.
+
+### Why won't recorded files open on my computer?
+
+Try another video player. If they still won't open, the card may be damaged: format it or replace it.
+
+### What if none of this helps?
+
+Restore the D9 to factory settings (Traqcam Connect → **System**), or contact your local technical support.
+
+## Looking after the D9
+
+1. Keep the D9 and its cables dry, and don't handle them with wet hands. Damp can cause short circuits, corrosion or electric shock.
+2. Protect it from hard knocks and strong vibration.
+3. Don't store it in very hot or very cold places. Outside its operating range it can stop working properly.
+4. Don't hit, throw, drop, squeeze or puncture it.
+5. Use only approved power and data cables.
+6. Don't take the D9 or its accessories apart. Doing so ends the warranty.
+
+## Safety
+
+- The AI alerts don't replace the driver's own decisions.
+- Recognition is not 100 % accurate and depends on the road and the weather.
+- Don't look at recordings or change settings while driving. Only use the D9 when the vehicle is parked safely.
+- Don't mount the D9 where it blocks the driver's view or gets in the way of the steering wheel, pedals or gear lever.
+- Don't mount it in front of or on top of an airbag.
+- Some countries limit or ban drivers from watching video on devices. Follow the local law.

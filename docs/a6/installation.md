@@ -1,13 +1,13 @@
 ---
 id: installation
-title: A6 — Installation
+title: How to install the A6 dashcam
 sidebar_label: "Installation"
 description: Insert the SIM and memory card and power the A6 Wi-Fi 4G dashcam, using the cigarette-lighter plug or the hardwire kit.
 sidebar_position: 2
 keywords: [A6, dashcam, installation, SIM card, TF card, power, cigarette lighter, hardwire kit, ACC, Cloud Spirit]
 ---
 
-# A6 — Installation
+# How to install the A6 dashcam
 
 The **A6** is a 4G dashcam with **2 cameras**: a built-in front 2K camera and a rear camera on a cable (720P by default, supports 1080P). You set it up with the free **Cloud Spirit** app on your phone, then add it to Traqcare.
 

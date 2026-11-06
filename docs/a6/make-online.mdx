@@ -1,15 +1,15 @@
 ---
 id: make-online
-title: A6 — Make It Online on Traqcare
+title: How to connect the A6 dashcam to Traqcare
 sidebar_label: "Make It Online on Traqcare"
-description: Step-by-step guide to set the A6 dashcam to Traqcare with the Cloud Spirit app, find its Device ID, add it to your account, and watch live video.
+description: "Connect the A6 dashcam to Traqcare with the Cloud Spirit app: Wi-Fi password, JT808 server d4.traqcare.com port 5101, Device ID, and live video."
 sidebar_position: 2
 keywords: [A6, dashcam, Cloud Spirit, Traqcare, JT808, 5101, d4.traqcare.com, Device ID, phone number, Sentry Mode, time-lapse]
 ---
 
 import {Shots, Shot} from '@site/src/components/Shots';
 
-# A6 — Make It Online on Traqcare
+# How to connect the A6 dashcam to Traqcare
 
 By the end of this page your A6 is **online on Traqcare** and you can watch its live video.
 
@@ -32,7 +32,7 @@ By the end of this page your A6 is **online on Traqcare** and you can watch its 
 | 7 | Turn on the sensors and set up the cameras | Traqcare |
 | 8 | Check that it's online and watch live video | Traqcare |
 
-## Step 1 — Turn on the A6's Wi-Fi and connect your phone
+## Step 1: Turn on the A6's Wi-Fi and connect your phone
 
 1. With the A6 switched on, **press the power button (⏻) twice quickly**. The A6 makes a sound to confirm its Wi-Fi is on.
 
@@ -52,11 +52,11 @@ By the end of this page your A6 is **online on Traqcare** and you can watch its 
 Your phone may say the A6's Wi-Fi has **no internet**. That's expected, so stay connected. If your phone keeps switching back to mobile data or another Wi-Fi, turn off mobile data until you finish Step 5.
 :::
 
-## Step 2 — Open Cloud Spirit and check the live video
+## Step 2: Open Cloud Spirit and check the live video
 
 Open **Cloud Spirit**. It finds the A6 automatically, and the **Live Video** tab shows the camera picture.
 
-## Step 3 — Point the A6 at Traqcare
+## Step 3: Point the A6 at Traqcare
 
 1. Tap the **settings (gear) icon** at the top right.
 2. Tap **JT808**.
@@ -76,7 +76,7 @@ Open **Cloud Spirit**. It finds the A6 automatically, and the **Live Video** tab
   <Shot src="/img/a6/app-jt808.jpg" alt="JT808 page with Main IP d4.traqcare.com, Main port 5101 and the Save button highlighted in red" width={240} caption="3. Change Main IP (主IP) and Main port (主端口), then tap Save" />
 </Shots>
 
-## Step 4 — Turn on parking recording
+## Step 4: Turn on parking recording
 
 1. Go back to **Settings** and tap **General**.
 2. Tap **TLR** (time-lapse recording), choose **24H** and tap **Confirm**.
@@ -90,7 +90,7 @@ Open **Cloud Spirit**. It finds the A6 automatically, and the **Live Video** tab
 
 These keep recording while the vehicle is parked, as long as the A6 has power (see [Installation](./installation.md#3-connect-the-power)).
 
-## Step 5 — Find your Device ID
+## Step 5: Find your Device ID
 
 In Cloud Spirit, go to **Settings → JT808** and look for **Phone Number**. **This number is the A6's Device ID.** Write it down.
 
@@ -104,7 +104,7 @@ If the Device ID starts with **0**, leave out that first 0 everywhere in Traqcar
 
 You can now disconnect your phone from the A6's Wi-Fi.
 
-## Step 6 — Add the A6 to your Traqcare account
+## Step 6: Add the A6 to your Traqcare account
 
 1. Log in at [track.traqcare.com](https://track.traqcare.com).
 2. Go to **Settings** (gear icon) → **Devices** → **Add Device**.
@@ -143,7 +143,7 @@ If you don't see an **Activate** link, your supplier can activate the device for
 The A6 needs to be **activated** before it shows up as online and before you can use it on Traqcare.
 :::
 
-## Step 7 — Turn on the sensors and set up the cameras
+## Step 7: Turn on the sensors and set up the cameras
 
 1. Open the **Device Sensors** tab and switch these **on**:
 
@@ -175,7 +175,7 @@ Leave the other sensors off.
   <Shot src="/img/a6/traqcare-camera-settings.png" alt="Camera Settings tab with 2 channels, device ID and video platform Traqcare" width={620} />
 </Shots>
 
-## Step 8 — Check that it's online and watch live video
+## Step 8: Check that it's online and watch live video
 
 1. Open the **Map View** in Traqcare.
 2. Find your A6 in the vehicle list. Within a few minutes it turns **online** (coloured instead of grey).
@@ -185,8 +185,24 @@ Leave the other sensors off.
   <Shot src="/img/a6/traqcare-map-camera.png" alt="Traqcare Map View with the camera icon next to a vehicle highlighted" width={720} caption="Click the camera icon next to the vehicle" />
 </Shots>
 
-If you see live video from both cameras, **your A6 is set up correctly**. 🎉
+If you see live video from both cameras, your A6 is set up correctly.
 
-Not online after 5 minutes? See [Troubleshooting](./troubleshooting.md#a6-is-not-online-on-traqcare).
+**Next:** [Test your A6](./test-device.md)
 
-**Next:** [Test Your A6](./test-device.md)
+## Common questions
+
+### Why is my A6 not online on Traqcare?
+
+Go through the checklist in [Troubleshooting](./troubleshooting.md#a6-is-not-online-on-traqcare). The usual causes are a SIM without data, a Device ID entered with its leading 0, or an A6 that isn't activated yet.
+
+### What is the A6's Wi-Fi password?
+
+`12345678`. Press the power button twice quickly to turn the Wi-Fi on, then join the network named A6-xxxx.
+
+### Which server and port does the A6 use for Traqcare?
+
+In Cloud Spirit, under **Settings → JT808**: 主IP (Main IP) `d4.traqcare.com` and 主端口 (Main port) `5101`. In Traqcare, choose JT808 (5101).
+
+### Where do I find the A6's Device ID?
+
+In Cloud Spirit, under **Settings → JT808 → Phone Number**. Leave out a leading 0 if there is one.

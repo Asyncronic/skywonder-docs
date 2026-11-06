@@ -1,13 +1,13 @@
 ---
 id: specifications
-title: A6 — Specifications
+title: A6 dashcam specifications
 sidebar_label: "Specifications"
-description: Hardware specifications for the A6 4G cloud dashcam.
+description: "A6 4G cloud dashcam specifications: front 2K and rear 720P/1080P cameras, 4G, GPS, Wi-Fi, memory card and power."
 sidebar_position: 5
 keywords: [A6, specifications, hardware, 2K, 720P, 4G CAT1, GPS, BeiDou, TF card, power, ACC]
 ---
 
-# A6 — Specifications
+# A6 dashcam specifications
 
 | Item | Specification |
 |------|---------------|

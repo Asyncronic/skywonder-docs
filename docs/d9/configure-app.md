@@ -1,23 +1,23 @@
 ---
 id: configure-app
-title: D9 — Traqcam Connect Configuration
+title: Set up and calibrate the D9 with the Traqcam Connect app
 sidebar_label: "Traqcam Connect Configuration"
-description: Pair the D9 with the Traqcam Connect mobile app, enable ADAS/DMS rendering, and run ADAS & DMS calibration.
+description: Connect your phone to the D9 dashcam over Wi-Fi, turn on the ADAS and DMS overlays in the Traqcam Connect app, enter the vehicle measurements and calibrate the AI.
 sidebar_position: 4
-keywords: [D9, Traqcam Connect, ADAS calibration, DMS calibration, AI settings, device Wi-Fi]
+keywords: [Traqcam Connect, D9 Traqcam Connect, D9 Wi-Fi password, ADAS calibration, DMS calibration, dashcam AI settings, D9 simulated speed]
 ---
 
-# D9 — Traqcam Connect Configuration
+# Set up and calibrate the D9 with the Traqcam Connect app
 
-**Traqcam Connect** is the official mobile app for configuring every camera device supported by Traqcare, including the D9. Use it to preview the cameras, tune the AI algorithms, calibrate ADAS / DMS, and point the device at the Traqcare platform.
+Traqcam Connect is the phone app for setting up the cameras that work with Traqcare, the D9 included. With it you can see both camera images, change the AI settings, calibrate ADAS and DMS, and point the D9 at Traqcare.
 
 :::info
-Traqcam Connect handles **both** local device configuration and Traqcare platform onboarding. For the step-by-step onboarding flow, see [Make It Online on Traqcare](./make-online.md).
+Connecting the D9 to Traqcare also happens in this app. That part has its own page: [Make it online on Traqcare](./make-online.md).
 :::
 
-## Video Walkthrough
+## Video walkthrough
 
-Watch the short video below for a hands-on walkthrough of using Traqcam Connect with a D9 device.
+This short video shows Traqcam Connect working with a D9.
 
 <div style={{display: 'flex', justifyContent: 'center', margin: '20px 0'}}>
   <iframe
@@ -32,80 +32,78 @@ Watch the short video below for a hands-on walkthrough of using Traqcam Connect 
   ></iframe>
 </div>
 
-## 1. Install & Prepare the App
+## 1. Install the app
 
-1. Download **Traqcam Connect** from the App Store (iOS) or Google Play (Android).
-2. Open the app and accept the permissions prompt — allow **Location** and **Wi-Fi** access so the app can reach the device network.
+1. Download **Traqcam Connect** from the App Store (iPhone) or Google Play (Android).
+2. Open it and allow **Location** and **Wi-Fi** access. The app needs both to find the D9.
 
-## 2. Connect to the Device's Wi-Fi
+## 2. Connect your phone to the D9's Wi-Fi
 
-1. Install the D9 and power it on according to the [Installation guide](./installation.md).
-2. Press the **Wi-Fi button** on the side of the D9 to enable its Wi-Fi hotspot.
-3. On your phone, open Wi-Fi settings and connect to the D9 hotspot.
-   - **SSID:** the **device IMEI / Device ID** (printed on the device or the box).
-   - **Password:** `12345678`
-4. Return to Traqcam Connect — it will automatically pair with the device and show the main dashboard.
+1. Install the D9 and switch it on (see [Installation](./installation.md)).
+2. Press the **Wi-Fi button** on the side of the D9 to turn on its Wi-Fi.
+3. On your phone, open the Wi-Fi settings and join the D9's network:
+   - Network name: the D9's IMEI / Device ID (printed on the device and the box).
+   - Password: `12345678`
+4. Go back to Traqcam Connect. It connects to the D9 by itself and opens the main screen.
 
 :::warning
-A D9 can only be connected to **one mobile phone at a time**. Make sure no other phone is connected to its Wi-Fi or the pairing will fail.
+Only one phone can connect to a D9 at a time. If another phone is on its Wi-Fi, yours won't connect.
 :::
 
-## 3. Turn On ADAS & DMS Rendering
+## 3. Turn on the ADAS and DMS overlays
 
-From the Traqcam Connect dashboard:
+On the Traqcam Connect main screen:
 
 1. Open the **AI** section.
 2. Turn on:
-   - **ADAS Render** — draws lane / vehicle overlays on the front camera.
-   - **DMS Render** — draws face / seatbelt boxes on the cabin camera.
-3. Review and optionally adjust each sub-warning (Fatigue, Distraction, Smoking, Calling, Seatbelt Detection, etc.) — see [AI Features](./ai-features.md) for the default thresholds.
-4. Set the **Steering Wheel Direction** to **Left** or **Right** to match your vehicle.
+   - **ADAS Render**, which draws lane and vehicle boxes on the road camera image;
+   - **DMS Render**, which draws face and seatbelt boxes on the cabin camera image.
+3. Check each warning (Fatigue, Distraction, Smoking, Calling, Seatbelt Detection and the rest) and change it if you need to. [AI features](./ai-features.md) lists the default settings.
+4. Set **Steering Wheel Direction** to **Left** or **Right** to match the vehicle.
 
-## 4. Enter Vehicle Geometry (Advanced)
+## 4. Enter the vehicle measurements (Advanced)
 
-Accurate geometry lets ADAS estimate distances correctly.
-
-Open **AI → Advanced** and fill in:
+With the right measurements, ADAS can judge distances correctly. Open **AI → Advanced** and fill in:
 
 | Field | What to enter |
 |-------|---------------|
-| **Car Type** | Small / Medium / Large (per the app presets) |
-| **Camera Height** | Height of the D9 from the ground, in cm |
-| **Lens → front bumper** | Distance from the lens to the front of the vehicle, in cm |
-| **Lens → left wheel** | Lateral distance from the lens to the left wheel, in cm |
-| **Lens → right wheel** | Lateral distance from the lens to the right wheel, in cm |
+| Car Type | Small, Medium or Large |
+| Camera Height | Height of the D9 above the ground, in cm |
+| Lens → front bumper | Distance from the lens to the front of the vehicle, in cm |
+| Lens → left wheel | Side distance from the lens to the left wheel, in cm |
+| Lens → right wheel | Side distance from the lens to the right wheel, in cm |
 
 :::tip
-These values are optional, but filling them in markedly improves ADAS accuracy — especially Lane Departure and Virtual Bumper.
+These fields are optional, but filling them in makes ADAS much more accurate, especially Lane Departure and Virtual Bumper.
 :::
 
-## 5. ADAS & DMS Calibration
+## 5. Calibrate ADAS and DMS
 
-After rendering is enabled, calibration runs automatically while driving.
+Once the overlays are on, calibration runs by itself while you drive.
 
 :::note
-ADAS and DMS calibration only progresses when vehicle speed is **> 20 km/h**. At lower speeds the calibration percentage (0–100 %) will pause.
+Calibration only moves forward above 20 km/h. Below that speed the percentage (0 to 100 %) pauses.
 :::
 
-### DMS calibration
+### DMS (driver camera)
 
-1. In **Real-time monitoring**, switch to the **cabin (internal) channel**.
-2. Adjust the mounting angle so the app **clearly captures the face and chest** of the driver.
-3. You should see a **green face box** and a **blue seatbelt box** appear.
+1. In **Real-time monitoring**, switch to the cabin camera.
+2. Angle the D9 so the app clearly sees the driver's face and chest.
+3. A green box appears around the face and a blue box around the seatbelt.
 
-### ADAS calibration
+### ADAS (road camera)
 
-1. Switch back to the **front camera** channel.
-2. Adjust the camera angle so the **vanishing point of the road is as close to the middle of the image as possible**.
+1. Switch back to the road camera.
+2. Angle the camera so the point where the road disappears into the distance is as close to the middle of the image as you can get it.
 3. Drive above 20 km/h until calibration reaches 100 %.
 
-## 6. Verify AI Triggers
+## 6. Verify AI triggers
 
-For initial testing you have two options:
+There are two ways to test the AI:
 
-- **Outdoor test.** Drive the vehicle above the trigger speed (default 30 km/h). AI alarms and voice prompts should fire normally.
-- **Indoor test (simulated speed).** In Traqcam Connect, open the system / firmware info panel and tap the firmware version once — a prompt confirms simulated speed is enabled. The device restarts; simulated speed is cleared after the next restart.
+- **On the road.** Drive faster than the trigger speed (30 km/h by default). The AI alarms and voice prompts should work as normal.
+- **Indoors, with simulated speed.** In Traqcam Connect, open the system or firmware information panel and tap the firmware version once. A message confirms that simulated speed is on, and the D9 restarts. The next restart turns simulated speed off again.
 
-## Next Step
+## Next step
 
-Proceed to [Make It Online on Traqcare](./make-online.md) to point the device at the Traqcare platform and register it in your account.
+Go to [Make it online on Traqcare](./make-online.md) to connect the D9 to Traqcare and add it to your account.

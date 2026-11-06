@@ -1,63 +1,61 @@
 ---
 id: intro
-title: Supported Devices
-description: Catalogue of dashcams and GPS trackers supported by the Traqcare platform.
+title: Skywonder dashcams and GPS trackers that work with Traqcare
+description: Setup guides for every Skywonder dashcam, MDVR and GPS tracker that works with Traqcare, with the server and port each one uses and what you need before you start.
 sidebar_position: 1
-keywords: [devices, GPS tracker, dashcam, ADAS, JT808, GT06, Traqcare devices]
+keywords: [Skywonder devices, Traqcare devices, supported GPS trackers, supported dashcams, AI dashcam, MDVR, GPS watch, JT808, GT06, d4.traqcare.com]
 slug: /intro
 ---
 
-# Supported Devices
+# Skywonder dashcams and GPS trackers that work with Traqcare
 
-This site is the official reference for installing, configuring, and activating every device supported by the **Traqcare** platform, split into two families:
+These guides show you how to install each Skywonder device, set it up and get it online on Traqcare. There are two kinds of device:
 
-- 🎥 **Dashcams** — AI cameras with ADAS and DMS for driver-behaviour monitoring and video evidence.
-- 📡 **GPS Trackers** — Wired and wireless trackers for real-time location, geofencing, and vehicle control.
+- **Dashcams and MDVRs:** cameras with AI that warn the driver (ADAS and DMS) and keep video of what happened.
+- **GPS trackers:** wired and battery trackers, and a GPS watch, for live location and vehicle control.
 
-Each device guide covers the same things in the same order, so the flow is always predictable:
+The dashcam guides are split into pages: overview, specifications, installation, getting it online on Traqcare, testing, AI features and troubleshooting. Each GPS tracker has a single page that takes you from the box to online.
 
-1. **Overview** — what the device is and when to use it
-2. **Specifications** — hardware, ports, protocols, power
-3. **Installation** — physical mounting, wiring, SIM / SD card
-4. **Configuration** — on-device or in-app settings
-5. **Make It Online on Traqcare** — platform onboarding and activation
-6. **Commands** — common manual commands
-7. **Troubleshooting** — LEDs, errors, recovery
+## Dashcams and MDVRs
 
-## 🎥 Dashcams
+| Device | What it is | Protocol |
+|--------|-----------|----------|
+| [D9](./d9/overview.md) | Two-camera AI dashcam with ADAS and DMS | JT/T808, JT/T1078 |
+| [D22](./d22/overview.mdx) | Two-camera 4G dashcam, AI optional | JT/T808, JT/T1078 |
+| [D12](./d12/overview.mdx) | 10.1-inch touchscreen MDVR, up to 5 cameras, ADAS, DMS and blind spot detection | JT/T808, JT/T1078 |
+| [A6](./a6/overview.mdx) | 4G cloud dashcam, front 2K and rear 720P (Cloud Spirit app) | JT/T808 |
 
-| Device | Category | Protocol | Status |
-|--------|----------|----------|--------|
-| [**D9 Driving Assistance**](./d9/overview.md) | Dual-camera ADAS + DMS dashcam | JT/T808, JT/T1078 | ✅ Available |
-| [**D22**](./d22/overview.mdx) | 2-channel 4G dashcam, optional ADAS + DMS | JT/T808, JT/T1078 | ✅ Available |
-| [**D12**](./d12/overview.mdx) | 10.1" touchscreen, up to 5 cameras, ADAS + DMS + BSD | JT/T808, JT/T1078 | ✅ Available |
-| [**A6**](./a6/overview.mdx) | 4G cloud dashcam, front 2K + rear 720P (Cloud Spirit app) | JT/T808 | ✅ Available |
+## GPS trackers
 
-## 📡 GPS Trackers
+| Device | What it is | Protocol |
+|--------|-----------|----------|
+| [GT11](./gt11/make-online.mdx) | GPS watch with SOS, for people | GT11 |
+| [H9](./h9/make-online.mdx) | Wired vehicle tracker with relay | GT06 |
+| [J10](./j10/make-online.mdx) | Wired vehicle tracker with relay | GT06 |
+| [W07](./w07/make-online.mdx) | Battery tracker with SOS, no wiring | GT06 |
+| [H8](./h8/bluetooth-fuel-sensor.mdx) | GPS tracker; guide for its Bluetooth fuel sensor | JT808 |
 
-| Device | Category | Protocol | Status |
-|--------|----------|----------|--------|
-| [**GT11**](./gt11/make-online.mdx) | GPS watch with SOS (people) | GT11 | ✅ Available |
-| [**H9**](./h9/make-online.mdx) | Wired vehicle tracker with relay | GT06 | ✅ Available |
-| [**J10**](./j10/make-online.mdx) | Wired vehicle tracker with relay | GT06 | ✅ Available |
-| [**W07**](./w07/make-online.mdx) | Wireless battery tracker with SOS | GT06 | ✅ Available |
-| [**H8**](./h8/bluetooth-fuel-sensor.mdx) | GPS tracker with Bluetooth fuel sensor support | JT808 | ✅ Bluetooth fuel sensor guide |
-| GT06 / GT06N | Wired GPS tracker | GT06 | 🕗 Coming soon |
-| JT/T808 Devices | Generic JT808 trackers | JT808 2013 / 2019 | 🕗 Coming soon |
+Guides for GT06 / GT06N and other JT/T808 trackers are coming.
 
-## Before You Start
+## Before you start
 
-Before onboarding any device on Traqcare you will need:
+For any device you need:
 
-- An **active Traqcare account** ([track.traqcare.com](https://track.traqcare.com)) with enough coins to activate the device.
-- The **device IMEI / Device ID** (printed on the device or the box).
-- A **working SIM card** with an active mobile data plan (for cellular devices).
-- The platform server details:
-  - **Main server:** `d4.traqcare.com`
-  - **Main port:** `5101`
-  - **Main protocol:** `JT808 (2013)` for JT808 devices
-- Access to the appropriate configuration app / tool for that device family — for D9 and D22, the **Traqcam Connect** mobile app; for A6, the **Cloud Spirit** app.
+- a Traqcare account at [track.traqcare.com](https://track.traqcare.com), with coins to activate the device (you can also add the device first and activate it later);
+- the device's IMEI or Device ID, printed on the device or its box;
+- a SIM card with mobile data and the PIN code turned off.
+
+Every device connects to the server `d4.traqcare.com`. The port depends on the device:
+
+| Devices | Port |
+|---------|------|
+| D9, D22, D12, A6 (JT808, protocol 2013) | `5101` |
+| GT11 | `5106` |
+| H9, J10 | `6128` |
+| W07 | `5025` |
+
+You also need the setup app for some dashcams: **Traqcam Connect** for the D9 and D22, and **Cloud Spirit** for the A6. The trackers are set up by SMS from any phone.
 
 :::tip
-If your device isn't listed yet, check back soon — we are rolling out one device family at a time. The fastest way to confirm support is to check whether a matching protocol adapter exists in the Traqcare gateway.
+Don't see your device? Ask your supplier whether it works with Traqcare.
 :::

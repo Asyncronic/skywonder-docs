@@ -1,13 +1,13 @@
 ---
 id: troubleshooting
-title: A6 — Troubleshooting
+title: A6 dashcam troubleshooting
 sidebar_label: "Troubleshooting"
-description: Fixes for common A6 dashcam problems — Wi-Fi not showing, app can't connect, not online on Traqcare, no video, no GPS and parking recording.
+description: "Fixes for common A6 dashcam problems: Wi-Fi not showing, app can't connect, not online on Traqcare, no video, no GPS and parking recording."
 sidebar_position: 4
 keywords: [A6, dashcam, troubleshooting, offline, no video, Wi-Fi, Cloud Spirit, Device ID, Sentry Mode]
 ---
 
-# A6 — Troubleshooting
+# A6 dashcam troubleshooting
 
 ## Quick reference
 
@@ -22,18 +22,18 @@ keywords: [A6, dashcam, troubleshooting, offline, no video, Wi-Fi, Cloud Spirit,
 | Protocol in Traqcare | **JT808 (5101)** |
 | Number of Channels | **2** |
 
-## The A6's Wi-Fi doesn't appear
+## Why doesn't the A6's Wi-Fi show up on my phone?
 
 - Make sure the A6 is switched on and powered.
 - Press the power button (⏻) **twice quickly** and listen for the sound.
 - Refresh the Wi-Fi list on your phone.
 
-## The app won't connect
+## Why won't the Cloud Spirit app connect to the A6?
 
 - Make sure your phone is still connected to the A6's Wi-Fi. Phones sometimes switch back to another network because the A6 has "no internet". Turn off mobile data while you set up the A6.
 - The Wi-Fi password is `12345678`.
 
-## A6 is not online on Traqcare
+## Why is my A6 not online on Traqcare? {#a6-is-not-online-on-traqcare}
 
 Check these in order:
 
@@ -44,23 +44,23 @@ Check these in order:
 5. **Activated:** in **Settings → Devices**, if the A6's row still shows an **Activate** link, click it and choose a plan. No coins? Ask your supplier (Skywonder or your reseller) to add coins or activate it for you.
 6. **Restart:** in Cloud Spirit, tap **Settings → Restart Device**, or switch the power off and on. Then wait 5 minutes.
 
-## Online, but no live video
+## Why is the A6 online but showing no live video?
 
 - In Traqcare **Device Sensors**, **IGNITION** (`acc`), **POWER** (`power`), **CAMERA** and **VIDEO CAMERA** must all be on.
 - In **Camera Settings**, **DeviceId** must be the same as the **IMEI / Unique ID**, and **Video Platform** must be **Traqcare**.
 - **Number of Channels** must be **2**.
 - Video needs a good 4G signal. Try again where the signal is stronger.
 
-## The location is wrong or missing
+## Why is the A6's location wrong or missing?
 
 - GPS needs a view of the sky. Indoors, the A6 can be online without a location. Move it outside or near a window.
 
-## Nothing is recorded while parked
+## Why doesn't the A6 record while the vehicle is parked?
 
 - Check that **Sentry Mode** is on and **TLR** is set to **24H** in **Settings → General**.
 - Parking recording needs power while the ignition is off. Use the **hardwire kit** with the **red** wire on constant power.
 
-## Video isn't being recorded at all
+## Why isn't the A6 recording any video?
 
 - Use a **Class 10 or faster** TF card. In Cloud Spirit, check **Settings → SD Card**. Replace the card if it's damaged.
 

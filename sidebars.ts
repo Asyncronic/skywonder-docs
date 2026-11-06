@@ -6,12 +6,12 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'Dashcams',
-      collapsed: false,
+      collapsed: true,
       items: [
         {
           type: 'category',
           label: 'D9 — Driving Assistance (ADAS + DMS)',
-          collapsed: false,
+          collapsed: true,
           items: [
             'd9/overview',
             'd9/specifications',
@@ -27,7 +27,7 @@ const sidebars: SidebarsConfig = {
         {
           type: 'category',
           label: 'D22 — 2-Channel 4G Dashcam',
-          collapsed: false,
+          collapsed: true,
           items: [
             'd22/overview',
             'd22/specifications',
@@ -41,7 +41,7 @@ const sidebars: SidebarsConfig = {
         {
           type: 'category',
           label: 'D12 — 10.1" AI Display (5 Cameras)',
-          collapsed: false,
+          collapsed: true,
           items: [
             'd12/overview',
             'd12/specifications',
@@ -55,7 +55,7 @@ const sidebars: SidebarsConfig = {
         {
           type: 'category',
           label: 'A6 — 4G Wi-Fi Dashcam',
-          collapsed: false,
+          collapsed: true,
           items: [
             'a6/overview',
             'a6/specifications',
@@ -75,7 +75,7 @@ const sidebars: SidebarsConfig = {
     {
       type: 'category',
       label: 'GPS Trackers',
-      collapsed: false,
+      collapsed: true,
       items: [
         {type: 'doc', id: 'gt11/make-online', label: 'GT11 GPS watch'},
         {type: 'doc', id: 'h9/make-online', label: 'H9 wired tracker'},
@@ -84,7 +84,7 @@ const sidebars: SidebarsConfig = {
         {
           type: 'category',
           label: 'H8',
-          collapsed: false,
+          collapsed: true,
           items: ['h8/bluetooth-fuel-sensor'],
         },
       ],

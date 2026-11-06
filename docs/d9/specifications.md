@@ -1,114 +1,114 @@
 ---
 id: specifications
-title: D9 — Specifications
+title: D9 dashcam specifications, wiring and LED lights
 sidebar_label: "Specifications"
-description: Full hardware specifications for the D9 Driving Assistance device.
+description: D9 AI dashcam specifications, including cameras, power, memory card, the meaning of each LED light and the power harness wire colours.
 sidebar_position: 2
-keywords: [D9, specifications, hardware, camera, power, GPS, 4G]
+keywords: [D9 specifications, D9 wiring, D9 wire colours, D9 LED lights, D9 power harness, dashcam specs, 9-36V dashcam]
 ---
 
-# D9 — Specifications
+# D9 dashcam specifications, wiring and LED lights
 
-## Host
+## Main unit
 
 | Item | Specification |
 |------|---------------|
-| CPU | ARM Cortex-A53 dual-core, up to 1.2 GHz |
-| RAM | 2 GB 16-bit DDR3(L) |
-| Wi-Fi | Supported |
-| 4G | Supported |
-| GPS | Supported |
+| Processor | ARM Cortex-A53 dual-core, up to 1.2 GHz |
+| Memory | 2 GB 16-bit DDR3(L) |
+| Wi-Fi | Yes |
+| 4G | Yes |
+| GPS | Yes |
 | Operating system | Linux |
-| G-Sensor | 3-axis accelerometer |
-| Storage | TF card up to 256 GB, Class 10+, FAT32 |
-| Power supply | 9–36 V DC |
+| G-sensor | 3-axis accelerometer |
+| Memory card | TF (microSD) card up to 256 GB, Class 10 or faster, FAT32 |
+| Power | 9 to 36 V DC |
 
-## Video & Audio
+## Video and audio
 
 | Item | Specification |
 |------|---------------|
-| Video codec | H.265 / H.264 |
-| Audio codec | PCM, WAV |
-| Built-in speaker | Yes, monaural |
-| Built-in microphone | Yes, monaural |
+| Video format | H.265 / H.264 |
+| Audio format | PCM, WAV |
+| Built-in speaker | Yes, mono |
+| Built-in microphone | Yes, mono |
 
-## Front Camera
+## Road camera
 
 | Item | Specification |
 |------|---------------|
 | Sensor | 1/2.9", 2 MP CMOS |
-| FOV | D: 125° / H: 105° / V: 58° |
+| Field of view | Diagonal 125°, horizontal 105°, vertical 58° |
 | Resolution | 1920 × 1080 |
-| Frame rate | 1080p @ 30 fps |
+| Frame rate | 1080p at 30 fps |
 
-## Internal (Cabin) Camera
+## Cabin camera
 
 | Item | Specification |
 |------|---------------|
 | Sensor | 1/3", 2 MP CMOS |
-| FOV | D: 120° / H: 100° / V: 45° |
+| Field of view | Diagonal 120°, horizontal 100°, vertical 45° |
 | Resolution | 1920 × 1080 |
-| Frame rate | 1080p @ 30 fps |
+| Frame rate | 1080p at 30 fps |
 
-## Shell & Physical
+## Size and weight
 
 | Item | Specification |
 |------|---------------|
-| Type | Independent |
-| Color | Black |
+| Type | Standalone unit |
+| Colour | Black |
 | Weight | 198 g |
-| Dimensions | 116 × 66 × 38 mm |
+| Size | 116 × 66 × 38 mm |
 
-## Operating Environment
+## Operating conditions
 
 | Item | Specification |
 |------|---------------|
 | Operating temperature | −20 °C to +70 °C |
 | Storage temperature | −30 °C to +80 °C |
-| Relative humidity | 10 % – 90 %, non-condensing |
-| Atmospheric pressure | 860 – 1060 mbar |
+| Humidity | 10 % to 90 %, non-condensing |
+| Air pressure | 860 to 1060 mbar |
 
-## LED Indicators
+## LED indicators
 
-The D9 has three LEDs on its front face.
+The D9 has three lights on the front.
 
-| LED | Colour | State | Meaning |
-|-----|--------|-------|---------|
-| Recording | Red / Blue | Off | Power disconnected |
-| Recording | Blue | Solid | System running normally, not recording |
-| Recording | Red | Solid | Video recording in progress |
+| Light | Colour | Looks like | Meaning |
+|-------|--------|------------|---------|
+| Recording | Red / Blue | Off | No power |
+| Recording | Blue | Steady | Running, not recording |
+| Recording | Red | Steady | Recording video |
 | 4G | Yellow | Off | No 4G signal |
-| 4G | Yellow | Blinking | 4G signal present, platform not yet connected |
-| 4G | Yellow | Solid | 4G up and online on the platform |
+| 4G | Yellow | Blinking | 4G signal, not connected to the platform yet |
+| 4G | Yellow | Steady | Connected and online on the platform |
 | GPS | Green | Off | No GPS signal |
-| GPS | Green | Blinking | GPS signal, not yet positioned |
-| GPS | Green | Solid | GPS signal acquired and positioned |
+| GPS | Green | Blinking | GPS signal, no position yet |
+| GPS | Green | Steady | GPS position found |
 
-## Wiring — Main Power Harness (PWR)
+## Power harness wiring (PWR)
 
 ### Standard harness (bare wires)
 
-| Pin | Wire colour | Signal | Description |
-|-----|-------------|--------|-------------|
-| 1 | Red | **B+** | Power input positive, 9–36 V, to car battery + |
-| 2 | Black | **GND** | Ground, to car battery − |
-| 3 | Yellow | **ACC** | Vehicle ACC / ignition detect |
-| 4 | White | **SOS** | SOS emergency button (SM-A dock) |
-| 5 | Blue | **SOS** | SOS emergency button (SM-A dock) |
-| 5 | Orange | **RIGHT-IN** | Right turn-signal input |
-| 6 | Green | **LEFT-IN** | Left turn-signal input |
-| 7 | Black | **GPS** | 4-pin BMW head for external GPS module |
-| 8 | Black | **AHD1** | Third AHD camera input (reserved, 4-pin BMW head) |
+| Pin | Wire colour | Signal | Connect to |
+|-----|-------------|--------|------------|
+| 1 | Red | B+ | Battery positive, 9 to 36 V |
+| 2 | Black | GND | Battery negative |
+| 3 | Yellow | ACC | Ignition (ACC) |
+| 4 | White | SOS | SOS button (SM-A connector) |
+| 5 | Blue | SOS | SOS button (SM-A connector) |
+| 5 | Orange | RIGHT-IN | Right turn signal |
+| 6 | Green | LEFT-IN | Left turn signal |
+| 7 | Black | GPS | External GPS module (4-pin BMW connector) |
+| 8 | Black | AHD1 | Third AHD camera (reserved, 4-pin BMW connector) |
 
-### Customised harness (4-pin Molex)
+### Custom harness (4-pin Molex)
 
-| Pin | Wire colour | Signal | Description |
-|-----|-------------|--------|-------------|
-| 9 | Purple | **TX** | RS-232 TX, signal output |
-| 10 | Brown | **RX** | RS-232 RX, signal input |
-| 11 | Pink | **5V** | 5 V output |
-| 12 | Black | **GND** | RS-232 ground |
+| Pin | Wire colour | Signal | Use |
+|-----|-------------|--------|-----|
+| 9 | Purple | TX | RS-232 transmit |
+| 10 | Brown | RX | RS-232 receive |
+| 11 | Pink | 5V | 5 V output |
+| 12 | Black | GND | RS-232 ground |
 
 :::warning
-Always verify wire colours against the harness label (**PWR**) before connecting. Reversed polarity on B+/GND can damage the unit.
+Check the wire colours against the label on the harness (PWR) before you connect anything. Swapping B+ and GND can damage the D9.
 :::

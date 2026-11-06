@@ -1,15 +1,15 @@
 ---
 id: ai-features
-title: D12 — AI Features (ADAS, DMS & BSD)
+title: "D12 AI alarms: ADAS, DMS and blind spot detection"
 sidebar_label: "AI Features (ADAS, DMS & BSD)"
-description: Set up which camera does which AI job on the D12, and how each AI alarm (DMS, ADAS, BSD) is triggered.
+description: Choose which D12 camera does which AI job (front, rear, side blind spot, driver) and see when each DMS, ADAS and BSD alarm fires.
 sidebar_position: 6
 keywords: [D12, AI, ADAS, DMS, BSD, blind spot, fatigue, phone, smoking, distraction, seat belt, forward collision, lane departure, simulated speed]
 ---
 
 import {Shots, Shot} from '@site/src/components/Shots';
 
-# D12 — AI Features (ADAS, DMS & BSD)
+# D12 AI alarms: ADAS, DMS and blind spot detection
 
 The D12 runs AI on its cameras and warns the driver with a **voice message** when it sees a risk. Every alarm is also **sent to Traqcare**.
 
@@ -51,7 +51,7 @@ All AI alarms need the vehicle to be moving faster than **30 km/h** (GPS speed).
 
 Most alarms have a **sensitivity** of **High**, **Medium** (default) or **Low**. Higher sensitivity warns sooner.
 
-### DMS — driver alarms
+### DMS: driver alarms
 
 | Alarm | When it triggers (Medium) | Voice warning |
 |-------|---------------------------|---------------|
@@ -63,7 +63,7 @@ Most alarms have a **sensitivity** of **High**, **Medium** (default) or **Low**.
 
 When several DMS alarms happen at once, the most important one is announced first: fatigue, then phone, distraction, smoking and seat belt.
 
-### ADAS — road alarms
+### ADAS: road alarms
 
 Only works on a channel set to an **ADAS** job, with a camera facing the road ahead.
 

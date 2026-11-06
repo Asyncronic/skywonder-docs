@@ -1,15 +1,15 @@
 ---
 id: make-online
-title: D22 — Make It Online on Traqcare
+title: How to connect the D22 dashcam to Traqcare
 sidebar_label: "Make It Online on Traqcare"
-description: Step-by-step guide to point the D22 at Traqcare with the Traqcam Connect app, add it to your account, and watch live video.
+description: "Connect the D22 (WD02) dashcam to Traqcare with the Traqcam Connect app: Wi-Fi password, server d4.traqcare.com port 5101, Device ID without the leading 0, and live video."
 sidebar_position: 4
 keywords: [D22, WD02, Traqcare, Traqcam Connect, onboarding, activation, JT808, 5101, d4.traqcare.com, Device ID]
 ---
 
 import {Shots, Shot} from '@site/src/components/Shots';
 
-# D22 — Make It Online on Traqcare
+# How to connect the D22 dashcam to Traqcare
 
 By the end of this page your D22 is **online on Traqcare** and you can watch its live video.
 
@@ -32,7 +32,7 @@ By the end of this page your D22 is **online on Traqcare** and you can watch its
 | 6 | Set up the cameras | Traqcare |
 | 7 | Check that it's online and watch live video | Traqcare |
 
-## Step 1 — Connect your phone to the D22's Wi-Fi
+## Step 1: Connect your phone to the D22's Wi-Fi
 
 The D22 turns on its own Wi-Fi automatically when it powers up.
 
@@ -44,7 +44,7 @@ The D22 turns on its own Wi-Fi automatically when it powers up.
 Your phone may say the D22's Wi-Fi has **no internet**. That's expected, so stay connected. If your phone keeps switching back to mobile data or another Wi-Fi, turn off mobile data until you finish Step 3.
 :::
 
-## Step 2 — Log in to the D22 in Traqcam Connect
+## Step 2: Log in to the D22 in Traqcam Connect
 
 1. Open **Traqcam Connect**.
 2. Tap **Settings** at the bottom of the screen.
@@ -56,7 +56,7 @@ The settings page opens with the device name **WD02** at the top. That is the na
   <Shot src="/img/d22/app-login.jpg" alt="Traqcam Connect login screen with password field and Sign In button" width={220} caption="Password: 111111" />
 </Shots>
 
-## Step 3 — Point the D22 at Traqcare
+## Step 3: Point the D22 at Traqcare
 
 1. Under **Network Settings**, tap **Center Server**.
 2. Tap **Center Server1**.
@@ -79,7 +79,7 @@ The settings page opens with the device name **WD02** at the top. That is the na
 
 You can now disconnect your phone from the D22's Wi-Fi.
 
-## Step 4 — Add the D22 to your Traqcare account
+## Step 4: Add the D22 to your Traqcare account
 
 1. Log in at [track.traqcare.com](https://track.traqcare.com).
 2. Go to **Settings** (gear icon) → **Devices** → **Add Device**.
@@ -126,7 +126,7 @@ If you don't see an **Activate** link, your supplier can activate the device for
 The D22 needs to be **activated** before it shows up as online and before you can use it on Traqcare.
 :::
 
-## Step 5 — Turn on the camera sensors
+## Step 5: Turn on the camera sensors
 
 Open the **Device Sensors** tab and switch these **on**:
 
@@ -144,7 +144,7 @@ Leave the other sensors off.
   <Shot src="/img/d22/traqcare-sensors-2.png" alt="Device Sensors tab with CAMERA and VIDEO CAMERA switched on" width={420} />
 </Shots>
 
-## Step 6 — Set up the cameras
+## Step 6: Set up the cameras
 
 When **VIDEO CAMERA** is on, a **Camera Settings** tab appears. Open it and fill in:
 
@@ -160,14 +160,30 @@ Click **Submit**. If you chose a plan in Step 4, the coins are used and the D22 
   <Shot src="/img/d22/traqcare-camera-settings.png" alt="Camera Settings tab with 2 channels, device ID and video platform Traqcare" width={620} />
 </Shots>
 
-## Step 7 — Check that it's online and watch live video
+## Step 7: Check that it's online and watch live video
 
 1. Open the **Map View** in Traqcare.
 2. Find your D22 in the vehicle list. Within a few minutes it turns **online** (coloured instead of grey).
 3. Click the vehicle, then click the **camera icon** to open live video.
 
-If you see live video from the cameras, **your D22 is set up correctly**. 🎉
+If you see live video from the cameras, your D22 is set up correctly.
 
-Not online after 5 minutes? See [Troubleshooting](./troubleshooting.md#d22-is-not-online-on-traqcare).
+**Next:** [Test your D22](./test-device.mdx). It takes about 10 minutes and checks that everything works.
 
-**Next:** [Test Your D22](./test-device.mdx). It takes about 10 minutes and checks everything works.
+## Common questions
+
+### Why is my D22 not online on Traqcare?
+
+Go through the checklist in [Troubleshooting](./troubleshooting.md#d22-is-not-online-on-traqcare). The usual causes are a SIM without data, a Device ID entered with its leading 0, or a D22 that isn't activated yet.
+
+### What is the D22's Wi-Fi password?
+
+The Wi-Fi network is named after the D22's IMEI and the password is `88888888` (eight 8s). Inside Traqcam Connect, the settings password is `111111` (six 1s).
+
+### Which server and port does the D22 use for Traqcare?
+
+In **Center Server1**: protocol JT808-2013 (shown as `JT808-2013-M1`), server `d4.traqcare.com`, port `5101`. In Traqcare, choose JT808 (5101).
+
+### Why does the Traqcam Connect app show WD02 instead of D22?
+
+The app lists only the D9, WD02 and S202. The D22 is set up the same way as the WD02, so it appears under that name. You don't need to change anything.

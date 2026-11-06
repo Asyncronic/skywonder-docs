@@ -1,13 +1,13 @@
 ---
 id: specifications
-title: D12 — Specifications
+title: D12 MDVR specifications and wiring
 sidebar_label: "Specifications"
-description: Hardware specifications and screen status icons for the D12 10.1-inch driving assistance display.
+description: D12 10.1-inch MDVR specifications, power wiring and what each status icon on the screen means.
 sidebar_position: 2
 keywords: [D12, specifications, hardware, 5 channel, AHD, 4G, GPS, SD card, mSATA, status icons]
 ---
 
-# D12 — Specifications
+# D12 MDVR specifications and wiring
 
 ## Technical specifications
 

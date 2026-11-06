@@ -1,144 +1,152 @@
 ---
 id: ai-features
-title: D9 — AI Features (ADAS & DMS)
+title: D9 AI alarms explained (ADAS and DMS)
 sidebar_label: "AI Features (ADAS & DMS)"
-description: Full reference for every ADAS and DMS alarm on the D9 — trigger conditions, sensitivity levels, and voice prompts.
+description: Every ADAS and DMS alarm on the D9 dashcam, including forward collision, lane departure, fatigue, distraction, phone, smoking and seatbelt, with when each one fires, its sensitivity levels and the voice prompt.
 sidebar_position: 6
-keywords: [D9, ADAS, DMS, fatigue, distraction, smoking, phone, seatbelt, lane departure, forward collision]
+keywords: [D9 ADAS, D9 DMS, forward collision warning, lane departure warning, fatigue driving alarm, driver distraction alarm, phone use detection, smoking detection, seatbelt detection, dashcam voice prompts]
 ---
 
-# D9 — AI Features (ADAS & DMS)
+# D9 AI alarms explained (ADAS and DMS)
 
-The D9 uses on-device machine vision to automatically identify road hazards and unsafe driver behaviours. Every detected event triggers a **local voice alarm** for the driver and is **synchronised to the Traqcare platform** as an alert.
+The D9's cameras recognise road hazards and unsafe driving by themselves. Each time the AI spots one, the D9 warns the driver out loud and sends an alert to Traqcare.
 
 :::note
-**Global trigger condition.** All AI algorithms require vehicle speed > **30 km/h** by default. Outdoor testing uses GPS speed. For indoor / bench testing, use simulated-speed mode (see [Traqcam Connect Configuration](./configure-app.md#6-verify-ai-triggers)).
+**All AI alarms need a speed above 30 km/h by default.** On the road the D9 uses GPS speed. To test indoors or on a bench, use simulated speed (see [Traqcam Connect setup](./configure-app.md#6-verify-ai-triggers)).
 :::
 
 :::warning
-AI alerts **cannot replace the driver's judgement**. Recognition accuracy is not 100 % and varies with weather, lighting, and road conditions. The risk of using the device remains with the user.
+AI alerts don't replace the driver's judgement. Recognition is not 100 % accurate and changes with weather, light and road conditions. The user remains responsible for driving safely.
 :::
 
----
+Each alarm below has three sensitivity levels. High warns earliest and most often; Low warns latest and least often.
 
-## ADAS — Advanced Driver Assistance
+## ADAS: road alarms
 
 ### Forward Collision Warning (FCW)
 
-Real-time recognition of the relative speed between the ego vehicle and the vehicle ahead. Warns the driver when a collision is likely, giving enough time to brake.
+Measures how fast you are closing on the vehicle ahead and warns early enough to brake.
 
-- **Trigger:** speed above the minimum warning speed, a vehicle detected in the trajectory, estimated TTC below the safe threshold.
-- **Minimum warning speed (km/h):** default **> 30**, adjustable 10–90.
+- **Fires when:** you are above the minimum speed, a vehicle is in your path, and the time to collision (TTC) drops below the limit.
+- **Minimum speed:** above 30 km/h by default, adjustable from 10 to 90.
 - **Sensitivity:**
   - High: `TTC ≤ 3.5 s`
-  - Medium *(default)*: `TTC ≤ 2.7 s`
+  - Medium (default): `TTC ≤ 2.7 s`
   - Low: `TTC ≤ 1.8 s`
 - **Voice:** *"Pay attention to the front vehicle."*
 
 ### Pedestrian Collision Warning (PCW)
 
-Detects pedestrians, bicycles, and motorcycles in front of the vehicle and warns of potential collision.
+Spots pedestrians, bicycles and motorcycles in front of the vehicle.
 
-- **Trigger:** speed within the warning range, front pedestrian within 5 m of the vehicle.
-- **Minimum warning speed (km/h):** default **10–60**.
+- **Fires when:** your speed is in the warning range and a pedestrian is within 5 m in front of the vehicle.
+- **Speed range:** 10 to 60 km/h by default.
 - **Sensitivity:**
-  - High: `absTTC ≤ 1.6 s`, warning range 0.1 m outside the vehicle
-  - Medium *(default)*: `absTTC ≤ 1.3 s`, warning range 0 m
-  - Low: `absTTC ≤ 1.0 s`, warning range −0.1 m
+  - High: `absTTC ≤ 1.6 s`, warning zone 0.1 m outside the vehicle
+  - Medium (default): `absTTC ≤ 1.3 s`, warning zone 0 m
+  - Low: `absTTC ≤ 1.0 s`, warning zone −0.1 m
 - **Voice:** *"Watch out for pedestrians."*
 
 ### Lane Departure Warning (LDW)
 
-Detects unconscious lane departure without turn-signal activation.
+Warns when the vehicle drifts out of its lane without the turn signal on.
 
-- **Trigger:** speed above the minimum, no turn signal, vehicle deviates from lane centre and touches a clearly visible lane line.
-- **Minimum warning speed (km/h):** default **> 30**, adjustable 10–90.
-- **Sensitivity (distance from outer wheel edge to lane line):**
-  - High: `≤ 0.15 m`, cooldown 0.7 s
-  - Medium: `≤ 0 m`, cooldown 1.0 s
-  - Low: `≤ −0.15 m`, cooldown 1.5 s
+- **Fires when:** you are above the minimum speed, the turn signal is off, and the vehicle drifts from the middle of the lane onto a clearly visible lane line.
+- **Minimum speed:** above 30 km/h by default, adjustable from 10 to 90.
+- **Sensitivity (distance from the outer edge of the wheel to the lane line):**
+  - High: `≤ 0.15 m`, 0.7 s between alarms
+  - Medium: `≤ 0 m`, 1.0 s between alarms
+  - Low: `≤ −0.15 m`, 1.5 s between alarms
 - **Voice:** *"Lane departure."*
 
 ### Virtual Bumper
 
-Low-speed collision avoidance with the vehicle ahead.
+Helps avoid bumping into the vehicle ahead at low speed.
 
-- **Minimum warning speed (km/h):** **1–30**.
+- **Speed range:** 1 to 30 km/h.
 - **Sensitivity:**
-  - High: distance to front car ≤ 3–5 m and closing.
-  - Medium: distance ≤ 2–4 m and closing.
-  - Low: distance ≤ 1–3 m and closing.
+  - High: 3 to 5 m from the vehicle ahead and getting closer.
+  - Medium: 2 to 4 m and getting closer.
+  - Low: 1 to 3 m and getting closer.
 - **Voice:** *"Keep a safe distance."*
 
 ### Start-the-Car Reminder
 
-Reminds the driver to start moving when the vehicle in front has pulled away from a stop.
+Tells the driver to move off when the vehicle in front has pulled away.
 
 - **Sensitivity:**
-  - High: ego stopped ≥ 4 s, distance to front ≤ 6.5 m, front vehicle moved ≥ 0.6 s and ≥ 0.6 m away.
-  - Medium: ego stopped ≥ 5 s, distance ≤ 6 m, front moved ≥ 1 s and ≥ 1 m away.
+  - High: you have been stopped for 4 s or more, 6.5 m or less behind the vehicle ahead, and it has moved away for at least 0.6 s and 0.6 m.
+  - Medium: stopped for 5 s or more, 6 m or less behind, and it has moved away for at least 1 s and 1 m.
   - Low: `speed ≤ 5` **and** `timeStopped ≥ 5` **and** `distanceToVehicleAhead ≤ 6` **and** `timeVehicleAheadAway ≥ 2.5` **and** `distanceVehicleAheadAway ≥ 2`.
 - **Voice:** *"Please start."*
 
----
-
-## DMS — Driver Monitoring
+## DMS: driver alarms
 
 ### Fatigue Driving Alarm
 
-Detects eye closure and yawning.
+Watches for closed eyes and yawning.
 
-- **Minimum warning speed (km/h):** default **> 30**, adjustable 10–90.
+- **Minimum speed:** above 30 km/h by default, adjustable from 10 to 90.
 - **Sensitivity:**
-  - High: eyes closed / mouth open ≥ **1 s**, lip height/width ratio ≥ **0.4**.
-  - Medium *(default)*: ≥ **2 s**, ratio ≥ **0.5**.
-  - Low: ≥ **3 s**, ratio ≥ **0.6**.
+  - High: eyes closed or mouth open for 1 s or more, lip height to width ratio 0.4 or more.
+  - Medium (default): 2 s or more, ratio 0.5 or more.
+  - Low: 3 s or more, ratio 0.6 or more.
 - **Voice:** *"Please remember to take a break."*
 
 ### Distracted Attention Warning
 
-Detects the driver not looking at the road (looking around, searching inside the cabin).
+Fires when the driver looks away from the road, for example looking around or searching inside the cabin.
 
-- **Minimum warning speed (km/h):** default **> 30**.
+- **Minimum speed:** above 30 km/h by default.
 - **Sensitivity:**
-  - High: face pose ≥ 1 s with pitch ≥ 30° **or** yaw ≥ 30°.
-  - Medium: ≥ 2 s with pitch / yaw ≥ 35°.
-  - Low: ≥ 3 s with pitch / yaw ≥ 40°.
+  - High: head turned up, down or sideways by 30° or more for 1 s.
+  - Medium: 35° or more for 2 s.
+  - Low: 40° or more for 3 s.
 - **Voice:** *"Please focus on driving."*
 
 ### Smoke Alarm
 
-Detects smoking in the cabin.
+Spots smoking in the cabin.
 
-- **Minimum warning speed (km/h):** default **> 30**.
+- **Minimum speed:** above 30 km/h by default.
 - **Sensitivity:**
-  - High: smoking ≥ **1 s**.
-  - Medium: smoking ≥ **2 s**.
-  - Low: smoking ≥ **3 s**.
+  - High: smoking for 1 s or more.
+  - Medium: 2 s or more.
+  - Low: 3 s or more.
 - **Voice:** *"No smoking."*
 
 ### Phone / Calling Warning
 
-Detects phone use while driving.
+Spots phone use while driving.
 
-- **Minimum warning speed (km/h):** default **> 30**.
+- **Minimum speed:** above 30 km/h by default.
 - **Sensitivity:**
-  - High: call duration ≥ **1 s**.
-  - Medium: call duration ≥ **2 s**, phone held above the chin.
-  - Low: call duration ≥ **3 s**, phone above the chin, mouth opening to speak.
+  - High: on a call for 1 s or more.
+  - Medium: 2 s or more, with the phone held above the chin.
+  - Low: 3 s or more, phone above the chin and the driver's mouth moving.
 - **Voice:** *"Please do not use your mobile phone."*
 
 ### Seatbelt Detection
 
-Warns when the driver is not wearing a seatbelt.
+Warns when the driver isn't wearing a seatbelt.
 
-- **Minimum warning speed (km/h):** default **> 30**, adjustable 10–90.
+- **Minimum speed:** above 30 km/h by default, adjustable from 10 to 90.
 - **Sensitivity:**
-  - High: no seatbelt ≥ **5 s**.
-  - Medium: no seatbelt ≥ **10 s**.
-  - Low: no seatbelt ≥ **15 s**.
+  - High: no seatbelt for 5 s.
+  - Medium: 10 s.
+  - Low: 15 s.
 - **Voice:** *"Please fasten your seatbelt."*
 
 :::tip
-For correct detection the seatbelt must be **unobstructed and clearly visible** to the cabin camera — large coats or cross-body bags will cause false negatives.
+The cabin camera has to see the seatbelt clearly. A thick coat or a cross-body bag can hide it, and then the D9 may miss it.
 :::
+
+## Common questions
+
+### Why doesn't the D9 give AI alarms when the vehicle is parked?
+
+The AI alarms only work above a minimum speed, 30 km/h by default. To test them while standing still, turn on simulated speed in Traqcam Connect (see [Traqcam Connect setup](./configure-app.md#6-verify-ai-triggers)).
+
+### Can I make the D9's AI alarms less sensitive?
+
+Yes. Each alarm has High, Medium and Low sensitivity, and most have an adjustable minimum speed. Change them in Traqcam Connect under **AI**.

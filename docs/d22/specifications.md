@@ -1,13 +1,13 @@
 ---
 id: specifications
-title: D22 — Specifications
+title: D22 dashcam specifications and wiring
 sidebar_label: "Specifications"
-description: Full hardware specifications for the D22 2-channel 4G dash camera.
+description: "D22 two-camera 4G dashcam specifications: cameras, 4G, GPS, memory card, power, D22-A and D22-B versions and power wire colours."
 sidebar_position: 2
 keywords: [D22, WD02, specifications, hardware, 4G, GPS, power, TF card]
 ---
 
-# D22 — Specifications
+# D22 dashcam specifications and wiring
 
 ## Main features
 

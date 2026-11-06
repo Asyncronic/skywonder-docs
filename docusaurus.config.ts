@@ -152,7 +152,7 @@ const config: Config = {
         {
           title: 'Dashcams',
           items: [
-            {label: 'All Dashcams', to: '/docs/intro#-dashcams'},
+            {label: 'All Dashcams', to: '/docs/intro#dashcams-and-mdvrs'},
             {label: 'D9 Driving Assistance', to: '/docs/d9/overview'},
             {label: 'D22 4G Dashcam', to: '/docs/d22/overview'},
             {label: 'D12 AI Display', to: '/docs/d12/overview'},
@@ -162,7 +162,7 @@ const config: Config = {
         {
           title: 'GPS Trackers',
           items: [
-            {label: 'All Trackers', to: '/docs/intro#-gps-trackers'},
+            {label: 'All Trackers', to: '/docs/intro#gps-trackers'},
             {label: 'H8 Bluetooth Fuel Sensor', to: '/docs/h8/bluetooth-fuel-sensor'},
           ],
         },

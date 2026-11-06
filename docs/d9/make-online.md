@@ -1,62 +1,62 @@
 ---
 id: make-online
-title: D9 — Make It Online on Traqcare
+title: How to connect the D9 dashcam to Traqcare
 sidebar_label: "Make It Online on Traqcare"
-description: Step-by-step guide to point a D9 at the Traqcare platform and activate it in your account.
+description: Point the D9 AI dashcam at Traqcare with the Traqcam Connect app (d4.traqcare.com, port 5101), add it to your account, turn on the camera sensors and watch live video.
 sidebar_position: 5
-keywords: [D9, Traqcare, Traqcam Connect, onboarding, activation, JT808, 5101, platform settings]
+keywords: [D9 Traqcare, connect dashcam to Traqcare, D9 server settings, d4.traqcare.com 5101, JT808 dashcam setup, Traqcam Connect platform, dashcam live video]
 ---
 
-# D9 — Make It Online on Traqcare
+# How to connect the D9 dashcam to Traqcare
 
-This is the primary onboarding flow. By the end of this page the D9 will appear **online** on Traqcare and be ready to stream video.
+When you finish this page, the D9 shows as online on Traqcare and you can watch its live video.
 
 You need:
 
-- A powered and installed D9 (see [Installation](./installation.md)).
-- An active Traqcare account with enough **coins** to activate a device.
-- The **Device ID** (printed on the device / box).
-- The **Traqcam Connect** mobile app installed.
+- a D9 that is installed and has power (see [Installation](./installation.md));
+- a Traqcare account with enough coins to activate a device;
+- the D9's Device ID, printed on the device and the box;
+- the Traqcam Connect app on your phone.
 
-## 1. Power the Device
+## 1. Power the D9
 
 Connect the power harness:
 
-- **Red** and **Yellow** → positive terminal of the power supply
-- **Black** → negative terminal
+- red and yellow to the positive (+) of the power supply;
+- black to the negative (−).
 
-Wait for the device to boot (LEDs come alive).
+Wait for the D9 to start. Its lights come on.
 
-## 2. Connect to the Device Wi-Fi
+## 2. Connect your phone to the D9's Wi-Fi
 
 1. Press the **Wi-Fi button** on the side of the D9.
-2. On your phone, enable Wi-Fi and connect to the D9's network.
-   - **SSID:** the **device IMEI / Device ID** (printed on the device or the box)
-   - **Password:** `12345678`
+2. On your phone, turn on Wi-Fi and join the D9's network:
+   - Network name: the D9's IMEI / Device ID (printed on the device and the box)
+   - Password: `12345678`
 
 ## 3. Open Traqcam Connect
 
-Once Wi-Fi is connected, open the **Traqcam Connect** app. It will automatically pair with the device and show the main dashboard:
+With the phone on the D9's Wi-Fi, open **Traqcam Connect**. It connects to the D9 by itself and shows the main screen, with these sections:
 
 > Status Info · AI · System · **Platform** · Wlan · Dial · Real-time monitoring · Video download · Log download · Export Configuration
 
-## 4. Set the Platform Parameters
+## 4. Enter the Traqcare server
 
-Tap **Platform** and change the following fields:
+Tap **Platform** and change these fields:
 
 | Field | Value |
 |-------|-------|
-| **Main Server Address** | `d4.traqcare.com` |
-| **Main Port Number** | `5101` |
-| **Main Protocol Type** | `2013` |
+| Main Server Address | `d4.traqcare.com` |
+| Main Port Number | `5101` |
+| Main Protocol Type | `2013` |
 
 Tap **Save**.
 
 :::tip
-You can optionally configure a **Sub Server** (secondary endpoint) for failover — Traqcare will accept dual-platform uplinks. Leave it untouched if you do not have a specific fallback requirement.
+You can also fill in a **Sub Server** as a backup, and Traqcare accepts a D9 that reports to two platforms. If you don't need one, leave it as it is.
 :::
 
-## 5. Add the Device in Traqcare
+## 5. Add the D9 to Traqcare
 
 1. Log in at [track.traqcare.com](https://track.traqcare.com).
 2. Go to **Settings → Devices**.
@@ -66,69 +66,80 @@ Fill in the **Device Details** tab:
 
 | Field | Value |
 |-------|-------|
-| **Client** | Select the account that owns the device |
-| **IMEI / Unique ID** | The D9's **Device ID** (must match the value set in Traqcam Connect) |
-| **Protocol / Port** | **JT808 (5101)** |
-| **Model Name** | `D9` |
-| **Device Type** | Wired |
-| **Device Timezone** | Match the vehicle's timezone |
-| **Object Name** | Vehicle name — any label you like |
-| **Object Type** | `Car` (or the matching asset type) |
-| **Subscription Term** | Pick a plan — coins will be deducted to activate |
+| Client | The account that owns the D9 |
+| IMEI / Unique ID | The D9's Device ID. It must match the one in Traqcam Connect. |
+| Protocol / Port | JT808 (5101) |
+| Model Name | `D9` |
+| Device Type | Wired |
+| Device Timezone | The vehicle's time zone |
+| Object Name | A name for the vehicle, anything you like |
+| Object Type | `Car`, or the matching type |
+| Subscription Term | A plan. Coins are taken to activate the D9. |
 
-Click **Submit** to proceed.
+## 6. Turn on the camera sensors
 
-## 6. Enable the Camera Sensors
+In the same Add Device window, open the **Device Sensors** tab and switch on:
 
-Open the **Device Sensors** tab of the Add Device dialog and toggle **ON**:
-
-- **IGNITION** — parameter: `acc`, reading: `Direct`
-- **POWER** — parameter: `power`, reading: `Direct`
+- **IGNITION**, parameter `acc`, reading type `Direct`
+- **POWER**, parameter `power`, reading type `Direct`
 - **CAMERA**
 - **VIDEO CAMERA**
 
-Leave the rest off unless the vehicle has that hardware.
+Leave the other sensors off unless the vehicle has that hardware.
 
-## 7. Configure Camera Settings
+## 7. Fill in the camera settings
 
-After **VIDEO CAMERA** is enabled, a new **Camera Settings** tab appears. Fill in:
+Switching on **VIDEO CAMERA** adds a **Camera Settings** tab. Fill it in:
 
 | Field | Value |
 |-------|-------|
-| **Number of Channels** | `4` (D9 supports up to 4 channels incl. optional 3rd AHD camera) |
-| **Device ID** | The same D9 Device ID used in step 5 |
-| **Video Platform** | `Traqcare` |
+| Number of Channels | `4` (the D9 has up to 4 channels, counting the optional third AHD camera) |
+| Device ID | The same Device ID you used in step 5 |
+| Video Platform | `Traqcare` |
 
-Click **Submit** to finish registration.
+Click **Submit** to finish.
 
-:::info
-Video Platform options:
-- **Traqcare** — watch inside Traqcare (simplest, recommended).
-- **Traqcare Embedded** — watch on another platform using Traqcare's server credentials.
-- **Other Platform** — watch on a third-party platform with your own credentials (requires Account, Password, Video IP, Video Port).
+:::info Which Video Platform to choose
+- **Traqcare**: watch the video inside Traqcare. This is the simplest choice.
+- **Traqcare Embedded**: watch on another platform using Traqcare's server credentials.
+- **Other Platform**: watch on a third-party platform with your own credentials. You'll need its Account, Password, Video IP and Video Port.
 :::
 
-## 8. Verify the Device Is Online
+## 8. Check that the D9 is online
 
-1. Go to the **Map View** in Traqcare.
-2. Find the newly added object in the tree. When the D9 reports in, it turns **online** (green/coloured icon instead of grey).
-3. Click the **camera icon** on the object to open the live video feed.
+1. Open the **Map View** in Traqcare.
+2. Find the new vehicle in the list. Once the D9 reports in, its icon changes from grey to a colour.
+3. Click the **camera icon** next to the vehicle to open live video.
 
-If the device does not come online within a few minutes, check:
+Once it's online you can:
 
-- **4G LED** on the D9 — should be **solid yellow**.
-- **GPS LED** — should be **solid green** (blinking is fine indoors).
-- **SIM card** — data plan active, not PIN-locked.
-- **Device ID** in Traqcare **matches exactly** what Traqcam Connect shows.
-- **Platform settings** were **saved** in Traqcam Connect (re-open Platform to confirm).
+- watch live video from the Map View;
+- play back recorded video from **Video Playback**;
+- receive ADAS and DMS alarms on the **Alerts** page;
+- send commands to the D9 (see [Commands](./commands.md)).
 
-See [Troubleshooting](./troubleshooting.md) for the full checklist.
+## Common questions
 
-## Done
+### Why is my D9 not showing online on Traqcare?
 
-The device is now online on Traqcare. You can:
+Check these:
 
-- Stream live video from Map View.
-- Pull back recorded footage from **Video Playback**.
-- Receive AI alarms (ADAS / DMS) on the **Alerts** page.
-- Send remote commands — see [Commands](./commands.md).
+- The 4G light on the D9 should be steady yellow.
+- The GPS light should be steady green. Blinking is normal indoors.
+- The SIM card needs an active data plan and no PIN code.
+- The Device ID in Traqcare must match the one in Traqcam Connect exactly.
+- The Platform settings must be saved in Traqcam Connect. Open **Platform** again to check.
+
+[Troubleshooting](./troubleshooting.md) has the full checklist.
+
+### Which server and port does the D9 use for Traqcare?
+
+Main Server Address `d4.traqcare.com`, Main Port Number `5101`, Main Protocol Type `2013`. In Traqcare, choose the protocol JT808 (5101).
+
+### What is the D9's Wi-Fi password?
+
+`12345678`. The network name is the D9's IMEI / Device ID. Press the Wi-Fi button on the side of the D9 to turn the Wi-Fi on.
+
+### How many channels should I enter for the D9?
+
+`4`. That covers the two built-in cameras and the optional third AHD camera.
