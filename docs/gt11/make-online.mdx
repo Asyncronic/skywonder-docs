@@ -12,12 +12,12 @@ import {Shots, Shot} from '@site/src/components/Shots';
 
 The GT11 is a GPS watch with an SOS button. Families use it for children and elderly relatives, and companies give it to staff who work alone. It sends its location to Traqcare over the mobile network, so you can see where the wearer is on the map.
 
-To set it up, you send two text messages to the watch and then add it to your Traqcare account.
+To set it up, you send two text messages (SMS) to the watch and then add it to your Traqcare account.
 
 **You will need:**
 
 - The GT11 and a SIM card with mobile data. Turn off the SIM's PIN code first (put the SIM in any phone to do this).
-- Any phone that can send text messages.
+- Any phone that can send text messages (SMS).
 - A login at [track.traqcare.com](https://track.traqcare.com). Coins to activate the watch help, but you can also activate it later (see Step 4).
 
 ## The steps at a glance
@@ -25,8 +25,8 @@ To set it up, you send two text messages to the watch and then add it to your Tr
 | Step | What you do | Where |
 |:----:|-------------|-------|
 | 1 | Put in the SIM card and switch the watch on | GT11 |
-| 2 | Text the watch to get its Device ID | Your phone |
-| 3 | Text the watch to connect it to Traqcare | Your phone |
+| 2 | Send the watch an SMS to get its Device ID | Your phone |
+| 3 | Send the watch an SMS to connect it to Traqcare | Your phone |
 | 4 | Add the watch to your account | Traqcare |
 | 5 | Check that it shows online | Traqcare |
 
@@ -40,17 +40,17 @@ To set it up, you send two text messages to the watch and then add it to your Tr
   <Shot src="/img/gt11/gt11-buttons.jpg" alt="Front of the GT11 GPS watch with buttons 1, 2, SOS and the microphone button" width={320} caption="Hold SOS for 3 seconds to switch on" />
 </Shots>
 
-From now on you send text messages to the phone number of the SIM card inside the watch. You'll usually find that number on the card the SIM came in.
+From now on you send text messages (SMS) to the phone number of the SIM card inside the watch. You'll usually find that number on the card the SIM came in.
 
-## Step 2: Text the watch to get its Device ID
+## Step 2: Send the watch an SMS to get its Device ID
 
-Send this text message to the watch:
+Send this text message (SMS) to the watch:
 
 ```text
 pw,123456,ts#
 ```
 
-The watch texts back a list of its settings. Three lines matter:
+The watch replies by SMS with a list of its settings. Three lines matter:
 
 | Line in the reply | What it is |
 |-------------------|------------|
@@ -66,9 +66,9 @@ The watch texts back a list of its settings. Three lines matter:
 Traqcare knows the GT11 by its short ID (10 digits, like `9705364990`). If you enter the 15-digit IMEI instead, the watch won't show online.
 :::
 
-## Step 3: Text the watch to connect it to Traqcare
+## Step 3: Send the watch an SMS to connect it to Traqcare
 
-Send this text message to the watch:
+Send this text message (SMS) to the watch:
 
 ```text
 pw,123456,ip,d4.traqcare.com,5106#
