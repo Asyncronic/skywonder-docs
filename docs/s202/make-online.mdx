@@ -2,8 +2,8 @@
 id: make-online
 title: How to set up the S202 4G camera on Traqcare
 sidebar_label: "S202 4G camera"
-description: "Connect the S202 4G vehicle camera to Traqcare: SIM, memory card and antennas, the Traqcam Connect app over 4G, server d4.traqcare.com port 5101 (JT808-2013), Device ID without the leading 0, and live video."
-keywords: [S202, S202 camera, S202 4G camera, vehicle camera, 4G dashcam, Traqcam Connect, S202 Cloud, JT808, JT808-2013, 5101, d4.traqcare.com, Device ID, live video]
+description: "Connect the S202 4G vehicle camera to Traqcare: SIM, memory card and antennas, the Traqcam Connect app over 4G, server d4.traqcare.com port 5101 (JT808-2013), Device ID (the last 12 digits of the IMEI), and live video."
+keywords: [S202, S202 camera, S202 4G camera, vehicle camera, 4G dashcam, Traqcam Connect, S202 Cloud, JT808, JT808-2013, 5101, d4.traqcare.com, S202 Device ID, IMEI, live video]
 ---
 
 import {Shots, Shot} from '@site/src/components/Shots';
@@ -19,7 +19,7 @@ You set it up with the **Traqcam Connect** app, which reaches the S202 over 4G, 
 - The S202, its GPS and 4G antennas, and a power supply.
 - A SIM card with mobile data, with the PIN code turned off (put the SIM in any phone to do this).
 - A memory card (TF / microSD) for recording.
-- The S202's **Device ID**. If you can't find it, ask your supplier.
+- The S202's **Device ID**: the last 12 digits of the IMEI printed on its label (see Step 1).
 - An Android phone with **Traqcam Connect**, free on Google Play, and any phone that can send text messages (SMS).
 - A login at [track.traqcare.com](https://track.traqcare.com). Coins to activate the S202 help, but you can also activate it later (see Step 4).
 
@@ -43,8 +43,16 @@ You set it up with the **Traqcam Connect** app, which reaches the S202 over 4G, 
 
 <Shots>
   <Shot src="/img/s202/s202-front.jpg" alt="Front of the S202 4G vehicle camera with its antenna, lens and infrared lights" width={220} caption="The S202" />
-  <Shot src="/img/s202/s202-back.jpg" alt="Back of the S202 with the GPS and 4G antenna connectors, the power cable and the S202 label" width={300} caption="Antenna connectors on the back: GPS on the left, 4G on the right" />
+  <Shot src="/img/s202/s202-back.jpg" alt="Back of the S202 with the GPS and 4G antenna connectors, the power cable and the S202 label" width={300} caption="GPS on the left, 4G on the right. The label shows the IMEI." />
 </Shots>
+
+**Write down the Device ID now.** The IMEI on the S202's label is 15 digits long. The Device ID is its **last 12 digits**: leave out the first 3.
+
+| IMEI on the label | Device ID |
+|-------------------|-----------|
+| `862415072454801` | `415072454801` |
+
+You need the Device ID in Traqcam Connect (Step 2) and in Traqcare (Steps 4 and 6).
 
 ## Step 2: Open the S202 in Traqcam Connect
 
@@ -191,6 +199,10 @@ If it still won't come online, send your supplier the S202's Device ID and a scr
 ### Why is there no live video from my S202?
 
 Check that **CAMERA** and **VIDEO CAMERA** are switched on in **Device Sensors**, that **Number of Channels** is **1**, and that the **DeviceId** in **Camera Settings** matches the IMEI / Unique ID exactly, both without the leading 0.
+
+### Where do I find the S202's Device ID?
+
+Take the 15-digit IMEI from the label on the back of the S202 and keep its last 12 digits. For example, IMEI `862415072454801` gives Device ID `415072454801`. If those 12 digits start with 0, leave out that 0 in Traqcare.
 
 ### Do I need Wi-Fi to set up the S202?
 
