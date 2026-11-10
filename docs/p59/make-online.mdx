@@ -33,12 +33,12 @@ To set it up, you switch it on, send it a text message (SMS), and add it to your
 ## Step 1: Put in the SIM card and switch it on
 
 1. Put the SIM card into the P59.
-2. Press and hold the button for 3 seconds to switch it on.
+2. Press and hold the power button for 3 seconds to switch it on. It's the small silver button on the right side.
 
 If the battery is flat, charge it first. The charging contacts are on the back, below the label.
 
 <Shots>
-  <Shot src="/img/p59/p59-front.jpg" alt="Front of the P59 GPS tracker with buttons on both sides" width={230} caption="The P59" />
+  <Shot src="/img/p59/p59-front.jpg" alt="Front of the P59 GPS tracker with black buttons on both sides and the silver power button on the right side" width={230} caption="The power button is the silver one on the right side" />
   <Shot src="/img/p59/p59-back-label.jpg" alt="Back of the P59 GPS tracker with the Device ID label (charging input 5V 1.0A) and four charging contacts" width={230} caption="The Device ID is on the label on the back" />
 </Shots>
 
@@ -133,7 +133,7 @@ Work through these checks in order:
 2. The IMEI / Unique ID in Traqcare must match the `ID:` in the `CXZT` reply exactly.
 3. Send `CXZT` again. The `IP:` line should show `D4.TRAQCARE.COM 5101`. If it doesn't, repeat Step 2.
 4. The protocol in Traqcare must be JT808 (5101).
-5. The tracker must be switched on and charged. The `BAT:` value in the `CXZT` reply shows the battery level.
+5. The tracker must be switched on (hold the silver power button for 3 seconds) and charged. The `BAT:` value in the `CXZT` reply shows the battery level.
 6. The SIM needs mobile data, enough credit and no PIN code. The `APN:` line in the `CXZT` reply shows the internet (APN) setting the tracker uses. For a new SIM, ask the mobile operator which APN it needs.
 
 If it still won't come online, send your supplier the P59's Device ID and a screenshot of the reply to `CXZT`.
@@ -145,6 +145,10 @@ On the label on the back of the tracker, and after `ID:` in the reply to `CXZT`.
 ### Which server and port does the P59 use for Traqcare?
 
 Server `d4.traqcare.com`, port `5101`, with the JT808 protocol. The SMS command that sets the server is `IP d4.traqcare.com 5101`.
+
+### How do I switch on the P59?
+
+Press and hold the silver power button on the right side for 3 seconds. If nothing happens, charge the P59 first.
 
 ### Does the P59 need any wiring?
 
