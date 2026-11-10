@@ -1,7 +1,7 @@
 ---
 id: configure-app
 title: Set up and calibrate the D9 with the Traqcam Connect app
-sidebar_label: "Traqcam Connect Configuration"
+sidebar_label: "Traqcam Connect setup"
 description: Connect your phone to the D9 dashcam over Wi-Fi, turn on the ADAS and DMS overlays in the Traqcam Connect app, enter the vehicle measurements and calibrate the AI.
 sidebar_position: 4
 keywords: [Traqcam Connect, D9 Traqcam Connect, D9 Wi-Fi password, ADAS calibration, DMS calibration, dashcam AI settings, D9 simulated speed]

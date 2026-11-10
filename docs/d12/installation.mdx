@@ -12,20 +12,22 @@ import {Shots, Shot} from '@site/src/components/Shots';
 # How to install the D12 MDVR and its cameras
 
 :::tip Testing before installing?
-You can set up and test the D12 on a desk first with a 12 V power supply. Do steps 1 to 4 below, then go to [Make It Online on Traqcare](./make-online.mdx). Install it in the vehicle once everything works.
+You can set up and test the D12 on a desk first with a 12 V power supply. Do steps 1 to 4 below, then go to [Make it online on Traqcare](./make-online.mdx). Install it in the vehicle once everything works.
 :::
 
 ## 1. Insert the SIM card and SD card
 
-Do this **with the power off**.
+Do this with the power off.
 
-1. Use a screwdriver to open the small cover on the **top edge** of the D12.
-2. Insert the **SIM card** and the **SD card** into the slots marked **SIM** and **SD**.
+1. Use a screwdriver to open the small cover on the top edge of the D12.
+2. Put the SIM card and the SD card into the slots marked **SIM** and **SD**.
 3. Close the cover again.
 
-- **SIM card:** must have an active **mobile data plan**, with the SIM PIN turned off.
-- **SD card:** good quality, Class 10 or faster, up to 512 GB.
-- **mSATA hard drive (optional):** if you ordered one, it fits in the **MINI SATA** compartment on the back.
+What to use:
+
+- SIM card: one with an active mobile data plan and its PIN code turned off.
+- SD card: a good-quality card, Class 10 or faster, up to 512 GB.
+- mSATA hard drive (optional): if you ordered one, it fits in the **MINI SATA** compartment on the back.
 
 <Shots>
   <Shot src="/img/d12/d12-card-slots.jpg" alt="Open card cover on top of the D12 showing the SD and SIM slots" width={420} caption="SIM and SD slots under the top cover" />
@@ -33,21 +35,21 @@ Do this **with the power off**.
 
 ## 2. Connect the cameras and antennas
 
-All connectors are on the **back** of the D12, labelled from left to right: **GPS · CH5 · CH4 · CH3 · CH2 · CH1 · USB · 4G**.
+All the connectors are on the back of the D12. From left to right they are labelled GPS, CH5, CH4, CH3, CH2, CH1, USB and 4G.
 
-1. **Cameras:** plug each camera into its channel (**CH1 to CH5**) and screw the connector ring on firmly. Use the channel that matches what the camera is for:
+1. Plug each camera into its channel, CH1 to CH5, and screw the connector ring on firmly. Use the channel that matches the camera's job:
 
 | Channel | Camera |
 |---------|--------|
-| **CH1** | Front blind-spot (BSD) camera |
-| **CH2** | Rear blind-spot (BSD) camera |
-| **CH3** | Left blind-spot (BSD) camera |
-| **CH4** | **Driver (DMS) camera**, facing the driver |
-| **CH5** | Right blind-spot (BSD) camera |
+| CH1 | Front blind-spot (BSD) camera |
+| CH2 | Rear blind-spot (BSD) camera |
+| CH3 | Left blind-spot (BSD) camera |
+| CH4 | Driver (DMS) camera, facing the driver |
+| CH5 | Right blind-spot (BSD) camera |
 
-2. **GPS antenna:** screw it onto the **GPS** connector (far left).
-3. **4G antenna:** screw it onto the **4G** connector (far right).
-4. **Power cable:** connect the power / video input cable (the one with the labelled wires) to the D12 and tighten the connector.
+2. Screw the GPS antenna onto the **GPS** connector, on the far left.
+3. Screw the 4G antenna onto the **4G** connector, on the far right.
+4. Connect the power and video input cable (the one with the labelled wires) to the D12 and tighten the connector.
 
 <Shots>
   <Shot src="/img/d12/d12-back-connected.jpg" alt="Back of the D12 with cameras on CH1 to CH5 and the GPS and 4G antennas connected" width={420} caption="Cameras and antennas connected" />
@@ -56,15 +58,15 @@ All connectors are on the **back** of the D12, labelled from left to right: **GP
 
 ## 3. Connect the power
 
-The D12 runs on **9–36 V DC**, which covers both 12 V and 24 V vehicles. The power wires are labelled.
+The D12 runs on 9 to 36 V DC, so it works in both 12 V and 24 V vehicles. The power wires are labelled.
 
 | Wire label | In the vehicle | On a desk (12 V power supply) |
 |------------|----------------|-------------------------------|
-| **B+** | Battery **+** (constant power) | **+** |
-| **ACC** | A wire that has power only when the ignition is on | **+** (together with B+) |
-| **GND** | Ground / chassis **−** | **−** |
+| B+ | Battery + (constant power) | + |
+| ACC | A wire that has power only when the ignition is on | + (together with B+) |
+| GND | Ground or chassis (−) | − |
 
-On a desk, connect **ACC to + as well**. This tells the D12 the "ignition" is on, so it stays on. When ACC has no power, the D12 turns off after a delay or goes to sleep.
+On a desk, connect ACC to + as well. That tells the D12 the ignition is on, so it stays on. Without power on ACC, the D12 turns off after a delay or goes to sleep.
 
 Leave the other wires (turn signals, SOS, inputs, RS232) unconnected unless you are installing those accessories.
 
@@ -74,19 +76,19 @@ Leave the other wires (turn signals, SOS, inputs, RS232) unconnected unless you 
 </Shots>
 
 :::warning
-Double-check **B+** and **GND** before you switch on. The D12 has reverse-polarity protection, but always connect carefully.
+Check B+ and GND again before you switch on. The D12 has reverse-polarity protection, but connect it carefully all the same.
 :::
 
 ## 4. Switch on
 
-Switch on the power. The D12 starts and shows the **camera views** on the screen.
+Switch on the power. The D12 starts and shows the camera views on its screen.
 
 ## 5. Install in the vehicle
 
-- Mount the D12 with the metal bracket where the driver can see the screen **without it blocking the view of the road**.
-- Mount the **driver (DMS) camera** so it sees the **driver's face clearly**.
+- Mount the D12 with the metal bracket where the driver can see the screen without it blocking the view of the road.
+- Mount the driver (DMS) camera so it sees the driver's face clearly.
 - Mount the blind-spot cameras so each one covers its side of the vehicle.
-- Do **not** install anything in front of or on top of an airbag.
-- Run the cables neatly along the trim, away from the pedals and steering.
+- Don't install anything in front of or on top of an airbag.
+- Run the cables along the trim, away from the pedals and the steering.
 
-**Next:** [Make It Online on Traqcare](./make-online.mdx)
+**Next:** [Make it online on Traqcare](./make-online.mdx)

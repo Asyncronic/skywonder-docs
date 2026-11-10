@@ -1,7 +1,7 @@
 ---
 id: firmware-upgrade
 title: How to update the D9 dashcam firmware
-sidebar_label: "Firmware Upgrade"
+sidebar_label: "Firmware upgrade"
 description: Update the D9 dashcam firmware from a memory card with the Traqcam Connect app, or recover a D9 that won't start by force-flashing it from the memory card.
 sidebar_position: 8
 keywords: [D9 firmware update, D9 firmware upgrade, dashcam firmware, SigmastarUpgradeSD.bin, dashcam won't start, recover bricked dashcam, force flash SD card]

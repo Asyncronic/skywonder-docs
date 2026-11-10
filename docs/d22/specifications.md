@@ -55,15 +55,15 @@ keywords: [D22, WD02, specifications, hardware, 4G, GPS, power, TF card]
 
 ## Versions
 
-| Model | Wi-Fi | SOS button | RS232 + 1 alarm output | DMS + ADAS | 4G module |
+| Model | Wi-Fi | SOS button | RS232 and 1 alarm output | DMS and ADAS | 4G module |
 |-------|:-----:|:----------:|:----------------------:|:----------:|-----------|
-| D22-B | ✅ | ✅ | — | Optional | CAT1 |
+| D22-B | ✅ | ✅ | No | Optional | CAT1 |
 | D22-A | ✅ | ✅ | ✅ | Optional | CAT4 (EC200A-EU/AU, EC25-AFX) |
 
 ## Power wires
 
 | Wire | Connect to |
 |------|-----------|
-| **Red** | Power + (10–36 V), for example the vehicle battery + |
-| **Black** | Ground (−) |
-| **Yellow** | ACC (ignition): has power only when the ignition is on |
+| Red | Power + (10 to 36 V), for example the vehicle battery + |
+| Black | Ground (−) |
+| Yellow | ACC (ignition): has power only when the ignition is on |

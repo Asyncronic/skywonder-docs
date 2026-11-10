@@ -10,7 +10,7 @@ const sidebars: SidebarsConfig = {
       items: [
         {
           type: 'category',
-          label: 'D9 — Driving Assistance (ADAS + DMS)',
+          label: 'D9 AI dashcam (ADAS and DMS)',
           collapsed: true,
           items: [
             'd9/overview',
@@ -26,7 +26,7 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
-          label: 'D22 — 2-Channel 4G Dashcam',
+          label: 'D22 two-camera 4G dashcam',
           collapsed: true,
           items: [
             'd22/overview',
@@ -40,7 +40,7 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
-          label: 'D12 — 10.1" AI Display (5 Cameras)',
+          label: 'D12 10.1-inch AI display (5 cameras)',
           collapsed: true,
           items: [
             'd12/overview',
@@ -54,7 +54,7 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
-          label: 'A6 — 4G Wi-Fi Dashcam',
+          label: 'A6 4G Wi-Fi dashcam',
           collapsed: true,
           items: [
             'a6/overview',
@@ -69,7 +69,7 @@ const sidebars: SidebarsConfig = {
         {
           type: 'doc',
           id: 'video-settings',
-          label: 'Video Settings (WD02 / S202 / D10)',
+          label: 'Video settings (WD02, S202, D10)',
         },
       ],
     },

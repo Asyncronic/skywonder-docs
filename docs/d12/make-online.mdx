@@ -1,7 +1,7 @@
 ---
 id: make-online
 title: How to connect the D12 MDVR to Traqcare
-sidebar_label: "Make It Online on Traqcare"
+sidebar_label: "Make it online on Traqcare"
 description: Connect the D12 MDVR to Traqcare on its own screen (Center 1 d4.traqcare.com, port 5101), add it to your account and watch live video from all its cameras.
 sidebar_position: 4
 keywords: [D12, Traqcare, onboarding, activation, JT808, 5101, d4.traqcare.com, Device ID, IMEI, platform settings]
@@ -11,13 +11,13 @@ import {Shots, Shot} from '@site/src/components/Shots';
 
 # How to connect the D12 MDVR to Traqcare
 
-By the end of this page your D12 is **online on Traqcare** and you can watch live video from its cameras.
+By the end of this page your D12 is online on Traqcare and you can watch live video from its cameras.
 
 **You will need:**
 
-- The D12 installed and switched on, with SIM card, SD card, cameras and antennas connected (see [Installation](./installation.mdx)).
-- The **IMEI number** from the label on the back of the D12 (next to **MINI SATA**).
-- A login at [track.traqcare.com](https://track.traqcare.com). **Coins** to activate the device are helpful but not required now: you can activate later (see Step 3).
+- The D12 installed and switched on, with the SIM card, SD card, cameras and antennas connected (see [Installation](./installation.mdx)).
+- The IMEI number from the label on the back of the D12, next to **MINI SATA**.
+- A login at [track.traqcare.com](https://track.traqcare.com). Coins to activate the D12 help, but you can also activate it later (see Step 3).
 
 ## The steps at a glance
 
@@ -32,28 +32,28 @@ By the end of this page your D12 is **online on Traqcare** and you can watch liv
 
 ## Step 1: Find your Device ID
 
-The D12's Device ID is the **last 12 digits of its IMEI**. The IMEI is printed on the label on the back of the D12.
+The D12's Device ID is the last 12 digits of its IMEI. The IMEI is printed on the label on the back of the D12.
 
 | IMEI on the label | Device ID (last 12 digits) |
 |-------------------|----------------------------|
 | `862813086562629` | `813086562629` |
 
 :::warning No leading 0
-If the Device ID starts with **0**, leave out that first 0 everywhere in Traqcare. Traqcare never uses the leading 0.
+If the Device ID starts with 0, leave out that first 0 everywhere in Traqcare. Traqcare never uses the leading 0.
 :::
 
 ## Step 2: Set the Traqcare server on the D12
 
-1. On the D12 screen, tap the **Settings** button (the yellow **gear** icon at the bottom).
-2. If the D12 asks for a password, enter **`00000000`** (eight 0s).
+1. On the D12 screen, tap **Settings**, the yellow gear icon at the bottom.
+2. If the D12 asks for a password, enter `00000000` (eight 0s).
 3. Tap **Platform**, then **Server**.
 4. Set **Center 1**:
 
 | Field | Value |
 |-------|-------|
-| **Server address of Center 1** | `d4.traqcare.com` |
-| **Port number of Center 1** | `5101` |
-| **Center 1 Protocol type** | `2013` |
+| Server address of Center 1 | `d4.traqcare.com` |
+| Port number of Center 1 | `5101` |
+| Center 1 Protocol type | `2013` |
 
 5. Leave the **Center 2** settings as they are.
 6. Tap **Confirm** to save.
@@ -70,7 +70,7 @@ If the Device ID starts with **0**, leave out that first 0 everywhere in Traqcar
 ## Step 3: Add the D12 to your Traqcare account
 
 1. Log in at [track.traqcare.com](https://track.traqcare.com).
-2. Go to **Settings** (gear icon) → **Devices** → **Add Device**.
+2. Open **Settings** (the gear icon), then **Devices**, then **Add Device**.
 
 <Shots>
   <Shot src="/img/d12/traqcare-devices.png" alt="Traqcare Settings, Devices tab with the Add Device button highlighted" width={720} />
@@ -80,42 +80,40 @@ If the Device ID starts with **0**, leave out that first 0 everywhere in Traqcar
 
 | Field | What to enter |
 |-------|---------------|
-| **Client** | The account that will own the D12 |
-| **IMEI / Unique ID** | The **Device ID** from Step 1 (last 12 digits of the IMEI, no leading 0) |
-| **Protocol / Port** | **JT808 (5101)** |
-| **Model Name** | `D12` |
-| **Device Type** | **Wired** |
-| **Device Timezone** | The vehicle's time zone |
-| **Object Name** | A name for the vehicle, anything you like |
-| **Object Type** | **Car** (or the right vehicle type, e.g. truck or bus) |
-| **Subscription Term** | Choose a plan if you see one. Coins are used to activate the device. **If the list is empty, leave it blank**: see the note below. |
+| Client | The account that will own the D12 |
+| IMEI / Unique ID | The Device ID from Step 1: the last 12 digits of the IMEI, with no leading 0 |
+| Protocol / Port | JT808 (5101) |
+| Model Name | `D12` |
+| Device Type | Wired |
+| Device Timezone | The vehicle's time zone |
+| Object Name | A name for the vehicle, such as its number plate |
+| Object Type | Car, or the right vehicle type, such as truck or bus |
+| Subscription Term | Pick a plan if the list has one. If it's empty, leave it blank (see below). |
 
 <Shots>
   <Shot src="/img/d12/traqcare-add-device.png" alt="Add Device form, Device Details tab, with protocol JT808 (5101) and model D12" width={620} />
 </Shots>
 
-:::info No plans in "Subscription Term"? You can activate later
-Each plan in the list shows how many coins you have, for example *1 Year (Available Coins: 20)*. **Most new accounts have no coins yet, so the list is empty.** That's fine:
+:::info The Subscription Term list is empty
+Each plan in the list shows how many coins you have left, for example *1 Year (Available Coins: 20)*. Most new accounts have no coins yet, so the list is empty. You can still add the D12:
 
-1. Leave **Subscription Term** blank and finish adding the device (Steps 4 and 5). The D12 is saved in your account but **not activated yet**.
-2. **Get coins:** ask your supplier (Skywonder or the reseller you bought the D12 from) to add coins to your account.
-3. **Activate:** go to **Settings → Devices**, find your D12 and click **Activate** in its row. Choose a plan and confirm.
+1. Leave **Subscription Term** blank and finish Steps 4 and 5. Traqcare saves the D12 but doesn't activate it.
+2. Ask your supplier (Skywonder or the reseller who sold you the D12) to add coins to your account.
+3. Open **Settings**, then **Devices**, find the D12 and click **Activate** in its row. Choose a plan and confirm.
 
-If you don't see an **Activate** link, your supplier can activate the device for you.
-
-The D12 needs to be **activated** before it shows up as online and before you can use it on Traqcare.
+If there's no **Activate** link, your supplier can activate the D12 for you. It only shows online once it is activated.
 :::
 
 ## Step 4: Turn on the camera sensors
 
-Open the **Device Sensors** tab and switch these **on**:
+Open the **Device Sensors** tab and switch these on:
 
 | Sensor | Parameter | Reading Type |
 |--------|-----------|--------------|
-| **IGNITION** | `acc` | Direct |
-| **POWER** | `power` | Direct |
-| **CAMERA** | — | — |
-| **VIDEO CAMERA** | — | — |
+| IGNITION | `acc` | Direct |
+| POWER | `power` | Direct |
+| CAMERA | (none) | (none) |
+| VIDEO CAMERA | (none) | (none) |
 
 Leave the other sensors off.
 
@@ -130,11 +128,11 @@ When **VIDEO CAMERA** is on, a **Camera Settings** tab appears. Open it and fill
 
 | Field | What to enter |
 |-------|---------------|
-| **Number of Channels** | Match the number of cameras you connected. If that number isn't in the list, pick the next bigger one: **1** camera → `1` · **2** → `2` · **3–4** → `4` · **5** → `6` |
-| **DeviceId** | The **same Device ID** you entered in Step 3 (no leading 0) |
-| **Video Platform** | **Traqcare** |
+| Number of Channels | The number of cameras you connected. If that number isn't in the list, pick the next one up: 1 camera is `1`, 2 cameras `2`, 3 or 4 cameras `4`, and 5 cameras `6`. |
+| DeviceId | The same Device ID you entered in Step 3, with no leading 0 |
+| Video Platform | Traqcare |
 
-Click **Submit**. If you chose a plan in Step 3, the coins are used and the D12 is activated. If you didn't, activate it later (see the note in Step 3).
+Click **Submit**. If you picked a plan in Step 3, the coins are used and the D12 is activated. If you didn't, activate it later (see the note in Step 3).
 
 <Shots>
   <Shot src="/img/d12/traqcare-camera-settings.png" alt="Camera Settings tab with 6 channels, device ID and video platform Traqcare" width={620} />
@@ -142,11 +140,11 @@ Click **Submit**. If you chose a plan in Step 3, the coins are used and the D12 
 
 ## Step 6: Check that it's online and watch live video
 
-1. On the D12 screen, the **platform icon** at the top right turns **bright** when it connects to Traqcare (see [status icons](./specifications.md#screen-status-icons)).
-2. In Traqcare, open the **Map View** and find your D12 in the vehicle list. It shows as **online** (coloured instead of grey).
-3. Click the vehicle, then click the **camera icon** to open live video.
+1. On the D12 screen, the platform icon at the top right turns bright when the D12 connects to Traqcare (see [status icons](./specifications.md#screen-status-icons)).
+2. In Traqcare, open the **Map View** and find the D12 in the vehicle list. It changes from grey to a colour, which means it is online.
+3. Click the vehicle, then click the camera icon to open live video.
 
-You should see a live picture from **every camera** you connected (CH1 to CH5). If you do, your D12 is set up correctly.
+You should see a live picture from every camera you connected. If you do, the D12 is set up correctly.
 
 <Shots>
   <Shot src="/img/d12/traqcare-live-video.png" alt="Traqcare live video with CH1 to CH5 showing pictures" width={560} caption="Live video in Traqcare: CH1 to CH5" />

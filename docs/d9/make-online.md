@@ -1,7 +1,7 @@
 ---
 id: make-online
 title: How to connect the D9 dashcam to Traqcare
-sidebar_label: "Make It Online on Traqcare"
+sidebar_label: "Make it online on Traqcare"
 description: Point the D9 AI dashcam at Traqcare with the Traqcam Connect app (d4.traqcare.com, port 5101), add it to your account, turn on the camera sensors and watch live video.
 sidebar_position: 5
 keywords: [D9 Traqcare, connect dashcam to Traqcare, D9 server settings, d4.traqcare.com 5101, JT808 dashcam setup, Traqcam Connect platform, dashcam live video]

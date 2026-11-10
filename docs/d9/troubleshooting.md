@@ -1,7 +1,7 @@
 ---
 id: troubleshooting
 title: D9 dashcam troubleshooting and care
-sidebar_label: "Troubleshooting & Maintenance"
+sidebar_label: "Troubleshooting and maintenance"
 description: Fixes for common D9 dashcam problems, such as not online on Traqcare, recording errors, blurry video, no sound, no GPS, Wi-Fi won't connect and calibration stuck, plus care and safety tips.
 sidebar_position: 9
 keywords: [D9 troubleshooting, dashcam not online, dashcam recording invalid, dashcam no audio, dashcam blurry video, dashcam GPS not working, dashcam too hot, D9 Wi-Fi not connecting]

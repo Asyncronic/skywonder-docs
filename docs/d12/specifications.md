@@ -20,8 +20,8 @@ keywords: [D12, specifications, hardware, 5 channel, AHD, 4G, GPS, SD card, mSAT
 | Video input | 5 × AHD 1080p / 720p cameras |
 | Display | Built-in 10.1-inch 720p touchscreen |
 | Video format | H.264, PAL / NTSC |
-| Main stream | 1920 × 1080 or 1280 × 720, 1–25 fps, 256 Kbps – 6 Mbps |
-| Sub stream | 720 × 576 / 720 × 480 / 640 × 360, 1–15 fps, 256 Kbps – 2 Mbps |
+| Main stream | 1920 × 1080 or 1280 × 720, 1 to 25 fps, 256 Kbps to 6 Mbps |
+| Sub stream | 720 × 576 / 720 × 480 / 640 × 360, 1 to 15 fps, 256 Kbps to 2 Mbps |
 | Recording | Automatic by default; ignition, alarm and time-lapse recording supported |
 | Audio | Built-in microphone and speaker (≤ 8 Ω, 1.5 W), AAC / G.711A |
 | Alarm inputs | 5: ACC, left turn, right turn, input, SOS |
@@ -47,18 +47,18 @@ keywords: [D12, specifications, hardware, 5 channel, AHD, 4G, GPS, SD card, mSAT
 
 | Type | Detects |
 |------|---------|
-| **ADAS** | Forward collision, lane departure, pedestrians, following distance |
-| **DMS** | Fatigue (eyes closed, yawning), phone use, smoking, distraction, seat belt, face covered, face recognition |
-| **BSD** | Front, rear, left and right blind spots (needs external cameras) |
+| ADAS | Forward collision, lane departure, pedestrians, following distance |
+| DMS | Fatigue (eyes closed, yawning), phone use, smoking, distraction, seat belt, face covered, face recognition |
+| BSD | Front, rear, left and right blind spots (needs external cameras) |
 
 ## Screen status icons
 
-The icons at the **top right** of the D12 screen show the device status. A **bright** icon means OK; a **grey** icon means there's a problem.
+The icons at the top right of the D12 screen show its status. A bright icon means all is well, and a grey one means there is a problem.
 
 | Icon | Bright | Grey |
 |------|--------|------|
-| **4G** | 4G connected (bars show signal strength) | No 4G signal |
-| **Platform** | Connected to Traqcare | Not connected to the platform |
-| **Wi-Fi** | Wi-Fi on (hotspot or client mode) | Wi-Fi off |
-| **SD card** | SD card detected | SD card not detected or faulty |
-| **GPS** | GPS location found | No GPS location |
+| 4G | 4G connected (bars show signal strength) | No 4G signal |
+| Platform | Connected to Traqcare | Not connected to the platform |
+| Wi-Fi | Wi-Fi on (hotspot or client mode) | Wi-Fi off |
+| SD card | SD card detected | SD card not detected or faulty |
+| GPS | GPS location found | No GPS location |

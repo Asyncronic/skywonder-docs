@@ -25,7 +25,7 @@ keywords: [A6, specifications, hardware, 2K, 720P, 4G CAT1, GPS, BeiDou, TF card
 | Wi-Fi | Built-in 2.4 GHz hotspot |
 | 4G | CAT1, 2G/3G/4G. Bands: B1, B3, B5, B8, B38, B39, B40, B41 |
 | Sensor | 3-axis G-sensor with collision detection |
-| Buttons | **Power** (⏻) and **SOS** |
+| Buttons | Power (⏻) and SOS |
 | Speaker | External, 8 Ω 1.5 W |
 | Indicator | LED light bar showing working, network and positioning status |
 | Power supply | 12 V DC (works from 12 V to 24 V) |

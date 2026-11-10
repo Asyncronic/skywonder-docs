@@ -3,7 +3,7 @@ import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
 const config: Config = {
-  // Appended to every page title ("D9 — Overview | Skywonder Device Docs"), so keep it short.
+  // Appended to every page title ("D9 overview | Skywonder Device Docs"), so keep it short.
   title: 'Skywonder Device Docs',
   tagline: 'Official device documentation for every GPS tracker, dashcam, and ADAS device supported by the Traqcare platform. Install, configure, and bring your device online.',
   favicon: 'img/skywonder-icon.png',

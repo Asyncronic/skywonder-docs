@@ -1,7 +1,7 @@
 ---
 id: ai-features
 title: D9 AI alarms explained (ADAS and DMS)
-sidebar_label: "AI Features (ADAS & DMS)"
+sidebar_label: "AI features (ADAS & DMS)"
 description: Every ADAS and DMS alarm on the D9 dashcam, including forward collision, lane departure, fatigue, distraction, phone, smoking and seatbelt, with when each one fires, its sensitivity levels and the voice prompt.
 sidebar_position: 6
 keywords: [D9 ADAS, D9 DMS, forward collision warning, lane departure warning, fatigue driving alarm, driver distraction alarm, phone use detection, smoking detection, seatbelt detection, dashcam voice prompts]

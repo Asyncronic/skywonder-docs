@@ -9,22 +9,22 @@ import {Shots, Shot} from '@site/src/components/Shots';
 
 # How to change dashcam video resolution, frame rate and quality
 
-**Applies to:** WD02 dashcams (the [D22](./d22/overview.mdx) shows as **WD02** in the app), **S202** and **D10**.
+This page is for WD02 dashcams (the [D22](./d22/overview.mdx) shows up as WD02 in the app), the S202 and the D10.
 
-You can change how the dashcam records video (the **encoding format**, **resolution**, **frame rate** and **picture quality**) in the **Traqcam Connect** app, free on Google Play and the App Store.
+You can change how the dashcam records video (its encoding format, resolution, frame rate and picture quality) in the Traqcam Connect app, free on Google Play and the App Store.
 
 How the app connects depends on the model:
 
 | Model | How Traqcam Connect connects |
 |-------|------------------------------|
-| **WD02** (D22) and **D10** | Directly to the dashcam's own **Wi-Fi**. No internet needed. Follow Steps 1–6 below. |
-| **S202** | Over the dashcam's **4G** connection (cloud). No Wi-Fi needed. See [S202: connect over 4G](#s202-connect-over-4g) first. |
+| WD02 (D22) and D10 | Directly to the dashcam's own Wi-Fi, with no internet needed. Follow Steps 1 to 6 below. |
+| S202 | Over the dashcam's 4G connection (cloud), with no Wi-Fi needed. See [S202: connect over 4G](#s202-connect-over-4g) first. |
 
 **You will need:**
 
 - The dashcam, powered on.
-- For WD02 and D10: the dashcam's **IMEI number** (on the label on the device or its box).
-- For S202: the dashcam's **Device ID**, and a SIM card with mobile data in the dashcam.
+- For the WD02 and D10: the dashcam's IMEI number, on the label on the device or its box.
+- For the S202: its Device ID (the last 12 digits of its IMEI) and a SIM card with mobile data in the dashcam.
 
 ## The steps at a glance
 
@@ -40,49 +40,49 @@ How the app connects depends on the model:
 :::tip Main Stream or Sub Stream?
 The dashcam makes two versions of the video:
 
-- **Main Stream:** the full-quality video. This is usually what the dashcam records to its memory card.
-- **Sub Stream:** a lighter, smaller version. This is usually what is sent over the mobile network for live view.
+- **Main Stream** is the full-quality video. This is usually what the dashcam records to its memory card.
+- **Sub Stream** is a lighter, smaller version. This is usually what goes over the mobile network for live view.
 
 Each stream has its own settings, so change the one you need, or both.
 :::
 
 ## S202: connect over 4G
 
-The S202 doesn't use Wi-Fi for this. (To connect a new S202 to Traqcare, see [How to set up the S202](./s202/make-online.mdx).) Traqcam Connect reaches it over its 4G connection, so the S202 must be powered on with a working SIM card.
+The S202 doesn't use Wi-Fi for this. Traqcam Connect reaches it over its 4G connection, so the S202 must be powered on with a working SIM card. To connect a new S202 to Traqcare, see [How to set up the S202](./s202/make-online.mdx).
 
-1. Open **Traqcam Connect**.
-2. Tap **S202 (Cloud)**, shown as "Internet device — no WiFi needed".
-3. Enter the S202's **Device ID** and continue.
-4. The S202's settings page opens. Find its video (stream) settings and change the encoding format, resolution, frame rate and quality as described in Steps 3–6. The S202 page looks different from the screenshots below, but the settings work the same way.
+1. Open Traqcam Connect.
+2. Tap **S202 (Cloud)**, the option for internet devices that need no Wi-Fi.
+3. Enter the S202's Device ID and continue.
+4. The S202's settings page opens. Find its video (stream) settings and change the encoding format, resolution, frame rate and quality as described in Steps 3 to 6. The S202 page looks different from the screenshots below, but the settings work the same way.
 
 :::note "Device Not Connected"?
-If the app says **Device Not Connected**, the S202 isn't linked to the cloud yet. The app shows a command to send to the S202: send it as an SMS to the S202's SIM number, or as a GPRS command from Traqcare. Then tap **Retry**. If it still doesn't connect, contact support.
+If the app says **Device Not Connected**, the S202 isn't linked to the cloud yet. The app shows a command for the S202. Send it as a text message (SMS) to the S202's SIM number, or as a GPRS command from Traqcare. Then tap **Retry**. If it still doesn't connect, contact support.
 :::
 
 ## Step 1: Connect your phone to the dashcam's Wi-Fi
 
 *WD02 and D10 only.* The dashcam turns on its own Wi-Fi automatically when it powers up.
 
-1. On your phone, open **Settings → Wi-Fi**.
-2. Find the network whose name is the dashcam's **IMEI number** (for example `568080023426`).
-3. Connect with the password **`88888888`** (eight 8s).
+1. On your phone, open **Settings**, then **Wi-Fi**.
+2. Find the network named after the dashcam's IMEI number, for example `568080023426`.
+3. Connect with the password `88888888` (eight 8s).
 
 <Shots>
   <Shot src="/img/video-settings/wifi.jpg" alt="Phone Wi-Fi list with the dashcam's network, named after its IMEI number, highlighted" width={240} caption="1. Connect to the network named after the IMEI. Password: 88888888" />
 </Shots>
 
 :::note "No internet connection" is normal
-Your phone may say the dashcam's Wi-Fi has **no internet**. That's expected, so stay connected. If your phone keeps switching to mobile data or another Wi-Fi, turn off mobile data until you finish.
+Your phone may say the dashcam's Wi-Fi has no internet. That's expected, so stay connected. If your phone keeps switching to mobile data or another Wi-Fi, turn off mobile data until you finish.
 :::
 
 ## Step 2: Log in to the dashcam
 
 *WD02 and D10 only.*
 
-1. Open **Traqcam Connect**.
-2. Enter the password **`111111`** (six 1s) and sign in. The app may show **Auto-Connecting** for a few seconds while it finds the dashcam.
+1. Open Traqcam Connect.
+2. Enter the password `111111` (six 1s) and sign in. The app may show **Auto-Connecting** for a few seconds while it finds the dashcam.
 
-The settings page opens with the device name (for example **WD02**) at the top.
+The settings page opens with the device name (for example WD02) at the top.
 
 <Shots>
   <Shot src="/img/video-settings/login.jpg" alt="Traqcam Connect login screen with the Password field highlighted" width={240} caption="2. Password: 111111" />
@@ -109,20 +109,20 @@ On the settings page, scroll down to **Record Settings** and tap **Main Stream**
 
 | Format | When to use it |
 |--------|----------------|
-| **H.264** | The most widely supported format. Choose it if you play the video files on other software and aren't sure it supports H.265. |
-| **H.265** | Smaller files and less mobile data for the same picture quality, so more video fits on the memory card. |
+| H.264 | The most widely supported format. Choose it if you play the video files on other software and aren't sure it supports H.265. |
+| H.265 | Smaller files and less mobile data for the same picture quality, so more video fits on the memory card. |
 
 Both formats work with live video on Traqcare.
 
 ## Step 5: Change resolution, frame rate and quality for each camera
 
-Each camera has its own settings: **CH1** is camera 1 and **CH2** is camera 2.
+Each camera has its own settings: CH1 is camera 1 and CH2 is camera 2.
 
 1. On the Main Stream (or Sub Stream) page, tap **channel CH1** or **channel CH2**.
 2. Tap a setting and choose a new value:
-   - **Resolution:** the size of the picture. Main Stream offers sizes such as **1080P**; Sub Stream offers **D1**, **HD1**, **CIF** and **QHD1**.
-   - **Framerate:** how many pictures per second. A higher number gives smoother video.
-   - **Quality:** the picture quality level.
+   - **Resolution** is the size of the picture. Main Stream offers sizes such as 1080P, and Sub Stream offers D1, HD1, CIF and QHD1.
+   - **Framerate** is how many pictures it takes per second. A higher number gives smoother video.
+   - **Quality** is the picture quality level.
 3. Tap **Save**.
 4. Repeat for the other camera if needed.
 
@@ -149,7 +149,7 @@ Yes. Higher resolution, frame rate or quality gives a sharper, smoother picture,
 
 ### How can I save mobile data and still record sharp video?
 
-Lower the **Sub Stream** settings and keep the **Main Stream** high. The recorded video stays sharp while live view uses less data.
+Lower the Sub Stream settings and keep the Main Stream high. The recorded video stays sharp while live view uses less data.
 
 ### Which settings should I choose?
 

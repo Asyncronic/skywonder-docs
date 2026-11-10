@@ -1,7 +1,7 @@
 ---
 id: commands
 title: D9 dashcam commands and remote controls
-sidebar_label: "Commands & Manual Operations"
+sidebar_label: "Commands and manual operations"
 description: What you can do with the D9 dashcam from the Traqcam Connect app over Wi-Fi, and which remote commands Traqcare sends over 4G, such as live video, playback, remote photo, intercom and firmware updates.
 sidebar_position: 7
 keywords: [D9 commands, dashcam remote commands, Traqcam Connect settings, dashcam remote photo, dashcam intercom, dashcam live video, JT808 8108 upgrade, Send GPRS Command]
