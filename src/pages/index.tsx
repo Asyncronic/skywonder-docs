@@ -62,6 +62,15 @@ const dashcams: Device[] = [
     image: '/img/devices/a6.jpg',
     links: guide('a6'),
   },
+  {
+    id: 's202',
+    name: 'S202',
+    kind: '4G vehicle camera',
+    description:
+      'Camera with GPS that sends position and live video over 4G. Set up over 4G with the Traqcam Connect app, no Wi-Fi needed. JT/T 808.',
+    image: '/img/devices/s202.jpg',
+    links: [{label: 'Make it online', to: '/docs/s202/make-online/'}],
+  },
 ];
 
 const makeOnline = (id: string) => [{label: 'Make it online', to: `/docs/${id}/make-online/`}];

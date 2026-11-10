@@ -1,0 +1,201 @@
+---
+id: make-online
+title: How to set up the S202 4G camera on Traqcare
+sidebar_label: "S202 4G camera"
+description: "Connect the S202 4G vehicle camera to Traqcare: SIM, memory card and antennas, the Traqcam Connect app over 4G, server d4.traqcare.com port 5101 (JT808-2013), Device ID without the leading 0, and live video."
+keywords: [S202, S202 camera, S202 4G camera, vehicle camera, 4G dashcam, Traqcam Connect, S202 Cloud, JT808, JT808-2013, 5101, d4.traqcare.com, Device ID, live video]
+---
+
+import {Shots, Shot} from '@site/src/components/Shots';
+
+# How to set up the S202 4G camera on Traqcare
+
+The S202 is a 4G vehicle camera with GPS. It sends its position and live video to Traqcare over the mobile network.
+
+You set it up with the **Traqcam Connect** app, which reaches the S202 over 4G, so you don't need to connect to any Wi-Fi. Then you add the S202 to your Traqcare account.
+
+**You will need:**
+
+- The S202, its GPS and 4G antennas, and a power supply.
+- A SIM card with mobile data, with the PIN code turned off (put the SIM in any phone to do this).
+- A memory card (TF / microSD) for recording.
+- The S202's **Device ID**. If you can't find it, ask your supplier.
+- An Android phone with **Traqcam Connect**, free on Google Play, and any phone that can send text messages (SMS).
+- A login at [track.traqcare.com](https://track.traqcare.com). Coins to activate the S202 help, but you can also activate it later (see Step 4).
+
+## The steps at a glance
+
+| Step | What you do | Where |
+|:----:|-------------|-------|
+| 1 | Put in the SIM and memory card, connect the antennas and power on | S202 |
+| 2 | Open the S202 in Traqcam Connect | Your phone |
+| 3 | Point the S202 at Traqcare | Traqcam Connect |
+| 4 | Add the S202 to your account | Traqcare |
+| 5 | Turn on the camera sensors | Traqcare |
+| 6 | Set up the camera | Traqcare |
+| 7 | Check that it's online and watch live video | Traqcare |
+
+## Step 1: Put in the SIM and memory card, connect the antennas and power on
+
+1. Put the SIM card and the memory card (TF card) into the S202.
+2. Screw the GPS antenna onto the connector marked **GPS** and the 4G antenna onto the one marked **4G**.
+3. Connect the power cable and switch on the power.
+
+<Shots>
+  <Shot src="/img/s202/s202-front.jpg" alt="Front of the S202 4G vehicle camera with its antenna, lens and infrared lights" width={220} caption="The S202" />
+  <Shot src="/img/s202/s202-back.jpg" alt="Back of the S202 with the GPS and 4G antenna connectors, the power cable and the S202 label" width={300} caption="Antenna connectors on the back: GPS on the left, 4G on the right" />
+</Shots>
+
+## Step 2: Open the S202 in Traqcam Connect
+
+1. Install **Traqcam Connect** from Google Play and open it.
+2. Tap **S202 (Cloud)**, shown as "Internet device — no WiFi needed".
+3. Enter the S202's **Device ID** and continue.
+4. If the app asks for a password, enter **`111111`** (six 1s).
+
+:::note The app says "Device Not Connected"
+A new S202 has to be linked to the Traqcam cloud once before the app can reach it. When it isn't linked yet, the app shows **Device Not Connected** together with a setup command.
+
+1. Send that command, exactly as the app shows it, as a text message (SMS) to the phone number of the SIM card inside the S202.
+2. Wait for the S202 to reply by SMS.
+3. Tap **Retry** in the app.
+
+If it still doesn't connect, check that the SIM has mobile data and that the 4G antenna is connected, then contact your supplier.
+:::
+
+## Step 3: Point the S202 at Traqcare
+
+1. On the S202's settings page, under **Network Settings**, tap **Center Server**.
+2. Tap **Center Server1**.
+3. Set these values:
+
+| Field | Value |
+|-------|-------|
+| **Protocol** | **JT808-2013** (shown as `JT808-2013-M1`) |
+| **Server IP** | `d4.traqcare.com` |
+| **Server Port** | `5101` |
+| Gps Interval | Leave as it is (`30`) |
+
+4. Tap **Save**.
+
+<Shots>
+  <Shot src="/img/s202/app-center-server.png" alt="Traqcam Connect settings page with Center Server highlighted under Network Settings" width={210} caption="1. Center Server" />
+  <Shot src="/img/s202/app-center-server-list.jpg" alt="Center Server list with Center Server1 at the top" width={210} caption="2. Center Server1" />
+  <Shot src="/img/s202/app-center-server1.jpg" alt="Center Server1 with protocol JT808-2013-M1, server d4.traqcare.com and port 5101" width={210} caption="3. Enter the values and Save" />
+</Shots>
+
+These screenshots were taken in Traqcam Connect with another camera model, so the name at the top of the screen differs. The S202 page can look slightly different, but the fields and values are the same.
+
+## Step 4: Add the S202 to your Traqcare account
+
+1. Log in at [track.traqcare.com](https://track.traqcare.com).
+2. Open **Settings** (the gear icon), then **Devices**, then **Add Device**.
+
+<Shots>
+  <Shot src="/img/s202/traqcare-devices.png" alt="Traqcare Settings, Devices tab with the Add Device button highlighted" width={720} />
+</Shots>
+
+3. Fill in the **Device Details** tab:
+
+| Field | What to enter |
+|-------|---------------|
+| Client | The account that will own the S202 |
+| IMEI / Unique ID | The S202's **Device ID**, **without the leading 0** (see the box below) |
+| Protocol / Port | JT808 (5101) |
+| Model Name | `S202` |
+| Device Type | Wired |
+| Device Timezone | The vehicle's time zone |
+| Object Name | A name for the vehicle, such as its number plate |
+| Object Type | Car, or whatever type the vehicle is |
+| Subscription Term | Pick a plan if the list has one. If it's empty, leave it blank (see below). |
+
+:::warning Remove the leading 0
+If the Device ID starts with **0**, leave out that first 0. Traqcare never uses the leading 0, here or in Camera Settings (Step 6).
+
+| Device ID | Enter in Traqcare |
+|-----------|-------------------|
+| `012564542389` | `12564542389` |
+:::
+
+<Shots>
+  <Shot src="/img/s202/traqcare-add-device.png" alt="Add Device form, Device Details tab, with protocol JT808 (5101) and the Subscription Term list open" width={620} caption="Example form. For the S202, type S202 as the Model Name." />
+</Shots>
+
+:::info The Subscription Term list is empty
+Each plan in the list shows how many coins you have left, for example *1 Year (Available Coins: 20)*. An empty list means your account has no coins yet. You can still add the S202:
+
+1. Leave **Subscription Term** blank and finish Steps 5 and 6. Traqcare saves the S202 but doesn't activate it.
+2. Ask your supplier (Skywonder or the reseller who sold you the S202) to add coins to your account.
+3. Open **Settings**, then **Devices**, find the S202 and click **Activate** in its row. Choose a plan and confirm.
+
+The S202 only shows online once it is activated.
+:::
+
+## Step 5: Turn on the camera sensors
+
+Open the **Device Sensors** tab and switch these on:
+
+| Sensor | Parameter | Reading Type |
+|--------|-----------|--------------|
+| IGNITION | `acc` | Direct |
+| POWER | `power` | Direct |
+| CAMERA | (none) | (none) |
+| VIDEO CAMERA | (none) | (none) |
+
+Leave the other sensors off.
+
+<Shots>
+  <Shot src="/img/s202/traqcare-sensors-1.png" alt="Device Sensors tab with IGNITION (acc) and POWER (power) switched on" width={420} />
+  <Shot src="/img/s202/traqcare-sensors-2.png" alt="Device Sensors tab with CAMERA and VIDEO CAMERA switched on" width={420} />
+</Shots>
+
+## Step 6: Set up the camera
+
+When **VIDEO CAMERA** is on, a **Camera Settings** tab appears. Open it and fill in:
+
+| Field | What to enter |
+|-------|---------------|
+| Number of Channels | The number of cameras connected to your S202 |
+| DeviceId | The **same Device ID you entered in Step 4**, **without the leading 0** |
+| Video Platform | Traqcare |
+
+Click **Submit**. If you chose a plan in Step 4, the coins are used and the S202 is activated. If you didn't, activate it later (see the note in Step 4).
+
+<Shots>
+  <Shot src="/img/s202/traqcare-camera-settings.png" alt="Camera Settings tab with Number of Channels, DeviceId and Video Platform Traqcare" width={620} />
+</Shots>
+
+## Step 7: Check that it's online and watch live video
+
+1. Open the **Map View** in Traqcare.
+2. Find the S202 in the vehicle list. Within a few minutes it changes from grey to a colour, which means it is online.
+3. Click the vehicle, then click the **camera icon** to open live video.
+
+If you see live video, your S202 is set up correctly. To change the video resolution or quality, see [video settings](../video-settings.mdx#s202-connect-over-4g).
+
+## Common questions
+
+### Why is my S202 not showing online on Traqcare?
+
+Work through these checks in order:
+
+1. Open **Settings**, then **Devices**. If the S202 has an **Activate** link, it isn't activated yet (see Step 4).
+2. The IMEI / Unique ID in Traqcare must be the S202's Device ID without the leading 0.
+3. In Traqcam Connect, **Center Server1** must show `d4.traqcare.com`, port `5101` and protocol JT808-2013. If it doesn't, repeat Step 3.
+4. The protocol in Traqcare must be JT808 (5101).
+5. Both antennas must be screwed on, the GPS one on **GPS** and the 4G one on **4G**.
+6. The SIM needs mobile data, enough credit and no PIN code. For a new SIM, ask the mobile operator whether it needs special internet (APN) settings.
+
+If it still won't come online, send your supplier the S202's Device ID and a screenshot of its **Center Server1** page.
+
+### Why is there no live video from my S202?
+
+Check that **CAMERA** and **VIDEO CAMERA** are switched on in **Device Sensors**, and that the **DeviceId** in **Camera Settings** matches the IMEI / Unique ID exactly, both without the leading 0.
+
+### Do I need Wi-Fi to set up the S202?
+
+No. Traqcam Connect reaches the S202 over its 4G connection. Choose **S202 (Cloud)** in the app and enter the Device ID. The S202 only needs a SIM card with mobile data.
+
+### Which server and port does the S202 use for Traqcare?
+
+In **Center Server1**: protocol JT808-2013 (shown as `JT808-2013-M1`), server `d4.traqcare.com`, port `5101`. In Traqcare, choose JT808 (5101).

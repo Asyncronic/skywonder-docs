@@ -3,7 +3,7 @@ id: intro
 title: Skywonder dashcams and GPS trackers that work with Traqcare
 description: Setup guides for every Skywonder dashcam, MDVR and GPS tracker that works with Traqcare, with the server and port each one uses and what you need before you start.
 sidebar_position: 1
-keywords: [Skywonder devices, Traqcare devices, supported GPS trackers, supported dashcams, AI dashcam, MDVR, GPS watch, GT06, GX3, P59, JT808, d4.traqcare.com]
+keywords: [Skywonder devices, Traqcare devices, supported GPS trackers, supported dashcams, AI dashcam, MDVR, GPS watch, S202, GT06, GX3, P59, JT808, d4.traqcare.com]
 slug: /intro
 ---
 
@@ -24,6 +24,7 @@ The dashcam guides are split into pages: overview, specifications, installation,
 | [D22](./d22/overview.mdx) | Two-camera 4G dashcam, AI optional | JT/T808, JT/T1078 |
 | [D12](./d12/overview.mdx) | 10.1-inch touchscreen MDVR, up to 5 cameras, ADAS, DMS and blind spot detection | JT/T808, JT/T1078 |
 | [A6](./a6/overview.mdx) | 4G cloud dashcam, front 2K and rear 720P (Cloud Spirit app) | JT/T808 |
+| [S202](./s202/make-online.mdx) | 4G vehicle camera with GPS, set up over 4G (Traqcam Connect) | JT/T808 |
 
 ## GPS trackers
 
@@ -50,13 +51,13 @@ Every device connects to the server `d4.traqcare.com`. The port depends on the d
 
 | Devices | Port |
 |---------|------|
-| D9, D22, D12, A6 (JT808, protocol 2013) | `5101` |
+| D9, D22, D12, A6, S202 (JT808, protocol 2013) | `5101` |
 | P59 (JT808) | `5101` |
 | GT11 | `5106` |
 | H9, J10 | `6128` |
 | GT06, GX3, W07 | `5025` |
 
-You also need the setup app for some dashcams: **Traqcam Connect** for the D9 and D22, and **Cloud Spirit** for the A6. The trackers are set up by SMS from any phone.
+You also need the setup app for some dashcams: **Traqcam Connect** for the D9, D22 and S202, and **Cloud Spirit** for the A6. The trackers are set up by SMS from any phone.
 
 :::tip
 Don't see your device? Ask your supplier whether it works with Traqcare.

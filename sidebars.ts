@@ -65,6 +65,7 @@ const sidebars: SidebarsConfig = {
             'a6/troubleshooting',
           ],
         },
+        {type: 'doc', id: 's202/make-online', label: 'S202 4G camera'},
         {
           type: 'doc',
           id: 'video-settings',
