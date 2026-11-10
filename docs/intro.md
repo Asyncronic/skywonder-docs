@@ -3,7 +3,7 @@ id: intro
 title: Skywonder dashcams and GPS trackers that work with Traqcare
 description: Setup guides for every Skywonder dashcam, MDVR and GPS tracker that works with Traqcare, with the server and port each one uses and what you need before you start.
 sidebar_position: 1
-keywords: [Skywonder devices, Traqcare devices, supported GPS trackers, supported dashcams, AI dashcam, MDVR, GPS watch, JT808, GT06, d4.traqcare.com]
+keywords: [Skywonder devices, Traqcare devices, supported GPS trackers, supported dashcams, AI dashcam, MDVR, GPS watch, GT06, GX3, P59, JT808, d4.traqcare.com]
 slug: /intro
 ---
 
@@ -29,13 +29,14 @@ The dashcam guides are split into pages: overview, specifications, installation,
 
 | Device | What it is | Protocol |
 |--------|-----------|----------|
+| [GT06](./gt06/make-online.mdx) | Wired vehicle tracker with relay | GT06 |
 | [GT11](./gt11/make-online.mdx) | GPS watch with SOS, for people | GT11 |
+| [GX3](./gx3/make-online.mdx) | 4G wired vehicle tracker with relay, 9 to 95 V | GT06 |
 | [H9](./h9/make-online.mdx) | Wired vehicle tracker with relay | GT06 |
 | [J10](./j10/make-online.mdx) | Wired vehicle tracker with relay | GT06 |
+| [P59](./p59/make-online.mdx) | Rechargeable battery tracker, no wiring | JT808 |
 | [W07](./w07/make-online.mdx) | Battery tracker with SOS, no wiring | GT06 |
 | [H8](./h8/bluetooth-fuel-sensor.mdx) | GPS tracker; guide for its Bluetooth fuel sensor | JT808 |
-
-Guides for GT06 / GT06N and other JT/T808 trackers are coming.
 
 ## Before you start
 
@@ -50,9 +51,10 @@ Every device connects to the server `d4.traqcare.com`. The port depends on the d
 | Devices | Port |
 |---------|------|
 | D9, D22, D12, A6 (JT808, protocol 2013) | `5101` |
+| P59 (JT808) | `5101` |
 | GT11 | `5106` |
 | H9, J10 | `6128` |
-| W07 | `5025` |
+| GT06, GX3, W07 | `5025` |
 
 You also need the setup app for some dashcams: **Traqcam Connect** for the D9 and D22, and **Cloud Spirit** for the A6. The trackers are set up by SMS from any phone.
 

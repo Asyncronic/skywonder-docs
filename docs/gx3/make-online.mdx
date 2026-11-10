@@ -1,0 +1,163 @@
+---
+id: make-online
+title: How to install and set up the GX3 4G GPS tracker on Traqcare
+sidebar_label: "GX3 4G wired tracker"
+description: Wire the GX3 4G vehicle GPS tracker, connect it to Traqcare with one SMS command, and set up ignition, power and remote engine cut-off. Includes fixes for a tracker that won't come online.
+keywords: [GX3, GX3 GPS tracker, GX3 4G tracker, GX3 wiring, GX3 SMS commands, 4G vehicle GPS tracker, car tracker installation, engine cut-off relay, immobilizer, Traqcare, GT06 protocol, 5025, d4.traqcare.com]
+---
+
+import {Shots, Shot} from '@site/src/components/Shots';
+
+# How to install and set up the GX3 4G GPS tracker on Traqcare
+
+The GX3 is a 4G GPS tracker that you wire into a vehicle. It runs on the vehicle's battery (9 to 95 V DC), has a small backup battery inside, and reports when the ignition goes on and off. If you add a relay, you can also stop the engine from Traqcare.
+
+To set it up, you put in a SIM card, connect four wires, send the tracker a text message (SMS), and add it to your Traqcare account.
+
+**You will need:**
+
+- The GX3 and a SIM card with mobile data. Turn off the SIM's PIN code first (put the SIM in any phone to do this).
+- Any phone that can send text messages (SMS).
+- The GX3's IMEI, the 15-digit number printed under the QR code on its label.
+- A login at [track.traqcare.com](https://track.traqcare.com). Coins to activate the tracker help, but you can also activate it later (see Step 3).
+
+## The steps at a glance
+
+| Step | What you do | Where |
+|:----:|-------------|-------|
+| 1 | Put in the SIM card, switch on the backup battery and connect the wires | GX3 and vehicle |
+| 2 | Send the tracker an SMS to check its server, and change it if needed | Your phone |
+| 3 | Add the tracker to your account and turn on its sensors | Traqcare |
+| 4 | Check that it shows online | Traqcare |
+
+## Step 1: Put in the SIM card and connect the wires
+
+1. Take the cover off the GX3 and put the SIM card into the slot.
+2. Turn on the switch for the internal battery.
+3. Connect the wires. The colours are also printed on the GX3's label:
+
+| Wire | Connect it to | What it's for |
+|------|---------------|---------------|
+| Red (VCC) | The vehicle battery's positive (+), constant power | Powers the tracker |
+| Black (GND) | The vehicle battery's negative (−), or ground | Ground |
+| Orange (ACC) | The ACC (ignition) wire, which is live only when the key is turned on | Tells Traqcare when the ignition is on or off |
+| Yellow (Relay) | A relay | Lets you stop the engine from Traqcare. Optional. |
+
+4. Once the GX3 has power, its lights come on.
+
+<Shots>
+  <Shot src="/img/gx3/gx3-label.jpg" alt="GX3 4G GPS tracker label showing operating voltage 9-95V DC, the wire colours (red VCC, black GND, orange ACC, yellow relay) and the IMEI under a QR code" width={200} caption="The label shows the wire colours and the IMEI" />
+  <Shot src="/img/gx3/gx3-sim.jpg" alt="GX3 with the cover off, showing the SIM card slot and the lights at the bottom" width={200} caption="Cover off: the SIM slot is at the bottom" />
+  <Shot src="/img/gx3/gx3-wired.jpg" alt="GX3 with the SIM card in, wires connected and its blue, orange and red lights on" width={230} caption="SIM card in, wires connected, lights on" />
+</Shots>
+
+From now on you send text messages (SMS) to the phone number of the SIM card inside the tracker.
+
+## Step 2: Send the tracker an SMS to check its server
+
+1. Send these two text messages (SMS) to the tracker, one after the other:
+
+```text
+param#
+```
+
+```text
+server#
+```
+
+2. The reply to `server#` shows where the tracker sends its data:
+
+| If the reply shows | Do this |
+|--------------------|---------|
+| `d4.traqcare.com,5025` | Nothing. Go to Step 3. |
+| A different address or port | Send the command below. |
+
+```text
+SERVER,1,D4.TRAQCARE.COM,5025,0#
+```
+
+3. When the tracker replies that the server is set, send `server#` again. The reply should now show `d4.traqcare.com,5025`.
+
+<Shots>
+  <Shot src="/img/gx3/sms-param-server.png" alt="Replies to param# (IMEI and settings) and server#, where the server reply shows d4.traqcare.com,5025" width={260} caption="This tracker is already set to d4.traqcare.com and 5025" />
+</Shots>
+
+## Step 3: Add the tracker to your Traqcare account
+
+1. Log in at [track.traqcare.com](https://track.traqcare.com).
+2. Open **Settings** (the gear icon), then **Devices**, then **Add Device**.
+3. Fill in the **Device Details** tab:
+
+| Field | What to enter |
+|-------|---------------|
+| Client | The account that will own the tracker |
+| IMEI / Unique ID | The GX3's IMEI. It's also in the reply to `param#`, after `IMEI:`. |
+| Protocol / Port | GT06 (5025) |
+| Model Name | `GX3` |
+| Device Type | Wired |
+| Device Timezone | The vehicle's time zone |
+| Object Name | A name for the vehicle, such as its number plate |
+| Object Type | Car, or whatever type the vehicle is. This sets its icon on the map. |
+| Subscription Term | Pick a plan if the list has one. If it's empty, leave it blank (see below). |
+
+<Shots>
+  <Shot src="/img/gx3/traqcare-add-device.png" alt="Traqcare device form filled in for a GX3: protocol GT06 (5025), model GX3, Device Type Wired, Object Type Car" width={680} caption="A GX3 ready to add: GT06 (5025), Wired" />
+</Shots>
+
+4. Open the **Device Sensors** tab and switch on these three sensors:
+
+| Sensor | Parameter | Reading Type |
+|--------|-----------|--------------|
+| IGNITION | `acc` | Direct |
+| POWER | `power` | Direct |
+| IMMOBILIZE | `cutoff` | Direct |
+
+Leave the other sensors off. If you didn't connect the yellow wire to a relay, leave IMMOBILIZE off as well.
+
+<Shots>
+  <Shot src="/img/gx3/traqcare-sensors.png" alt="Traqcare Device Sensors tab with IGNITION set to acc, POWER set to power and IMMOBILIZE set to cutoff" width={620} caption="IGNITION acc, POWER power, IMMOBILIZE cutoff" />
+</Shots>
+
+5. Click **Submit**.
+
+:::info The Subscription Term list is empty
+Each plan in the list shows how many coins you have left, for example *1 Year (Available Coins: 8)*. An empty list means your account has no coins yet. You can still add the tracker:
+
+1. Leave **Subscription Term** blank and click **Submit**. Traqcare saves the tracker but doesn't activate it.
+2. Ask your supplier (Skywonder or the reseller who sold you the GX3) to add coins to your account.
+3. Open **Settings**, then **Devices**, find the GX3 and click **Activate** in its row. Choose a plan and confirm.
+
+The tracker only shows online once it is activated.
+:::
+
+## Step 4: Check that it shows online
+
+1. Open the **Map View** and find the vehicle in the list. Within a few minutes it changes from grey to a colour, which means it is online.
+2. Turn the ignition on, then off. The vehicle's status in Traqcare should change with it.
+
+## Common questions
+
+### Why is my GX3 not showing online on Traqcare?
+
+Work through these checks in order:
+
+1. Open **Settings**, then **Devices**. If the GX3 has an **Activate** link, it isn't activated yet (see Step 3).
+2. The IMEI / Unique ID in Traqcare must match the `IMEI:` in the `param#` reply exactly.
+3. Send `server#` again. The reply should show `d4.traqcare.com,5025`. If it doesn't, repeat Step 2.
+4. The protocol in Traqcare must be GT06 (5025).
+5. Red goes to battery positive and black to negative, the internal battery switch is on, and the GX3's lights must be on.
+6. The SIM needs mobile data, enough credit and no PIN code. For a new SIM, ask the mobile operator whether it needs special internet (APN) settings.
+
+If it still won't come online, send your supplier the GX3's IMEI and screenshots of the replies to `param#` and `server#`.
+
+### Which protocol do I choose for the GX3 in Traqcare?
+
+GT06 (5025), because the GX3 uses the GT06 protocol. Type `GX3` in the **Model Name** field so you can tell it apart from other trackers.
+
+### How do I wire the GX3 GPS tracker?
+
+Red to battery positive (constant power), black to ground, orange to the ACC (ignition) wire, and yellow to a relay if you want to stop the engine from Traqcare. The GX3 works on 9 to 95 V DC, so it suits both 12 V and 24 V vehicles.
+
+### Which server and port does the GX3 use for Traqcare?
+
+Server `d4.traqcare.com`, port `5025`. The SMS command that sets both is `SERVER,1,D4.TRAQCARE.COM,5025,0#`.

@@ -77,9 +77,12 @@ const sidebars: SidebarsConfig = {
       label: 'GPS Trackers',
       collapsed: true,
       items: [
+        {type: 'doc', id: 'gt06/make-online', label: 'GT06 wired tracker'},
         {type: 'doc', id: 'gt11/make-online', label: 'GT11 GPS watch'},
+        {type: 'doc', id: 'gx3/make-online', label: 'GX3 4G wired tracker'},
         {type: 'doc', id: 'h9/make-online', label: 'H9 wired tracker'},
         {type: 'doc', id: 'j10/make-online', label: 'J10 wired tracker'},
+        {type: 'doc', id: 'p59/make-online', label: 'P59 battery tracker'},
         {type: 'doc', id: 'w07/make-online', label: 'W07 wireless tracker'},
         {
           type: 'category',

@@ -68,6 +68,15 @@ const makeOnline = (id: string) => [{label: 'Make it online', to: `/docs/${id}/m
 
 const trackers: Device[] = [
   {
+    id: 'gt06',
+    name: 'GT06',
+    kind: 'Wired vehicle tracker',
+    description:
+      'Tracker wired to the vehicle: power, ignition (ACC) and a relay to stop the engine remotely. Set up by SMS.',
+    image: '/img/devices/gt06.jpg',
+    links: makeOnline('gt06'),
+  },
+  {
     id: 'gt11',
     name: 'GT11',
     kind: 'GPS watch with SOS',
@@ -75,6 +84,15 @@ const trackers: Device[] = [
       'A watch for children, elderly family members and lone workers. Set up by SMS in two messages, then add it to Traqcare as a person.',
     image: '/img/devices/gt11.jpg',
     links: makeOnline('gt11'),
+  },
+  {
+    id: 'gx3',
+    name: 'GX3',
+    kind: '4G wired vehicle tracker',
+    description:
+      '4G tracker for 9 to 95 V vehicles with a backup battery inside: power, ignition (ACC) and a relay to stop the engine remotely. Set up by SMS.',
+    image: '/img/devices/gx3.jpg',
+    links: makeOnline('gx3'),
   },
   {
     id: 'h9',
@@ -93,6 +111,15 @@ const trackers: Device[] = [
       'Compact tracker wired to the vehicle: power, ignition (ACC) and a relay to stop the engine remotely. Set up by SMS.',
     image: '/img/devices/j10.png',
     links: makeOnline('j10'),
+  },
+  {
+    id: 'p59',
+    name: 'P59',
+    kind: 'Rechargeable battery tracker',
+    description:
+      'Small rechargeable tracker with no wiring: put it in a vehicle, a bag or on any asset. Set up by SMS, connects with JT808.',
+    image: '/img/devices/p59.jpg',
+    links: makeOnline('p59'),
   },
   {
     id: 'w07',
@@ -188,7 +215,7 @@ export default function Home(): ReactNode {
               <DeviceRow key={d.id} d={d} />
             ))}
           </ul>
-          <p className={styles.soon}>Guides for GT06-family wired trackers and other JT/T 808 trackers are on the way.</p>
+          <p className={styles.soon}>Don't see your device? Ask your supplier whether it works with Traqcare.</p>
         </section>
 
         <section className={styles.platform} aria-labelledby="platform-title">
