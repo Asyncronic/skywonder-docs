@@ -17,7 +17,7 @@ You can set up and test the D22 on a desk first. Do steps 1 and 2 below with a 1
 
 Do this with the power off.
 
-1. SIM card: use a SIM with an active mobile data plan. Turn off its PIN code first (put the SIM in a phone and switch off "SIM PIN").
+1. SIM card: use a SIM with an active mobile data plan.
 2. Memory card (TF or microSD): use a good-quality card, Class 10 or faster and 16 GB or larger. The D22 records video to this card.
 
 ## 2. Connect the power

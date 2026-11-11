@@ -15,7 +15,7 @@ Go through these in order before you look further:
 
 1. **Lights:** compare them with the light table in [Specifications](./specifications.md#led-indicators).
 2. **Power:** measure B+ to GND at the D9's plug with a multimeter. You should see 9 to 36 V.
-3. **SIM card:** put it in a phone, check that mobile data works, and make sure the PIN code is off.
+3. **SIM card:** put it in a phone and check that mobile data works.
 4. **Memory card:** a genuine Class 10 or faster card, FAT32, no bigger than 256 GB.
 5. **Traqcam Connect → Platform:** the main server must be `d4.traqcare.com`, port `5101`, protocol `2013`.
 6. **Traqcare → Settings → Devices:** the IMEI / Device ID must match the one in Traqcam Connect exactly.

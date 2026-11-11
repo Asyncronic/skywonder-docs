@@ -37,7 +37,7 @@ keywords: [A6, dashcam, troubleshooting, offline, no video, Wi-Fi, Cloud Spirit,
 
 Check these in order:
 
-1. The SIM card has an active data plan and its PIN code is off.
+1. The SIM card has an active data plan.
 2. In Cloud Spirit, open **Settings**, **JT808** again and check that 主IP is `d4.traqcare.com` and 主端口 is `5101`. Make sure you tapped **Save**.
 3. In Traqcare, the **IMEI / Unique ID** must be the **Phone Number** from **Settings**, **JT808**, without a leading 0.
 4. In Traqcare, the protocol must be JT808 (5101).

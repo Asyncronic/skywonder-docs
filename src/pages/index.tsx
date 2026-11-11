@@ -124,9 +124,9 @@ const trackers: Device[] = [
   {
     id: 'p59',
     name: 'P59',
-    kind: 'Rechargeable battery tracker',
+    kind: 'Rechargeable pet GPS tracker',
     description:
-      'Small rechargeable tracker with no wiring: put it in a vehicle, a bag or on any asset. Set up by SMS, connects with JT808.',
+      'Small rechargeable pet tracker with no wiring: put it on your pet, in a bag or on any asset. Set up by SMS, connects with JT808.',
     image: '/img/devices/p59.jpg',
     links: makeOnline('p59'),
   },

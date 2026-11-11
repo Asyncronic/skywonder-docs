@@ -126,7 +126,7 @@ Check these:
 
 - The 4G light on the D9 should be steady yellow.
 - The GPS light should be steady green. Blinking is normal indoors.
-- The SIM card needs an active data plan and no PIN code.
+- The SIM card needs an active data plan.
 - The Device ID in Traqcare must match the one in Traqcam Connect exactly.
 - The Platform settings must be saved in Traqcam Connect. Open **Platform** again to check.
 

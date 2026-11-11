@@ -12,7 +12,7 @@ slug: /intro
 These guides show you how to install each Skywonder device, set it up and get it online on Traqcare. There are two kinds of device:
 
 - **Dashcams and MDVRs:** cameras with AI that warn the driver (ADAS and DMS) and keep video of what happened.
-- **GPS trackers:** wired and battery trackers, and a GPS watch, for live location and vehicle control.
+- **GPS trackers:** wired trackers, a pet tracker, a battery tracker and a GPS watch, for live location and vehicle control.
 
 The dashcam guides are split into pages: overview, specifications, installation, getting it online on Traqcare, testing, AI features and troubleshooting. Each GPS tracker has a single page that takes you from the box to online.
 
@@ -35,7 +35,7 @@ The dashcam guides are split into pages: overview, specifications, installation,
 | [GX3](./gx3/make-online.mdx) | 4G wired vehicle tracker with relay, 9 to 95 V | GT06 |
 | [H9](./h9/make-online.mdx) | Wired vehicle tracker with relay | GT06 |
 | [J10](./j10/make-online.mdx) | Wired vehicle tracker with relay | GT06 |
-| [P59](./p59/make-online.mdx) | Rechargeable battery tracker, no wiring | JT808 |
+| [P59](./p59/make-online.mdx) | Rechargeable pet GPS tracker, no wiring | JT808 |
 | [W07](./w07/make-online.mdx) | Battery tracker with SOS, no wiring | GT06 |
 | [H8](./h8/bluetooth-fuel-sensor.mdx) | GPS tracker; guide for its Bluetooth fuel sensor | JT808 |
 
@@ -45,7 +45,7 @@ For any device you need:
 
 - a Traqcare account at [track.traqcare.com](https://track.traqcare.com), with coins to activate the device (you can also add the device first and activate it later);
 - the device's IMEI or Device ID, printed on the device or its box;
-- a SIM card with mobile data and the PIN code turned off.
+- a SIM card with mobile data.
 
 Every device connects to the server `d4.traqcare.com`. The port depends on the device:
 

@@ -19,7 +19,7 @@ You can set up and test the A6 on a desk first. Do steps 1 to 3 below, then go t
 
 Do this with the power off.
 
-1. SIM card: use a SIM with an active mobile data plan. Turn off its PIN code first (put the SIM in a phone and switch off "SIM PIN").
+1. SIM card: use a SIM with an active mobile data plan.
 2. Memory card (TF or microSD): use a good-quality card, Class 10 or faster. The A6 records video to this card.
 
 ## 2. Connect the rear camera

@@ -36,7 +36,7 @@ keywords: [D12, troubleshooting, offline, no video, camera, SD card, GPS, simula
 
 First look at the status icons at the top right of the D12 screen (see [status icons](./specifications.md#screen-status-icons)), then check these in order:
 
-1. If the 4G icon is grey, check that the 4G antenna is connected, the SIM has an active data plan and its PIN code is off. If your mobile operator needs an APN, set it in **Settings**, **APN**.
+1. If the 4G icon is grey, check that the 4G antenna is connected, the SIM has an active data plan. If your mobile operator needs an APN, set it in **Settings**, **APN**.
 2. If the 4G icon is bright but the platform icon is grey, open **Settings**, **Platform**, **Server** and check that Center 1 is `d4.traqcare.com`, port `5101`, protocol `2013`. Tap **Confirm**.
 3. In Traqcare, the **IMEI / Unique ID** must be the last 12 digits of the IMEI, without a leading 0.
 4. In Traqcare, the protocol must be JT808 (5101).

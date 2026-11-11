@@ -37,7 +37,7 @@ keywords: [D22, WD02, troubleshooting, offline, no video, Wi-Fi, Traqcam Connect
 
 Check these in order:
 
-1. The SIM card has an active data plan and its PIN code is off. If your mobile operator needs an APN, set it in Traqcam Connect under **Network Settings**, then **3G/4G**.
+1. The SIM card has an active data plan. If your mobile operator needs an APN, set it in Traqcam Connect under **Network Settings**, then **3G/4G**.
 2. In Traqcam Connect, open **Center Server**, then **Center Server1**, and check for `d4.traqcare.com`, port `5101` and protocol JT808-2013. Make sure you tapped **Save**.
 3. In Traqcare, the **IMEI / Unique ID** must match the Device ID on the label, without the leading 0.
 4. In Traqcare, the protocol must be JT808 (5101).

@@ -1,22 +1,22 @@
 ---
 id: make-online
-title: How to set up the P59 battery GPS tracker on Traqcare
-sidebar_label: "P59 battery tracker"
-description: Switch on the P59 rechargeable GPS tracker, check its server with the CXZT SMS command, set d4.traqcare.com port 5101 and add it to Traqcare with the JT808 protocol. No wiring needed. Includes fixes for a tracker that won't come online.
-keywords: [P59, P59 GPS tracker, P59 SMS commands, CXZT command, battery GPS tracker, rechargeable GPS tracker, portable GPS tracker, JT808 GPS tracker, Traqcare, 5101, d4.traqcare.com]
+title: How to set up the P59 pet GPS tracker on Traqcare
+sidebar_label: "P59 pet tracker"
+description: Switch on the P59 rechargeable pet GPS tracker, check its server with the CXZT SMS command, set d4.traqcare.com port 5101 and add it to Traqcare with the JT808 protocol. No wiring needed. Includes fixes for a tracker that won't come online.
+keywords: [P59, P59 GPS tracker, P59 pet tracker, pet GPS tracker, P59 SMS commands, CXZT command, rechargeable GPS tracker, portable GPS tracker, JT808 GPS tracker, Traqcare, 5101, d4.traqcare.com]
 ---
 
 import {Shots, Shot} from '@site/src/components/Shots';
 
-# How to set up the P59 battery GPS tracker on Traqcare
+# How to set up the P59 pet GPS tracker on Traqcare
 
-The P59 is a small GPS tracker with a rechargeable battery. There are no wires to connect, so you can put it in a vehicle, a bag or anything else you want to keep track of.
+The P59 is a small pet GPS tracker with a rechargeable battery. There are no wires to connect, so you can put it on your pet, or in a bag or anything else you want to keep track of.
 
 To set it up, you switch it on, send it a text message (SMS), and add it to your Traqcare account.
 
 **You will need:**
 
-- The P59 and a SIM card with mobile data. Turn off the SIM's PIN code first (put the SIM in any phone to do this).
+- The P59 and a SIM card with mobile data.
 - Any phone that can send text messages (SMS).
 - The P59's Device ID, the number on the label on its back.
 - A login at [track.traqcare.com](https://track.traqcare.com). Coins to activate the tracker help, but you can also activate it later (see Step 3).
@@ -91,7 +91,7 @@ IP d4.traqcare.com 5101
 | Model Name | `P59` |
 | Device Type | Wireless |
 | Device Timezone | The time zone where the tracker is used |
-| Object Name | A name for the vehicle or item, anything you like |
+| Object Name | A name for your pet or item, anything you like |
 | Object Type | Car, or whatever you are tracking |
 | Subscription Term | Pick a plan if the list has one. If it's empty, leave it blank (see below). |
 
@@ -134,7 +134,7 @@ Work through these checks in order:
 3. Send `CXZT` again. The `IP:` line should show `D4.TRAQCARE.COM 5101`. If it doesn't, repeat Step 2.
 4. The protocol in Traqcare must be JT808 (5101).
 5. The tracker must be switched on (hold the silver power button for 3 seconds) and charged. The `BAT:` value in the `CXZT` reply shows the battery level.
-6. The SIM needs mobile data, enough credit and no PIN code. The `APN:` line in the `CXZT` reply shows the internet (APN) setting the tracker uses. For a new SIM, ask the mobile operator which APN it needs.
+6. The SIM needs mobile data and enough credit. The `APN:` line in the `CXZT` reply shows the internet (APN) setting the tracker uses. For a new SIM, ask the mobile operator which APN it needs.
 
 If it still won't come online, send your supplier the P59's Device ID and a screenshot of the reply to `CXZT`.
 
