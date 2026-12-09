@@ -2,9 +2,9 @@
 id: make-online
 title: How to connect the D9 dashcam to Traqcare
 sidebar_label: "Make it online on Traqcare"
-description: Point the D9 AI dashcam at Traqcare with the Traqcam Connect app (d4.traqcare.com, port 5101), add it to your account, turn on the camera sensors and watch live video.
+description: Point the D9 AI dashcam at Traqcare with the SetupLink app (d4.traqcare.com, port 5101), add it to your account, turn on the camera sensors and watch live video.
 sidebar_position: 5
-keywords: [D9 Traqcare, connect dashcam to Traqcare, D9 server settings, d4.traqcare.com 5101, JT808 dashcam setup, Traqcam Connect platform, dashcam live video]
+keywords: [D9 Traqcare, connect dashcam to Traqcare, D9 server settings, d4.traqcare.com 5101, JT808 dashcam setup, SetupLink platform, Traqcam Connect, dashcam live video]
 ---
 
 # How to connect the D9 dashcam to Traqcare
@@ -16,7 +16,7 @@ You need:
 - a D9 that is installed and has power (see [Installation](./installation.md));
 - a Traqcare account with enough coins to activate a device;
 - the D9's Device ID, printed on the device and the box;
-- the Traqcam Connect app on your phone.
+- the SetupLink app (formerly Traqcam Connect) on your phone.
 
 ## 1. Power the D9
 
@@ -34,26 +34,26 @@ Wait for the D9 to start. Its lights come on.
    - Network name: the D9's IMEI / Device ID (printed on the device and the box)
    - Password: `12345678`
 
-## 3. Open Traqcam Connect
+## 3. Open SetupLink
 
-With the phone on the D9's Wi-Fi, open **Traqcam Connect**. It connects to the D9 by itself and shows the main screen, with these sections:
+With the phone on the D9's Wi-Fi, open **SetupLink** and tap **Wi-Fi Connect**. It connects to the D9 by itself and shows the main screen, with these sections:
 
-> Status Info · AI · System · **Platform** · Wlan · Dial · Real-time monitoring · Video download · Log download · Export Configuration
+> Cameras · Status · Device settings (**Platform** is here) · Video · Driver assistance (AI) · Maintenance
 
 ## 4. Enter the Traqcare server
 
-Tap **Platform** and change these fields:
+Under **Device settings**, tap **Platform** and fill in the first server:
 
 | Field | Value |
 |-------|-------|
-| Main Server Address | `d4.traqcare.com` |
-| Main Port Number | `5101` |
-| Main Protocol Type | `2013` |
+| Server address | `d4.traqcare.com` |
+| Port | `5101` |
+| Protocol | `2013` |
 
-Tap **Save**.
+Tap **Save**. The D9 reconnects. Back on the main screen, **Server 1** under **Status** shows whether it is connected.
 
 :::tip
-You can also fill in a **Sub Server** as a backup, and Traqcare accepts a D9 that reports to two platforms. If you don't need one, leave it as it is.
+You can also fill in a second server as a backup, and Traqcare accepts a D9 that reports to two platforms. If you don't need one, leave it as it is.
 :::
 
 ## 5. Add the D9 to Traqcare
@@ -67,7 +67,7 @@ Fill in the **Device Details** tab:
 | Field | Value |
 |-------|-------|
 | Client | The account that owns the D9 |
-| IMEI / Unique ID | The D9's Device ID. It must match the one in Traqcam Connect. |
+| IMEI / Unique ID | The D9's Device ID. It must match the IMEI in SetupLink (**Device status**). |
 | Protocol / Port | JT808 (5101) |
 | Model Name | `D9` |
 | Device Type | Wired |
@@ -127,8 +127,8 @@ Check these:
 - The 4G light on the D9 should be steady yellow.
 - The GPS light should be steady green. Blinking is normal indoors.
 - The SIM card needs an active data plan.
-- The Device ID in Traqcare must match the one in Traqcam Connect exactly.
-- The Platform settings must be saved in Traqcam Connect. Open **Platform** again to check.
+- The Device ID in Traqcare must match the IMEI in SetupLink (**Device status**) exactly.
+- The Platform settings must be saved in SetupLink. Open **Platform** again to check.
 
 [Troubleshooting](./troubleshooting.md) has the full checklist.
 

@@ -17,7 +17,7 @@ Mount the D9 at the top edge of the windshield, directly above the steering whee
 
 - don't block the driver's view or distract the driver;
 - keep it level, with no tilt;
-- check in the Traqcam Connect app that the driver's face is in the middle of the cabin camera image;
+- check in the SetupLink app (**Live view**) that the driver's face is in the middle of the cabin camera image;
 - line up the middle of the road camera image with the horizon.
 
 ### Local rules
@@ -93,5 +93,5 @@ If a light never gets there, see [Troubleshooting](./troubleshooting.md).
 
 Once the D9 has power and the lights look right, continue with:
 
-- [Traqcam Connect setup and calibration](./configure-app.md)
+- [SetupLink setup](./configure-app.md)
 - [Make it online on Traqcare](./make-online.md)

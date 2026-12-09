@@ -2,42 +2,38 @@
 id: commands
 title: D9 dashcam commands and remote controls
 sidebar_label: "Commands and manual operations"
-description: What you can do with the D9 dashcam from the Traqcam Connect app over Wi-Fi, and which remote commands Traqcare sends over 4G, such as live video, playback, remote photo, intercom and firmware updates.
+description: What you can do with the D9 dashcam from the SetupLink app (formerly Traqcam Connect) over Wi-Fi, and which remote commands Traqcare sends over 4G, such as live video, playback, remote photo, intercom and firmware updates.
 sidebar_position: 7
-keywords: [D9 commands, dashcam remote commands, Traqcam Connect settings, dashcam remote photo, dashcam intercom, dashcam live video, JT808 8108 upgrade, Send GPRS Command]
+keywords: [D9 commands, dashcam remote commands, SetupLink settings, Traqcam Connect settings, dashcam remote photo, dashcam intercom, dashcam live video, JT808 8108 upgrade, Send GPRS Command]
 ---
 
 # D9 dashcam commands and remote controls
 
 You can control the D9 in two ways:
 
-1. With the **Traqcam Connect** app, while your phone is on the D9's Wi-Fi.
+1. With the **SetupLink** app (formerly Traqcam Connect), while your phone is on the D9's Wi-Fi.
 2. From **Traqcare**, over 4G, once the D9 is online.
 
-## 1. In the Traqcam Connect app
+## 1. In the SetupLink app
 
-Connect your phone to the D9's Wi-Fi (the network name is the D9's IMEI / Device ID, the password is `12345678`). The app's main screen then has these sections:
+Connect your phone to the D9's Wi-Fi (the network name is the D9's IMEI / Device ID, the password is `12345678`). Open SetupLink and tap **Wi-Fi Connect**. The app's main screen then has these sections:
 
 | Section | What it's for |
 |---------|---------------|
-| Status Info | The D9's current state: firmware, GPS, 4G and storage |
-| AI | ADAS and DMS overlays, the sensitivity of each warning, speed limits, and the vehicle measurements (Car Type, Camera Height, lens to bumper and wheels) |
-| System | System information, restart, factory reset, format the memory card, and the firmware version (tap it once to turn on simulated speed for indoor tests) |
-| Platform | The main and backup server address, port and protocol, used to [connect the D9 to Traqcare](./make-online.md) |
-| Wlan | The D9's Wi-Fi name and password |
-| Dial | 4G and APN settings |
-| Real-time monitoring | Live view of the road, cabin and rear cameras |
-| Video download | Copy recorded clips from the memory card |
-| Log download | Copy the D9's logs for support |
-| Export Configuration | Save all the D9's settings to send to support |
+| Cameras | **Live view** of each camera, **Recordings** (watch or download clips from the memory card), **Format SD card** |
+| Status | **Device status** (IMEI, firmware, ACC, voltage, memory card, 4G), **GPS**, and whether Server 1 and Server 2 are connected |
+| Device settings | **Platform** (server address, port and protocol, used to [connect the D9 to Traqcare](./make-online.md)), **APN**, **Power**, **System** (volume, time zone, factory reset), **Serial port (RS232)**, **Wi-Fi** (the D9's hotspot name and password), **JT808 parameters**, **Device password** |
+| Video | **Camera image**, **Recording**, **Main stream**, **Sub stream** |
+| Driver assistance (AI) | **ADAS**, **DMS (driver monitoring)**, **Face recognition**, **Driving alarms** (sensitivity and speed of each warning), **Simulated speed** for indoor tests |
+| Maintenance | **Logs & parameters** (copy logs and export settings for support), **Restart camera** |
 
 ### Traqcare settings for the Platform section
 
 | Field | Value |
 |-------|-------|
-| Main Server Address | `d4.traqcare.com` |
-| Main Port Number | `5101` |
-| Main Protocol Type | `2013` |
+| Server address | `d4.traqcare.com` |
+| Port | `5101` |
+| Protocol | `2013` |
 
 ## 2. From Traqcare
 

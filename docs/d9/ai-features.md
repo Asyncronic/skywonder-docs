@@ -12,7 +12,7 @@ keywords: [D9 ADAS, D9 DMS, forward collision warning, lane departure warning, f
 The D9's cameras recognise road hazards and unsafe driving by themselves. Each time the AI spots one, the D9 warns the driver out loud and sends an alert to Traqcare.
 
 :::note
-**All AI alarms need a speed above 30 km/h by default.** On the road the D9 uses GPS speed. To test indoors or on a bench, use simulated speed (see [Traqcam Connect setup](./configure-app.md#6-verify-ai-triggers)).
+**All AI alarms need a speed above 30 km/h by default.** On the road the D9 uses GPS speed. To test indoors or on a bench, use simulated speed (see [SetupLink setup](./configure-app.md#5-test-the-ai)).
 :::
 
 :::warning
@@ -145,8 +145,8 @@ The cabin camera has to see the seatbelt clearly. A thick coat or a cross-body b
 
 ### Why doesn't the D9 give AI alarms when the vehicle is parked?
 
-The AI alarms only work above a minimum speed, 30 km/h by default. To test them while standing still, turn on simulated speed in Traqcam Connect (see [Traqcam Connect setup](./configure-app.md#6-verify-ai-triggers)).
+The AI alarms only work above a minimum speed, 30 km/h by default. To test them while standing still, turn on simulated speed in SetupLink (see [SetupLink setup](./configure-app.md#5-test-the-ai)).
 
 ### Can I make the D9's AI alarms less sensitive?
 
-Yes. Each alarm has High, Medium and Low sensitivity, and most have an adjustable minimum speed. Change them in Traqcam Connect under **AI**.
+Yes. Each alarm has High, Medium and Low sensitivity, and most have an adjustable minimum speed. Change them in SetupLink under **Driver assistance (AI)**.

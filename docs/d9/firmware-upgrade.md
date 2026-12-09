@@ -2,7 +2,7 @@
 id: firmware-upgrade
 title: How to update the D9 dashcam firmware
 sidebar_label: "Firmware upgrade"
-description: Update the D9 dashcam firmware from a memory card with the Traqcam Connect app, or recover a D9 that won't start by force-flashing it from the memory card.
+description: Update the D9 dashcam firmware from a memory card with the SetupLink app, or recover a D9 that won't start by force-flashing it from the memory card.
 sidebar_position: 8
 keywords: [D9 firmware update, D9 firmware upgrade, dashcam firmware, SigmastarUpgradeSD.bin, dashcam won't start, recover bricked dashcam, force flash SD card]
 ---
@@ -15,16 +15,16 @@ There are two ways to put new firmware on the D9. Use the normal update in the a
 During any update, don't cut the power, remove the memory card or use the D9. Interrupting an update can leave the D9 unable to start.
 :::
 
-## Method 1: Update with Traqcam Connect
+## Method 1: Update with SetupLink
 
 Use this when the D9 is working normally.
 
 1. Get a memory card between 16 GB and 128 GB.
-2. Put it in the D9 and format it in Traqcam Connect (**System → Format SD Card**).
+2. Put it in the D9 and format it in SetupLink (**Cameras → Format SD card**).
 3. On a computer, copy `SigmastarUpgradeSD.bin` to the top level (root) of the memory card.
 4. Put the card back in the D9.
 5. Switch the D9 on.
-6. In Traqcam Connect, open **System → Firmware Version**.
+6. In SetupLink, open **System → Firmware Version**.
 7. Wait 1 to 3 minutes. The D9 restarts and beeps when it's done.
 
 ### What the lights show
@@ -63,6 +63,6 @@ Use this when the firmware is damaged and the D9 won't start normally.
 
 ## After the update
 
-- Open **Traqcam Connect** and check that **Platform** still shows `d4.traqcare.com`, port `5101`, protocol `2013`.
-- In **Traqcam Connect → AI**, check that ADAS Render and DMS Render are still on. If the camera was moved, calibrate again.
+- Open **SetupLink** and check that **Platform** still shows `d4.traqcare.com`, port `5101`, protocol `2013`.
+- In SetupLink, open **Live view** and check both camera images. If the camera was moved, drive above 20 km/h so the AI calibrates again.
 - Check that the D9 is back online on Traqcare.

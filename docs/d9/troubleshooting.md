@@ -17,14 +17,14 @@ Go through these in order before you look further:
 2. **Power:** measure B+ to GND at the D9's plug with a multimeter. You should see 9 to 36 V.
 3. **SIM card:** put it in a phone and check that mobile data works.
 4. **Memory card:** a genuine Class 10 or faster card, FAT32, no bigger than 256 GB.
-5. **Traqcam Connect → Platform:** the main server must be `d4.traqcare.com`, port `5101`, protocol `2013`.
-6. **Traqcare → Settings → Devices:** the IMEI / Device ID must match the one in Traqcam Connect exactly.
+5. **SetupLink → Platform:** the main server must be `d4.traqcare.com`, port `5101`, protocol `2013`.
+6. **Traqcare → Settings → Devices:** the IMEI / Device ID must match the IMEI in SetupLink exactly.
 
 ## Common questions
 
 ### Why is my D9 not showing online on Traqcare?
 
-Check that the 4G light is steady yellow, the SIM has an active data plan, the Platform settings in Traqcam Connect are saved, and the Device ID in Traqcare matches the D9's.
+Check that the 4G light is steady yellow, the SIM has an active data plan, the Platform settings in SetupLink are saved, and the Device ID in Traqcare matches the D9's.
 
 ### Why does the D9 say "recording invalid"?
 
@@ -60,7 +60,7 @@ Try another video player. If they still won't open, the card may be damaged: for
 
 ### What if none of this helps?
 
-Restore the D9 to factory settings (Traqcam Connect → **System**), or contact your local technical support.
+Restore the D9 to factory settings (SetupLink → **System**), or contact your local technical support.
 
 ## Looking after the D9
 

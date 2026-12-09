@@ -69,7 +69,7 @@ Follow these pages in order:
 
 1. [Specifications](./specifications.md): check the wiring and LED meanings.
 2. [Installation](./installation.md): mount and wire the D9.
-3. [Traqcam Connect setup](./configure-app.md): pair the D9 with the Traqcam Connect app and calibrate ADAS and DMS.
+3. [SetupLink setup](./configure-app.md): connect the D9 to the SetupLink app, aim the cameras and set up ADAS and DMS.
 4. [Make it online on Traqcare](./make-online.md): connect it to Traqcare and activate it.
 5. [AI features](./ai-features.md): adjust the AI alert settings.
 6. [Commands](./commands.md): send commands to the D9 from Traqcare.
