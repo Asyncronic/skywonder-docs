@@ -44,7 +44,7 @@ The D9 suits you if you need to:
 | Power harness | B+, GND, ACC, SOS, LEFT-IN and RIGHT-IN wires |
 | Memory card cover and 2 small screws | Hold the card cover closed |
 | 2 large screws | Lock the camera |
-| SIM card tray and eject pin | For the nano-SIM inside |
+| SIM card tray and eject pin | For the Micro SIM inside |
 | Third camera (optional) | AHD rear or side camera |
 
 :::info

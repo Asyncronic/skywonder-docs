@@ -38,7 +38,7 @@ This is guidance, not legal advice. Follow the laws of the country where the veh
 ## 2. Insert the memory card
 
 1. Remove the 2 screws and the cover on the side of the D9.
-2. Insert the TF (microSD) card: up to 256 GB, Class 10 or faster, formatted FAT32.
+2. Insert the TF (microSD) card: up to 512 GB, Class 10 or faster, formatted FAT32.
 3. Put the cover and the 2 screws back.
 
 :::tip
@@ -48,7 +48,7 @@ Use a name-brand card rated Class 10 or faster. Cheap or fake cards are the most
 ## 3. Insert the 4G SIM card
 
 1. Push the eject pin into the hole next to the SIM tray to pop it out.
-2. Put in a nano-SIM with an active data plan.
+2. Put in a Micro SIM with an active data plan.
 3. Slide the tray back until it clicks.
 
 ## 4. Wire the D9

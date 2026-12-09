@@ -20,7 +20,8 @@ keywords: [D9 specifications, D9 wiring, D9 wire colours, D9 LED lights, D9 powe
 | GPS | Yes |
 | Operating system | Linux |
 | G-sensor | 3-axis accelerometer |
-| Memory card | TF (microSD) card up to 256 GB, Class 10 or faster, FAT32 |
+| Memory card | TF (microSD) card up to 512 GB, Class 10 or faster, FAT32 |
+| SIM card | Micro SIM |
 | Power | 9 to 36 V DC |
 
 ## Video and audio
