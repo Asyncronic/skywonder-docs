@@ -2,8 +2,8 @@
 id: make-online
 title: How to set up the S202 4G camera on Traqcare
 sidebar_label: "S202 4G camera"
-description: "Connect the S202 4G vehicle camera to Traqcare: SIM, memory card and antennas, the Traqcam Connect app over 4G, server d4.traqcare.com port 5101 (JT808-2013), Device ID (the last 12 digits of the IMEI), and live video."
-keywords: [S202, S202 camera, S202 4G camera, vehicle camera, 4G dashcam, Traqcam Connect, S202 Cloud, JT808, JT808-2013, 5101, d4.traqcare.com, S202 Device ID, IMEI, live video]
+description: "Connect the S202 4G vehicle camera to Traqcare: SIM, memory card and antennas, the SetupLink app over 4G, server d4.traqcare.com port 5101 (JT808-2013), Device ID (the last 12 digits of the IMEI), and live video."
+keywords: [S202, S202 camera, S202 4G camera, vehicle camera, 4G dashcam, SetupLink, Traqcam Connect, S202 Cloud, JT808, JT808-2013, 5101, d4.traqcare.com, S202 Device ID, IMEI, live video]
 ---
 
 import {Shots, Shot} from '@site/src/components/Shots';
@@ -12,7 +12,7 @@ import {Shots, Shot} from '@site/src/components/Shots';
 
 The S202 is a 4G vehicle camera with GPS. It sends its position and live video to Traqcare over the mobile network.
 
-You set it up with the **Traqcam Connect** app, which reaches the S202 over 4G, so you don't need to connect to any Wi-Fi. Then you add the S202 to your Traqcare account.
+You set it up with the **SetupLink** app (formerly Traqcam Connect), which reaches the S202 over 4G, so you don't need to connect to any Wi-Fi. Then you add the S202 to your Traqcare account.
 
 **You will need:**
 
@@ -20,7 +20,7 @@ You set it up with the **Traqcam Connect** app, which reaches the S202 over 4G, 
 - A SIM card with mobile data.
 - A memory card (TF / microSD) for recording.
 - The S202's **Device ID**: the last 12 digits of the IMEI printed on its label (see Step 1).
-- An Android phone with **Traqcam Connect**, free on Google Play, and any phone that can send text messages (SMS).
+- An Android phone with **SetupLink**, free on Google Play, and any phone that can send text messages (SMS).
 - A login at [track.traqcare.com](https://track.traqcare.com). Coins to activate the S202 help, but you can also activate it later (see Step 4).
 
 ## The steps at a glance
@@ -28,8 +28,8 @@ You set it up with the **Traqcam Connect** app, which reaches the S202 over 4G, 
 | Step | What you do | Where |
 |:----:|-------------|-------|
 | 1 | Put in the SIM and memory card, connect the antennas and power on | S202 |
-| 2 | Open the S202 in Traqcam Connect | Your phone |
-| 3 | Point the S202 at Traqcare | Traqcam Connect |
+| 2 | Open the S202 in SetupLink | Your phone |
+| 3 | Point the S202 at Traqcare | SetupLink |
 | 4 | Add the S202 to your account | Traqcare |
 | 5 | Turn on the camera sensors | Traqcare |
 | 6 | Set up the camera | Traqcare |
@@ -52,19 +52,19 @@ You set it up with the **Traqcam Connect** app, which reaches the S202 over 4G, 
 |-------------------|-----------|
 | `862415072454801` | `415072454801` |
 
-You need the Device ID in Traqcam Connect (Step 2) and in Traqcare (Steps 4 and 6).
+You need the Device ID in SetupLink (Step 2) and in Traqcare (Steps 4 and 6).
 
-## Step 2: Open the S202 in Traqcam Connect
+## Step 2: Open the S202 in SetupLink
 
-1. Install **Traqcam Connect** from Google Play and open it.
-2. Tap **S202 (Cloud)**, the option for internet devices that need no Wi-Fi.
+1. Install **SetupLink** from Google Play and open it.
+2. Tap **Wi-Fi Connect**, then **Change** next to **Device**, and choose **S202 (Cloud)**, the option for internet devices that need no Wi-Fi.
 3. Enter the S202's **Device ID** and continue.
 4. If the app asks for a password, enter **`111111`** (six 1s).
 
 :::note The app says "Device Not Connected"
 A new S202 has to be linked to the Traqcam cloud once before the app can reach it. When it isn't linked yet, the app shows **Device Not Connected** together with a setup command.
 
-1. Send that command, exactly as the app shows it, as a text message (SMS) to the phone number of the SIM card inside the S202.
+1. Tap **Copy command** and send it, exactly as the app shows it, as a text message (SMS) to the phone number of the SIM card inside the S202. You can also send it as a GPRS command from Traqcare.
 2. Wait for the S202 to reply by SMS.
 3. Tap **Retry** in the app.
 
@@ -87,12 +87,12 @@ If it still doesn't connect, check that the SIM has mobile data and that the 4G 
 4. Tap **Save**.
 
 <Shots>
-  <Shot src="/img/s202/app-center-server.png" alt="Traqcam Connect settings page with Center Server highlighted under Network Settings" width={210} caption="1. Center Server" />
+  <Shot src="/img/s202/app-center-server.png" alt="Camera settings page with Center Server highlighted under Network Settings" width={210} caption="1. Center Server" />
   <Shot src="/img/s202/app-center-server-list.jpg" alt="Center Server list with Center Server1 at the top" width={210} caption="2. Center Server1" />
   <Shot src="/img/s202/app-center-server1.jpg" alt="Center Server1 with protocol JT808-2013-M1, server d4.traqcare.com and port 5101" width={210} caption="3. Enter the values and Save" />
 </Shots>
 
-These screenshots were taken in Traqcam Connect with another camera model, so the name at the top of the screen differs. The S202 page can look slightly different, but the fields and values are the same.
+These screenshots were taken with another camera model in the earlier version of the app, so the name at the top of the screen differs. The S202 page can look slightly different, but the fields and values are the same.
 
 ## Step 4: Add the S202 to your Traqcare account
 
@@ -189,7 +189,7 @@ Work through these checks in order:
 
 1. Open **Settings**, then **Devices**. If the S202 has an **Activate** link, it isn't activated yet (see Step 4).
 2. The IMEI / Unique ID in Traqcare must be the S202's Device ID without the leading 0.
-3. In Traqcam Connect, **Center Server1** must show `d4.traqcare.com`, port `5101` and protocol JT808-2013. If it doesn't, repeat Step 3.
+3. In SetupLink, **Center Server1** must show `d4.traqcare.com`, port `5101` and protocol JT808-2013. If it doesn't, repeat Step 3.
 4. The protocol in Traqcare must be JT808 (5101).
 5. Both antennas must be screwed on, the GPS one on **GPS** and the 4G one on **4G**.
 6. The SIM needs mobile data and enough credit. For a new SIM, ask the mobile operator whether it needs special internet (APN) settings.
@@ -206,7 +206,7 @@ Take the 15-digit IMEI from the label on the back of the S202 and keep its last 
 
 ### Do I need Wi-Fi to set up the S202?
 
-No. Traqcam Connect reaches the S202 over its 4G connection. Choose **S202 (Cloud)** in the app and enter the Device ID. The S202 only needs a SIM card with mobile data.
+No. SetupLink reaches the S202 over its 4G connection. Choose **S202 (Cloud)** in the app and enter the Device ID. The S202 only needs a SIM card with mobile data.
 
 ### Which server and port does the S202 use for Traqcare?
 

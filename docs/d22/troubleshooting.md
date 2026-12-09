@@ -4,7 +4,7 @@ title: D22 dashcam troubleshooting
 sidebar_label: "Troubleshooting"
 description: "Fixes for common D22 problems: Wi-Fi not showing, app login, device not online, no video, no GPS, and AI alarm issues."
 sidebar_position: 7
-keywords: [D22, WD02, troubleshooting, offline, no video, Wi-Fi, Traqcam Connect, demo mode, Device ID]
+keywords: [D22, WD02, troubleshooting, offline, no video, Wi-Fi, SetupLink, Traqcam Connect, demo mode, Device ID]
 ---
 
 # D22 dashcam troubleshooting
@@ -15,7 +15,7 @@ keywords: [D22, WD02, troubleshooting, offline, no video, Wi-Fi, Traqcam Connect
 |------|-------|
 | D22 Wi-Fi name | The D22's IMEI number |
 | D22 Wi-Fi password | `88888888` |
-| Traqcam Connect settings password | `111111` |
+| Settings password (SetupLink enters it) | `111111` |
 | Server and port | `d4.traqcare.com`, `5101` |
 | Protocol in the app | JT808-2013 (shown as `JT808-2013-M1`) |
 | Protocol in Traqcare | JT808 (5101) |
@@ -28,17 +28,17 @@ keywords: [D22, WD02, troubleshooting, offline, no video, Wi-Fi, Traqcam Connect
 - The supply must be between 10 and 36 V.
 - Wait a minute after switching on, then refresh the Wi-Fi list on your phone.
 
-## Why won't Traqcam Connect connect or log in to the D22?
+## Why won't SetupLink connect or log in to the D22?
 
 - Make sure your phone is still on the D22's Wi-Fi. Phones sometimes switch to another network because the D22 has no internet. Turn off mobile data while you set up the D22.
-- The settings password is `111111`. The Wi-Fi password is `88888888`.
+- The Wi-Fi password is `88888888`. SetupLink signs in with the settings password `111111` by itself; if that password was changed, tap **Open web settings** and enter the new one.
 
 ## Why is my D22 not online on Traqcare? {#d22-is-not-online-on-traqcare}
 
 Check these in order:
 
-1. The SIM card has an active data plan. If your mobile operator needs an APN, set it in Traqcam Connect under **Network Settings**, then **3G/4G**.
-2. In Traqcam Connect, open **Center Server**, then **Center Server1**, and check for `d4.traqcare.com`, port `5101` and protocol JT808-2013. Make sure you tapped **Save**.
+1. The SIM card has an active data plan. If your mobile operator needs an APN, set it in SetupLink under **Settings**, then **Dial-up (4G)**.
+2. In SetupLink, open **Platform servers**, then **Server 1**, and check for `d4.traqcare.com`, port `5101` and protocol JT808-2013. Make sure you tapped **Save**.
 3. In Traqcare, the **IMEI / Unique ID** must match the Device ID on the label, without the leading 0.
 4. In Traqcare, the protocol must be JT808 (5101).
 5. The D22 must be activated. If its row in **Settings**, **Devices** still has an **Activate** link, click it and choose a plan. No coins? Ask your supplier (Skywonder or your reseller) to add coins or activate it for you.
