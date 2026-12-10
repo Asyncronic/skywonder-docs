@@ -13,52 +13,55 @@ keywords: [D9 specifications, D9 wiring, D9 wire colours, D9 LED lights, D9 powe
 
 | Item | Specification |
 |------|---------------|
-| Processor | ARM Cortex-A53 dual-core, up to 1.2 GHz |
-| Memory | 2 GB 16-bit DDR3(L) |
-| Wi-Fi | Yes |
-| 4G | Yes |
-| GPS | Yes |
+| Chipset | SSC8836Q, AI processor |
+| Memory | RAM 2 GB, ROM 1 GB |
 | Operating system | Linux |
-| G-sensor | 3-axis accelerometer |
-| Memory card | TF (microSD) card up to 512 GB, Class 10 or faster, FAT32 |
+| G-sensor | 6-axis |
+| Memory card | TF (microSD) card up to 512 GB, Class 10 or faster, FAT32. Video files on the card are encrypted. |
 | SIM card | Micro SIM |
 | Power | 9 to 36 V DC |
+| Power-loss protection | Supercapacitor, keeps recordings intact after a sudden power cut |
+| Inputs and outputs | RS-232 × 1, SOS input × 1, output × 1 (relay for remote fuel or power cut-off) |
+
+## Network and positioning
+
+| Item | Specification |
+|------|---------------|
+| 4G module | Quectel EC200A, LTE Cat 4 (150 Mbps down, 50 Mbps up) |
+| Bands, Asia and EMEA | LTE-FDD B1/B3/B5/B7/B8/B20/B28, LTE-TDD B38/B40/B41, WCDMA B1/B5/B8, GSM B3/B8 |
+| Bands, Latin America and Australia | LTE-FDD B1/B2/B3/B4/B5/B7/B8/B28, LTE-TDD B40, WCDMA B1/B2/B5/B8, GSM B2/B3/B5/B8 |
+| Bands, North America | LTE-FDD B2/B4/B5/B12/B13/B14/B66/B71 |
+| Wi-Fi | Hotspot, 2.4 GHz and 5.8 GHz |
+| Positioning | BeiDou + external GPS module, accuracy under 10 m |
+| Protocols | JT/T 808, JT/T 1078 |
+
+## Cameras
+
+| Camera | Specification |
+|--------|---------------|
+| Road camera (built in) | 1080p, 135° field of view |
+| Cabin camera (built in) | 1080p, 110° field of view, infrared night vision |
+| Rear camera (in the box) | 720p, 120° field of view |
+| Fourth camera (optional) | 720p, 120° field of view, side or extra view |
 
 ## Video and audio
 
 | Item | Specification |
 |------|---------------|
-| Video format | H.265 / H.264 |
-| Audio format | PCM, WAV |
-| Built-in speaker | Yes, mono |
-| Built-in microphone | Yes, mono |
+| Compression | H.265 / H.264 |
+| Main stream and sub stream | 1080p, 720p, D1 or CIF, set remotely |
+| Video file format | TS, MP4 |
+| Photo format | JPEG |
+| Loop recording | 1, 3 or 5 minute files |
+| Audio | Built-in speaker and microphone, two-way voice |
 
-## Road camera
-
-| Item | Specification |
-|------|---------------|
-| Sensor | 1/2.9", 2 MP CMOS |
-| Field of view | Diagonal 125°, horizontal 105°, vertical 58° |
-| Resolution | 1920 × 1080 |
-| Frame rate | 1080p at 30 fps |
-
-## Cabin camera
-
-| Item | Specification |
-|------|---------------|
-| Sensor | 1/3", 2 MP CMOS |
-| Field of view | Diagonal 120°, horizontal 100°, vertical 45° |
-| Resolution | 1920 × 1080 |
-| Frame rate | 1080p at 30 fps |
-
-## Size and weight
+## Size
 
 | Item | Specification |
 |------|---------------|
 | Type | Standalone unit |
 | Colour | Black |
-| Weight | 198 g |
-| Size | 116 × 66 × 38 mm |
+| Size | 71.5 × 103 mm (front view, at its widest and tallest) |
 
 ## Operating conditions
 
@@ -76,6 +79,7 @@ The D9 has three lights on the front.
 | Light | Colour | Looks like | Meaning |
 |-------|--------|------------|---------|
 | Recording | Red / Blue | Off | No power |
+| Recording | Purple | Steady | Updating firmware |
 | Recording | Blue | Steady | Running, not recording |
 | Recording | Red | Steady | Recording video |
 | 4G | Yellow | Off | No 4G signal |
