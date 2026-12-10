@@ -26,6 +26,22 @@ const sidebars: SidebarsConfig = {
         },
         {
           type: 'category',
+          label: 'D8 AI dashcam (ADAS and DMS)',
+          collapsed: true,
+          items: [
+            'd8/overview',
+            'd8/specifications',
+            'd8/installation',
+            'd8/configure-app',
+            'd8/make-online',
+            'd8/ai-features',
+            'd8/commands',
+            'd8/firmware-upgrade',
+            'd8/troubleshooting',
+          ],
+        },
+        {
+          type: 'category',
           label: 'D22 two-camera 4G dashcam',
           collapsed: true,
           items: [

@@ -20,11 +20,12 @@ The dashcam guides are split into pages: overview, specifications, installation,
 
 | Device | What it is | Protocol |
 |--------|-----------|----------|
-| [D9](./d9/overview.md) | Two-camera AI dashcam with ADAS and DMS | JT/T808, JT/T1078 |
+| [D8](./d8/overview.md) | AI dashcam with ADAS and DMS, up to 4 cameras | JT/T808, JT/T1078 |
+| [D9](./d9/overview.md) | 4G AI dashcam with ADAS and DMS, up to 4 cameras | JT/T808, JT/T1078 |
 | [D22](./d22/overview.mdx) | Two-camera 4G dashcam, AI optional | JT/T808, JT/T1078 |
 | [D12](./d12/overview.mdx) | 10.1-inch touchscreen MDVR, up to 5 cameras, ADAS, DMS and blind spot detection | JT/T808, JT/T1078 |
 | [A6](./a6/overview.mdx) | 4G cloud dashcam, front 2K and rear 720P (Cloud Spirit app) | JT/T808 |
-| [S202](./s202/make-online.mdx) | 4G vehicle camera with GPS, set up over 4G (Traqcam Connect) | JT/T808 |
+| [S202](./s202/make-online.mdx) | 4G vehicle camera with GPS, set up over 4G (SetupLink) | JT/T808 |
 
 ## GPS trackers
 
@@ -51,13 +52,13 @@ Every device connects to the server `d4.traqcare.com`. The port depends on the d
 
 | Devices | Port |
 |---------|------|
-| D9, D22, D12, A6, S202 (JT808, protocol 2013) | `5101` |
+| D8, D9, D22, D12, A6, S202 (JT808, protocol 2013) | `5101` |
 | P59 (JT808) | `5101` |
 | GT11 | `5106` |
 | H9, J10 | `6128` |
 | GT06, GX3, W07 | `5025` |
 
-You also need the setup app for some dashcams: **Traqcam Connect** for the D9, D22 and S202, and **Cloud Spirit** for the A6. The trackers are set up by SMS from any phone.
+You also need the setup app for some dashcams: **SetupLink** (formerly Traqcam Connect) for the D8, D9, D22 and S202, and **Cloud Spirit** for the A6. The trackers are set up by SMS from any phone.
 
 :::tip
 Don't see your device? Ask your supplier whether it works with Traqcare.

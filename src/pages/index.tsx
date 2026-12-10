@@ -36,11 +36,20 @@ const dashcams: Device[] = [
     links: guide('d9'),
   },
   {
+    id: 'd8',
+    name: 'D8',
+    kind: 'AI dashcam with ADAS and DMS',
+    description:
+      'Road and cabin cameras in one unit, plus up to 2 external cameras. Collision, lane departure and headway warnings, and driver fatigue, distraction, phone, smoking and seat belt alerts. 4G, GPS, JT/T 808 and JT/T 1078.',
+    image: '/img/devices/d8.jpg',
+    links: guide('d8'),
+  },
+  {
     id: 'd22',
     name: 'D22',
     kind: '2-channel 4G dashcam',
     description:
-      'Two 1080p cameras with 4G, GPS, Wi-Fi set-up and an SOS button, with optional AI driver monitoring and road warnings. Listed as WD02 in the Traqcam Connect app.',
+      'Two 1080p cameras with 4G, GPS, Wi-Fi set-up and an SOS button, with optional AI driver monitoring and road warnings. Listed as WD02 in the SetupLink app.',
     image: '/img/devices/d22.png',
     links: guide('d22'),
   },
@@ -67,7 +76,7 @@ const dashcams: Device[] = [
     name: 'S202',
     kind: '4G vehicle camera',
     description:
-      'Camera with GPS that sends position and live video over 4G. Set up over 4G with the Traqcam Connect app, no Wi-Fi needed. JT/T 808.',
+      'Camera with GPS that sends position and live video over 4G. Set up over 4G with the SetupLink app, no Wi-Fi needed. JT/T 808.',
     image: '/img/devices/s202.jpg',
     links: [{label: 'Make it online', to: '/docs/s202/make-online/'}],
   },
